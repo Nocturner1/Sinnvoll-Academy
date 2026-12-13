@@ -2,11 +2,21 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
 <title>Sinnvoll Academy</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Fjalla One';src:url('fonts/fjalla-one-latin-400-normal.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'DM Sans';src:url('fonts/dm-sans-latin-300-normal.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('fonts/dm-sans-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('fonts/dm-sans-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('fonts/dm-sans-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('fonts/source-serif-4-latin-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('fonts/source-serif-4-latin-300-italic.woff2') format('woff2');font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('fonts/source-serif-4-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('fonts/source-serif-4-latin-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('fonts/source-serif-4-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('fonts/source-serif-4-latin-600-italic.woff2') format('woff2');font-weight:600;font-style:italic;font-display:swap}
 /* ═══════════════════════════════════════
    SINNVOLL BRAND SYSTEM
 ═══════════════════════════════════════ */
@@ -633,6 +643,10 @@ textarea.adm-inp{resize:vertical;min-height:64px;line-height:1.5}
   .cert-box{box-shadow:none}
   body{background:#fff}
 }
+.privacy-note{margin-top:1rem;font-size:.8rem;color:var(--ink3,#777)}
+.privacy-note summary{cursor:pointer;font-weight:600}
+.privacy-note p{margin-top:.5rem;line-height:1.5}
+.lang-banner{margin:0 0 1rem;padding:.7rem .9rem;border-radius:10px;background:#fff6e0;border:1px solid #e7d39b;font-size:.85rem;line-height:1.45}
 </style>
 </head>
 <body>
@@ -695,14 +709,18 @@ textarea.adm-inp{resize:vertical;min-height:64px;line-height:1.5}
           <option>cantina1313</option>
           <option>FlowFood</option>
           <option>Möve Luzern</option>
-          <option>Möve Chiasso</option>
+          <option>Hotel Touring Chiasso</option>
           <option>Catering / Events</option>
           <option>Enoteca Basel</option>
           <option>Enoteca Luzern</option>
           <option>Casa Palmeri Roma</option>
           <option>Palazzo Palmeri / Noto</option>
           <option>Tenuta Palmeri / Sicilia</option>
+          <option>Landgasthof Drei Könige Entlebuch</option>
+          <option>Startklar Emmen</option>
+          <option>Kaiserstuhl am Lungernsee</option>
           <option>Sinnvollgastro HQ</option>
+          <option>Anderer Standort</option>
         </select>
       </div>
       <div class="field">
@@ -722,6 +740,10 @@ textarea.adm-inp{resize:vertical;min-height:64px;line-height:1.5}
       <button class="btn-start" onclick="startAcademy()">
         <span id="sp-btn">Starten</span> →
       </button>
+      <details class="privacy-note">
+        <summary>Datenschutz</summary>
+        <p>Name, Standort, Funktion und Lernfortschritt werden nur im Speicher dieses Browsers abgelegt und nicht übermittelt. Keine Cookies, kein Tracking, keine Schriften oder Skripte von Drittanbietern. Beim Aufruf verarbeitet der Hosting-Anbieter (Vercel Inc., USA) technisch notwendige Zugriffsdaten wie IP-Adresse und Zeitpunkt. Mit «Abmelden & Daten löschen» im Dashboard entfernst du deine Daten aus diesem Browser. Verantwortlich: Sinnvoll Gastro Gruppe, Luzern (info@sinnvollgastro.ch) – dort kannst du Auskunft und Löschung verlangen.</p>
+      </details>
     </div>
   </div>
 </div>
@@ -743,8 +765,9 @@ textarea.adm-inp{resize:vertical;min-height:64px;line-height:1.5}
       </div>
       <span class="tb-uname" id="tb-name">—</span>
       <div class="tb-av" id="tb-av">?</div>
-      <button class="tb-btn" onclick="showAdmin()" id="btn-adm">⚙</button>
-      <button class="tb-btn" onclick="logout()" id="btn-lo">↩</button>
+      <button class="tb-btn" onclick="showAdmin()" id="btn-adm" hidden>⚙</button>
+      <button class="tb-btn" onclick="logout()" id="btn-lo" title="Abmelden (Fortschritt bleibt gespeichert)">↩</button>
+      <button class="tb-btn" onclick="forgetProfile()" title="Abmelden &amp; Daten löschen">🗑</button>
     </div>
   </div>
 
@@ -752,7 +775,7 @@ textarea.adm-inp{resize:vertical;min-height:64px;line-height:1.5}
     <div class="dash-hero">
       <div class="dh-text">
         <h1 id="dh-greet">Guten Tag!</h1>
-        <p id="dh-sub">Deine Lernreise bei der Sinnvollgastro · Version 1.0 | Stand 2026</p>
+        <p id="dh-sub">Deine Lernreise bei der Sinnvollgastro · Version 1.1 | Stand Dezember 2026</p>
       </div>
       <div class="ring-wrap">
         <svg class="ring-svg" width="76" height="76" viewBox="0 0 76 76">
@@ -843,8 +866,8 @@ textarea.adm-inp{resize:vertical;min-height:64px;line-height:1.5}
         <div class="cert-foot">
           <div class="cert-sig">
             <div class="sig-line"></div>
-            <div class="sig-name">Reto Aregger</div>
-            <div class="sig-role" id="c-sigrole">Geschäftsführer, Sinnvollgastro</div>
+            <div class="sig-name">&nbsp;</div>
+            <div class="sig-role" id="c-sigrole">Unterschrift Geschäftsleitung, Sinnvollgastro</div>
           </div>
           <div class="cert-sig" style="text-align:right">
             <div class="sig-line" style="margin-left:auto"></div>
@@ -909,6 +932,30 @@ let quizSt={};     // key→{qIdx,ans,sel,score,done}
 let scSt={};       // key→chosen
 let done={};       // "mi_li"→true
 let quizData={};   // qKey→{de:[...]}
+let completedAt='';
+const STORE_KEY='sva_v1';
+function storeRead(){try{return JSON.parse(localStorage.getItem(STORE_KEY))||{profiles:{},active:''}}catch(e){return{profiles:{},active:''}}}
+function storeWrite(d){try{localStorage.setItem(STORE_KEY,JSON.stringify(d))}catch(e){}}
+function profileKey(n,p){return (n.trim().toLowerCase()+'|'+p)}
+function saveProgress(){
+  if(!uName)return;
+  const d=storeRead(),k=profileKey(uName,uProp);
+  d.profiles[k]={name:uName,prop:uProp,role:uRole,lang,done,completedAt,updatedAt:new Date().toISOString()};
+  d.active=k;storeWrite(d);
+}
+function loadProfile(k){
+  const p=storeRead().profiles[k];if(!p)return false;
+  uName=p.name;uProp=p.prop;uRole=p.role;done=p.done||{};completedAt=p.completedAt||'';
+  if(p.lang&&T[p.lang])lang=p.lang;
+  return true;
+}
+function forgetProfile(){
+  if(!confirm('Fortschritt und Namen aus diesem Browser löschen?'))return;
+  const d=storeRead();delete d.profiles[profileKey(uName,uProp)];d.active='';storeWrite(d);
+  uName='';uProp='';uRole='';done={};completedAt='';quizSt={};
+  ['inp-name','inp-prop','inp-role'].forEach(id=>{const e=document.getElementById(id);if(e)e.value=''});
+  show('scr-splash');
+}
 
 // ═══════════════════════════════════════════════════════════
 //  I18N
@@ -917,12 +964,12 @@ const T={
   de:{
     spHl:'Willkommen',spSub:'Bitte fülle alle Felder aus.',
     lbName:'Vollständiger Name',lbProp:'Standort / Betrieb',lbRole:'Funktion',spBtn:'Starten',
-    greet:'Guten Tag',dhSub:'Deine Lernreise bei der Sinnvollgastro · Version 1.0 | Stand 2026',
+    greet:'Guten Tag',dhSub:'Deine Lernreise bei der Sinnvollgastro · Version 1.1 | Stand Dezember 2026',
     done:'Abg.',section:'Module',back:'Dashboard',
     doneH:'🏆 Herzlichen Glückwunsch!',doneP:'Du hast alle Module abgeschlossen.',doneBn:'Zertifikat anzeigen',
     cTitle:'Zertifikat der Vollendung',cPresented:'Hiermit wird bestätigt, dass',
     cProg:'alle Module des Sinnvollgastro Schulungssystems erfolgreich absolviert hat',
-    cSigRole:'Geschäftsführer, Sinnvollgastro',cDateLbl:'Datum',cPrint:'🖨 Drucken / PDF',cDash:'← Dashboard',
+    cSigRole:'Unterschrift Geschäftsleitung, Sinnvollgastro',cDateLbl:'Datum',cPrint:'🖨 Drucken / PDF',cDash:'← Dashboard',
     btnComp:'✓ Abschnitt abschliessen',btnPrev:'← Zurück',btnNext:'Weiter →',
     btnCheck:'Antwort prüfen',btnNextQ:'Nächste →',btnRetry:'↺ Wiederholen',
     qPass:'Bestanden ✓',qFail:'Nicht bestanden — bitte wiederholen',qOf:'von',
@@ -938,12 +985,12 @@ const T={
   en:{
     spHl:'Welcome',spSub:'Please fill in all fields.',
     lbName:'Full Name',lbProp:'Property / Location',lbRole:'Role',spBtn:'Start',
-    greet:'Welcome',dhSub:'Your learning journey at Sinnvollgastro · Version 1.0 | 2026',
+    greet:'Welcome',dhSub:'Your learning journey at Sinnvollgastro · Version 1.1 | December 2026',
     done:'Done',section:'Modules',back:'Dashboard',
     doneH:'🏆 Congratulations!',doneP:'You have completed all modules.',doneBn:'View Certificate',
     cTitle:'Certificate of Completion',cPresented:'This is to certify that',
     cProg:'has successfully completed all modules of the Sinnvollgastro Training System',
-    cSigRole:'Managing Director, Sinnvollgastro',cDateLbl:'Date',cPrint:'🖨 Print / PDF',cDash:'← Dashboard',
+    cSigRole:'Signature Management, Sinnvollgastro',cDateLbl:'Date',cPrint:'🖨 Print / PDF',cDash:'← Dashboard',
     btnComp:'✓ Complete section',btnPrev:'← Back',btnNext:'Next →',
     btnCheck:'Check answer',btnNextQ:'Next →',btnRetry:'↺ Retry',
     qPass:'Passed ✓',qFail:'Not passed — please retry',qOf:'of',
@@ -959,12 +1006,12 @@ const T={
   es:{
     spHl:'Bienvenido/a',spSub:'Por favor, completa todos los campos.',
     lbName:'Nombre completo',lbProp:'Establecimiento',lbRole:'Función',spBtn:'Comenzar',
-    greet:'Bienvenido/a',dhSub:'Tu viaje de aprendizaje en Sinnvollgastro · Versión 1.0 | 2026',
+    greet:'Bienvenido/a',dhSub:'Tu viaje de aprendizaje en Sinnvollgastro · Versión 1.1 | Diciembre 2026',
     done:'Completado',section:'Módulos',back:'Panel',
     doneH:'🏆 ¡Felicitaciones!',doneP:'Has completado todos los módulos.',doneBn:'Ver Certificado',
     cTitle:'Certificado de Finalización',cPresented:'Se certifica que',
     cProg:'ha completado con éxito todos los módulos del sistema de formación Sinnvollgastro',
-    cSigRole:'Director General, Sinnvollgastro',cDateLbl:'Fecha',cPrint:'🖨 Imprimir / PDF',cDash:'← Panel',
+    cSigRole:'Firma de la Dirección, Sinnvollgastro',cDateLbl:'Fecha',cPrint:'🖨 Imprimir / PDF',cDash:'← Panel',
     btnComp:'✓ Completar sección',btnPrev:'← Atrás',btnNext:'Siguiente →',
     btnCheck:'Comprobar',btnNextQ:'Siguiente →',btnRetry:'↺ Reintentar',
     qPass:'Aprobado ✓',qFail:'No aprobado — inténtalo de nuevo',qOf:'de',
@@ -1426,7 +1473,7 @@ initQD();
 //  LANG
 // ═══════════════════════════════════════════════════════════
 function setLang(l,btn){
-  lang=l;
+  lang=l;saveProgress();
   document.querySelectorAll('.lang-pill,.tb-lang').forEach(b=>b.classList.toggle('active',b.textContent.trim().toLowerCase()===l));
   applyLang();
   const a=document.querySelector('.screen.active');
@@ -1438,7 +1485,7 @@ function applyLang(){
   const s=(id,k)=>{const e=document.getElementById(id);if(e)e.textContent=t(k)};
   s('sp-hl','spHl');s('sp-sub','spSub');s('lb-name','lbName');s('lb-prop','lbProp');s('lb-role','lbRole');s('sp-btn','spBtn');
   s('dh-sub','dhSub');s('ring-lbl','done');s('dash-sh','section');
-  s('btn-adm','⚙');s('btn-lo','logout');s('back-lbl','back');
+  s('btn-lo','logout');s('back-lbl','back');
   s('done-h2','doneH');s('done-p','doneP');s('done-btn','doneBn');
   s('c-title','cTitle');s('c-presented','cPresented');s('c-prog','cProg');
   s('c-sigrole','cSigRole');s('c-datelbl','cDateLbl');s('c-print','cPrint');s('c-dash','cDash');
@@ -1458,11 +1505,15 @@ function startAcademy(){
   uProp=document.getElementById('inp-prop').value;
   uRole=document.getElementById('inp-role').value;
   if(!uName||!uProp||!uRole){alert(t('spSub'));return}
+  const chosenLang=lang;
+  if(!loadProfile(profileKey(uName,uProp))){done={};completedAt='';quizSt={};}
+  uRole=document.getElementById('inp-role').value;lang=chosenLang;
+  saveProgress();
   ['tb-av','tb-av2'].forEach(id=>{const e=document.getElementById(id);if(e){e.textContent=uName[0].toUpperCase()}});
   const tn=document.getElementById('tb-name');if(tn)tn.textContent=uName.split(' ')[0];
   showDash();
 }
-function logout(){show('scr-splash')}
+function logout(){saveProgress();const d=storeRead();d.active='';storeWrite(d);show('scr-splash')}
 
 // ═══════════════════════════════════════════════════════════
 //  DASHBOARD
@@ -1542,8 +1593,13 @@ function renderLesson(mi,li){
 }
 
 // ─── CONTENT ───
+function langBanner(){
+  if(lang==='en')return '<div class="lang-banner">Note: The quizzes are currently available in German only.</div>';
+  if(lang==='es')return '<div class="lang-banner">Aviso: parte del contenido todavía está en inglés y los cuestionarios solo están disponibles en alemán.</div>';
+  return '';
+}
 function renderContent(mi,li,lesson,ci){
-  ci.innerHTML=`${lesson.content(lang)}`+navBtns(mi,li,true);
+  ci.innerHTML=langBanner()+`${lesson.content(lang)}`+navBtns(mi,li,true);
 }
 
 // ─── CHECKLIST (Trainer) ───
@@ -1609,7 +1665,7 @@ function renderQuiz(mi,li,qKey,ci){
     return;
   }
   if(st.done){
-    const pct=Math.round(st.score/qs.length*100),pass=pct>=70;
+    const pct=Math.round(st.score/qs.length*100),pass=pct>=80;
     ci.innerHTML=`
       <span class="c-tag">${MODS[mi].badge} · Quiz</span>
       <h2 class="c-h">${MODS[mi].lessons[li].title[lang]||MODS[mi].lessons[li].title.de}</h2>
@@ -1629,6 +1685,9 @@ function renderQuiz(mi,li,qKey,ci){
     return;
   }
   const q=qs[st.qIdx];const ltrs=['A','B','C','D'];
+  st.order=st.order||{};
+  if(!st.order[st.qIdx]){const o=q.opts.map((_,i)=>i);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}st.order[st.qIdx]=o;}
+  const order=st.order[st.qIdx];
   ci.innerHTML=`
     <span class="c-tag">${MODS[mi].badge} · Quiz</span>
     <h2 class="c-h">${MODS[mi].lessons[li].title[lang]||MODS[mi].lessons[li].title.de}</h2>
@@ -1637,12 +1696,12 @@ function renderQuiz(mi,li,qKey,ci){
       <div class="quiz-qb">
         <div class="quiz-qt">${q.q}</div>
         <div class="quiz-opts">
-          ${q.opts.map((op,oi)=>{
+          ${order.map((oi,pos)=>{const op=q.opts[oi];
             let cls='';
             if(st.ans){cls=oi===q.correct?'correct':oi===st.sel?'wrong':'';}
             else if(oi===st.sel)cls='sel';
             return`<div class="qopt ${cls}" onclick="selOpt('${qKey}',${oi},${q.correct},${mi},${li})">
-              <span class="qltr">${ltrs[oi]}</span>${op}
+              <span class="qltr">${ltrs[pos]}</span>${op}
             </div>`;
           }).join('')}
         </div>
@@ -1706,6 +1765,8 @@ function navBtns(mi,li,enabled=false){
 // ─── COMPLETE ───
 function completeLesson(mi,li){
   done[`${mi}_${li}`]=true;
+  if(!completedAt&&getProgress().dt===getProgress().tot)completedAt=new Date().toISOString();
+  saveProgress();
   renderSb(mi);
   if(li<MODS[mi].lessons.length-1)renderLesson(mi,li+1);
   else showDash();
@@ -1733,7 +1794,8 @@ function showCert(){
   applyLang();
   const cn=document.getElementById('c-name');if(cn)cn.textContent=uName;
   const cd=document.getElementById('c-dateval');
-  if(cd)cd.textContent=new Date().toLocaleDateString(lang==='de'?'de-CH':lang==='es'?'es-ES':'en-GB',{year:'numeric',month:'long',day:'numeric'});
+  if(!completedAt){completedAt=new Date().toISOString();saveProgress();}
+  if(cd)cd.textContent=new Date(completedAt).toLocaleDateString(lang==='de'?'de-CH':lang==='es'?'es-ES':'en-GB',{year:'numeric',month:'long',day:'numeric'});
   const cc=document.getElementById('c-chips');
   if(cc)cc.innerHTML=MODS.map(m=>`<span class="cert-chip">${m.icon} ${m.title[lang]||m.title.de}</span>`).join('');
   show('scr-cert');
@@ -1828,6 +1890,15 @@ function saveAdmin(){
 //  INIT
 // ═══════════════════════════════════════════════════════════
 applyLang();
+(function restore(){
+  const d=storeRead();
+  if(d.active&&loadProfile(d.active)){
+    document.querySelectorAll('.lang-pill,.tb-lang').forEach(b=>b.classList.toggle('active',b.textContent.trim().toLowerCase()===lang));
+    ['tb-av','tb-av2'].forEach(id=>{const e=document.getElementById(id);if(e)e.textContent=uName[0].toUpperCase()});
+    const tn=document.getElementById('tb-name');if(tn)tn.textContent=uName.split(' ')[0];
+    showDash();
+  }
+})();
 
 // Responsive: show menu button
 function checkMobile(){
