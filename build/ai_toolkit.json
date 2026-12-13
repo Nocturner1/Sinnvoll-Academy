@@ -1,0 +1,86 @@
+{
+ "inv": {
+  "label": "KI-Inventar",
+  "cols": [
+   "Tool / System",
+   "Anbieter & Sitz",
+   "Abteilung",
+   "Zweck",
+   "Datenarten",
+   "Risikoklasse",
+   "Verantwortlich",
+   "Status",
+   "Letzte Prüfung"
+  ],
+  "types": [
+   "text",
+   "text",
+   "text",
+   "text",
+   "text",
+   "risk",
+   "text",
+   "status",
+   "text"
+  ]
+ },
+ "inc": {
+  "label": "Incident-Log",
+  "cols": [
+   "Datum",
+   "Tool",
+   "Was ist passiert?",
+   "Betroffene Daten/Personen",
+   "Sofortmassnahme",
+   "Ursache",
+   "Dauerhafte Massnahme"
+  ],
+  "types": [
+   "text",
+   "text",
+   "area",
+   "area",
+   "area",
+   "area",
+   "area"
+  ]
+ },
+ "train": {
+  "label": "Schulungsnachweis",
+  "cols": [
+   "Name",
+   "Rolle / Abteilung",
+   "Schulung / Modul",
+   "Datum",
+   "Ergebnis",
+   "Nächste Auffrischung"
+  ],
+  "types": [
+   "text",
+   "text",
+   "text",
+   "text",
+   "text",
+   "text"
+  ]
+ },
+ "appr": {
+  "label": "Freigabe-Checkliste",
+  "cols": [
+   "Tool",
+   "Beantragt von",
+   "Datum Antrag",
+   "Ampel (Risikobewertung)",
+   "Entscheid",
+   "Auflagen / Begründung"
+  ],
+  "types": [
+   "text",
+   "text",
+   "text",
+   "ampel",
+   "decide",
+   "area"
+  ]
+ }
+}

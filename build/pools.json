@@ -1,0 +1,1387 @@
+{
+ "betriebsstandards": {
+  "t1": [
+   {
+    "q": "Du beginnst die Frühschicht an der Rezeption. Was prüfst du nach dem Einloggen zuerst?",
+    "o": [
+     "Anreisen und Abreisen des Tages und den Zimmerstatus",
+     "Die Belegung der nächsten Woche im Channel Manager",
+     "Die neuen Bewertungen des Vortags auf Booking.com",
+     "Den Bestand an Prospekten und Infokarten am Desk"
+    ],
+    "x": "Ohne Überblick über Anreisen, Abreisen und Zimmerstatus erkennst du Engpässe zu spät.",
+    "id": "t1-01"
+   },
+   {
+    "q": "Ein Gast reist erst um 23:30 Uhr an, dein Dienst endet um 22:00 Uhr. Was stellt sicher, dass nichts schiefgeht?",
+    "o": [
+     "Late-Arrival-Liste pflegen und an den Spätdienst übergeben",
+     "Dem Gast vorsorglich den Code für den Haupteingang per Mail senden",
+     "Die Buchung als No-Show markieren, falls er sich nicht vorher meldet",
+     "Den Zimmerschlüssel gut sichtbar und offen auf dem Desk bereitlegen"
+    ],
+    "x": "Late Arrivals gehören auf die Liste und in die Übergabe an den Spätdienst.",
+    "id": "t1-02"
+   },
+   {
+    "q": "Was erledigst du beim Check-in vor der Zimmerzuteilung?",
+    "o": [
+     "Buchung abgleichen, Ausweis prüfen und die Zahlung klären",
+     "Upsell anbieten und das Frühstücksangebot ausführlich erklären",
+     "Den Gast nach seiner Zufriedenheit mit der Anreise fragen",
+     "Das Zimmer zeigen und die Meldepflicht danach nachholen"
+    ],
+    "x": "Reihenfolge im Standard: Begrüssung, Buchung abgleichen, Identifikation, Zahlung, dann Zimmerzuteilung.",
+    "id": "t1-03"
+   },
+   {
+    "q": "Ein Gast kommt müde nach einer langen Reise an. Wie viele Informationen gibst du beim Check-in?",
+    "o": [
+     "Nur die Basisinfos, Details auf Nachfrage oder per Infokarte",
+     "Alle Angebote des Hauses, damit er wirklich nichts davon verpasst",
+     "Keine Infos, er kann ja später jederzeit an der Rezeption anrufen",
+     "Nur die Rechnungsdetails und die Stornobedingungen des Aufenthalts"
+    ],
+    "x": "Zu viele Infos am Desk überfordern. Basisinfos genügen, der Rest per Infokarte oder QR-Code.",
+    "id": "t1-04"
+   },
+   {
+    "q": "Ein Gast beschwert sich über Lärm und wünscht ein grösseres Zimmer. Wann sagst du ein Upgrade zu?",
+    "o": [
+     "Erst wenn die Verfügbarkeit sicher ist, mit Begründung in Mews",
+     "Sofort, damit der Gast beruhigt ist – die Verfügbarkeit klärt sich",
+     "Nie, Upgrades entscheidet ausschliesslich die Direktion des Hotels",
+     "Nur wenn der Gast mit einer schlechten Bewertung droht"
+    ],
+    "x": "Upgrades erst zusagen, wenn die Verfügbarkeit sicher ist. Preisanpassungen immer in Mews mit Grund und Freigabe dokumentieren.",
+    "id": "t1-05"
+   },
+   {
+    "q": "Was ist die richtige Reihenfolge bei einer Reklamation?",
+    "o": [
+     "Zuhören, zusammenfassen, entschuldigen, Lösung, dokumentieren, Follow-up",
+     "Lösung anbieten, zuhören, dokumentieren, entschuldigen, Follow-up machen",
+     "Entschuldigen, Ursache erklären, zuhören, Lösung, dokumentieren",
+     "Zuhören, Ursache klären, Verantwortliche nennen, Lösung, abschliessen"
+    ],
+    "x": "Service Recovery: erst verstehen, dann entschuldigen ohne Schuldzuweisung, dann lösen, dokumentieren und nachfassen.",
+    "id": "t1-06"
+   },
+   {
+    "q": "Du hast eine Reklamation gelöst. Wann meldest du dich nochmals beim Gast?",
+    "o": [
+     "Nach angemessener Zeit, etwa 20 bis 60 Minuten später",
+     "Erst beim Check-out, um ihn nicht zu stören",
+     "Gar nicht, sonst wirkt der Service aufdringlich",
+     "Am nächsten Morgen mit einer kurzen E-Mail"
+    ],
+    "x": "Ein kurzes Follow-up nach 20–60 Minuten zeigt, dass du dich wirklich kümmerst.",
+    "id": "t1-07"
+   },
+   {
+    "q": "Du gewährst einem Gast wegen eines defekten Föhns einen Preisnachlass. Was muss in Mews dokumentiert sein?",
+    "o": [
+     "Der Grund und die Freigabe für die Preisanpassung",
+     "Nur der neue Betrag, der Grund ist intern nicht nötig",
+     "Der Name der zuständigen Housekeeping-Mitarbeiterin",
+     "Nichts, Nachlässe werden nur mündlich vereinbart"
+    ],
+    "x": "Preisanpassungen immer mit Grund und Freigabe in Mews festhalten.",
+    "id": "t1-08"
+   },
+   {
+    "q": "Ein Gast kritisiert beim Check-out das Frühstück. Was tust du?",
+    "o": [
+     "Kurz nachfragen, entschuldigen und die Lösung dokumentieren",
+     "Erklären, dass das Frühstück von den meisten Gästen gelobt wird",
+     "Danken und die Kritik ohne Notiz einfach weiterziehen lassen",
+     "Auf die Bewertungsplattform verweisen, dort wird es erfasst"
+    ],
+    "x": "Check-out-Standard: Bei Kritik kurz nachfragen, entschuldigen, Lösung dokumentieren.",
+    "id": "t1-09"
+   },
+   {
+    "q": "Was prüfst du vor dem Check-out auf der Rechnung?",
+    "o": [
+     "Logis, F&B, Zusatzleistungen, Steuern, City Tax, Rabatte, Packages",
+     "Nur den Gesamtbetrag, die Details hat das System bereits geprüft",
+     "Nur die Minibar, weil dort am häufigsten Fehler entstehen",
+     "Nur die City Tax, der Rest wird automatisch korrekt verbucht"
+    ],
+    "x": "Eine geprüfte Rechnung verhindert Reklamationen nach der Abreise.",
+    "id": "t1-10"
+   },
+   {
+    "q": "Wann bietest du beim Check-in einen Upsell an?",
+    "o": [
+     "Nur wenn er passt, z. B. Late Check-out oder Upgrade",
+     "Immer, jeder Gast soll alle Zusatzangebote einmal hören",
+     "Nie, Zusatzverkäufe sind Aufgabe des Sales-Teams",
+     "Erst beim Check-out, wenn der Gast entspannt ist"
+    ],
+    "x": "Standard: Upsell nur, wenn er zum Gast passt.",
+    "id": "t1-11"
+   }
+  ],
+  "t2": [
+   {
+    "q": "Wie ist jedes Telefongespräch mit Gästen aufgebaut?",
+    "o": [
+     "Begrüssen – Bedarf – Lösung – Abschluss – Dokumentation",
+     "Begrüssen – Preis nennen – Bedarf – Abschluss – Notiz",
+     "Bedarf – Begrüssen – Lösung – Dokumentation – Abschluss",
+     "Begrüssen – Lösung – Bedarf – Bestätigen – Verabschieden"
+    ],
+    "x": "Der Standard führt jedes Gespräch strukturiert vom Bedarf zur Lösung und endet mit der Dokumentation.",
+    "id": "t2-01"
+   },
+   {
+    "q": "Ein Gast fragt am Telefon nach einem Wochenende im Mai. Wie viele Angebote machst du?",
+    "o": [
+     "1 bis 3 passende Optionen mit klarem Preis",
+     "Alle freien Kategorien, damit er vergleichen kann",
+     "Immer genau eine, mehr verwirrt am Telefon nur",
+     "So viele, wie er möchte, die Preise per Mail"
+    ],
+    "x": "1–3 passende Optionen mit Preis und Inklusivleistungen, dann eine klare Empfehlung.",
+    "id": "t2-02"
+   },
+   {
+    "q": "Was tust du, bevor du dem Gast am Telefon ein Angebot machst?",
+    "o": [
+     "Den Bedarf zusammenfassen und bestätigen lassen",
+     "Den Gast in die Warteschleife legen und Preise suchen",
+     "Direkt den günstigsten verfügbaren Preis nennen",
+     "Zuerst nach der Kreditkarte für die Garantie fragen"
+    ],
+    "x": "«Damit ich sicher bin: … stimmt das so?» – so vermeidest du Missverständnisse.",
+    "id": "t2-03"
+   },
+   {
+    "q": "Ein Gast ruft an und möchte ein Zimmer für Juni buchen. Wo legst du die Reservation an?",
+    "o": [
+     "In Simple Booking",
+     "Direkt in Mews",
+     "In Aleno",
+     "Als Notiz im E-Mail-Postfach"
+    ],
+    "x": "Alle Neureservationen – Telefon, E-Mail oder Walk-in – kommen in Simple Booking.",
+    "id": "t2-04"
+   },
+   {
+    "q": "Welcher Betreff passt zu einer Angebots-E-Mail?",
+    "o": [
+     "«Anfrage 12.–14. Mai | Doppelzimmer»",
+     "«Ihre Anfrage bei uns – vielen herzlichen Dank»",
+     "«Angebot»",
+     "«Re: Re: Fwd: Zimmer?»"
+    ],
+    "x": "Betreff klar: Datum + Thema.",
+    "id": "t2-05"
+   },
+   {
+    "q": "Was gehört in die schriftliche Bestätigung nach einer Telefonreservation?",
+    "o": [
+     "E-Mail, Telefon, Sonderwünsche und Anreisezeit",
+     "Nur Name und gebuchte Zimmerkategorie des Gastes",
+     "Die komplette Preisliste aller Kategorien und Pakete",
+     "Ausweisnummer und Geburtsdatum des Gastes"
+    ],
+    "x": "Die Bestätigung hält Kontakt, Sonderwünsche und Anreisezeit fest.",
+    "id": "t2-06"
+   },
+   {
+    "q": "Wie ist eine gute Angebots-E-Mail aufgebaut?",
+    "o": [
+     "Dank, Zusammenfassung, eine Empfehlung, Bedingungen, Abschlussfrage",
+     "Begrüssung, alle Zimmerkategorien mit der ganzen Preisliste, Gruss",
+     "Preis zuerst, dann Bedingungen, am Schluss eine offene Rückfrage",
+     "Ausführliche Hausbeschreibung, Anfahrt, Preise, Gruss"
+    ],
+    "x": "Danke + Zusammenfassung in einem Satz, eine Empfehlung (optional eine Alternative), Bedingungen kurz, klare Abschlussfrage.",
+    "id": "t2-07"
+   },
+   {
+    "q": "Wie lang sollte eine Angebots-E-Mail höchstens sein?",
+    "o": [
+     "10 bis 15 Zeilen, mit einer Abschlussfrage",
+     "Eine ganze Seite, damit wirklich alles drin ist",
+     "Drei Zeilen, ohne Bedingungen und ohne Abschlussfrage",
+     "Beliebig lang, solange der Betreff stimmt"
+    ],
+    "x": "Kurz halten: 10–15 Zeilen, und jede E-Mail endet mit einer Frage wie «Soll ich fix buchen?».",
+    "id": "t2-08"
+   },
+   {
+    "q": "Du hast dem Gast am Telefon zwei passende Optionen genannt. Wie schliesst du ab?",
+    "o": [
+     "Aktiv fragen: «Soll ich dir das so fix einbuchen?»",
+     "Abwarten, bis der Gast selbst sagt, dass er buchen will",
+     "Das Gespräch beenden und ein Angebot per Post senden",
+     "Den Gast bitten, online selbst zu buchen, falls er will"
+    ],
+    "x": "Abschluss aktiv: Eine klare Frage führt zur Buchung.",
+    "id": "t2-09"
+   }
+  ],
+  "t3": [
+   {
+    "q": "Welche Zimmer reinigst du zuerst?",
+    "o": [
+     "Zimmer für Early Check-in und geplante Anreisen",
+     "Restant-Zimmer der Stammgäste, die länger bleiben",
+     "Public Areas vor der Mittagszeit",
+     "Abreisezimmer in der Reihenfolge der Zimmernummern"
+    ],
+    "x": "Prioritätslogik: Anreise schlägt alles, wenn sie geplant ist.",
+    "id": "t3-01"
+   },
+   {
+    "q": "Die Anreisezimmer sind fertig. Was folgt danach?",
+    "o": [
+     "Abreisezimmer, danach Restant-Zimmer",
+     "Restant-Zimmer, danach Abreisezimmer",
+     "Public Areas, danach alle übrigen Zimmer",
+     "Die Zimmer in der Reihenfolge der Etagen"
+    ],
+    "x": "Priorität 2: Abreise zuerst, Restant danach.",
+    "id": "t3-02"
+   },
+   {
+    "q": "In welche Richtung reinigst du Oberflächen?",
+    "o": [
+     "Von oben nach unten, von sauber nach schmutzig",
+     "Von unten nach oben, von schmutzig nach sauber",
+     "Von der Tür zum Fenster, den Boden zuerst",
+     "Vom Bad zum Bett, die Oberflächen zuletzt"
+    ],
+    "x": "So fällt Schmutz nach unten und wird zum Schluss mit dem Boden entfernt.",
+    "id": "t3-03"
+   },
+   {
+    "q": "In welcher Reihenfolge reinigst du das Badezimmer?",
+    "o": [
+     "Spiegel, Waschbecken, Armaturen, Dusche, WC, Boden",
+     "WC, Dusche, Waschbecken, Spiegel, Boden, Armaturen",
+     "Boden, WC, Dusche, Waschbecken, Spiegel, Armaturen",
+     "Dusche, Boden, WC, Spiegel, Waschbecken, Armaturen"
+    ],
+    "x": "Von oben nach unten und von sauber nach schmutzig, der Boden zuletzt.",
+    "id": "t3-04"
+   },
+   {
+    "q": "Du bemerkst im Zimmer einen tropfenden Wasserhahn. Wann meldest du ihn?",
+    "o": [
+     "Sofort, nicht erst am Schichtende",
+     "Am Schichtende bei der Übergabe",
+     "Erst wenn sich der Gast beschwert",
+     "Beim nächsten Wochenbriefing"
+    ],
+    "x": "Defekte sofort melden, nicht «später».",
+    "id": "t3-05"
+   },
+   {
+    "q": "Im Zimmer riecht es deutlich nach Rauch. Was tust du?",
+    "o": [
+     "Lüften und die Auffälligkeit melden",
+     "Raumspray verwenden und weitermachen",
+     "Nichts, der Geruch verfliegt von selbst",
+     "Das Zimmer trotzdem als «clean» melden"
+    ],
+    "x": "Geruch, Abfluss, Rauch: bei Auffälligkeit melden.",
+    "id": "t3-06"
+   },
+   {
+    "q": "Du findest im Abreisezimmer eine Uhr. Was ist richtig?",
+    "o": [
+     "Sichern, dokumentieren und die Rezeption informieren",
+     "Aufbewahren, bis sich der Gast von selbst bei uns meldet",
+     "Dem nächsten Gast im Zimmer übergeben, er kann es ja weitergeben",
+     "Ohne Notiz ins Regal im Office legen"
+    ],
+    "x": "Lost & Found: sichern, dokumentieren (Datum, Zimmer, Gegenstand, Fundort, Finder), Rezeption informieren.",
+    "id": "t3-07"
+   },
+   {
+    "q": "Jemand ruft an und will ein vergessenes Ladegerät abholen lassen. Was gilt?",
+    "o": [
+     "Ausgabe nur gegen Identifikation oder Bestätigung",
+     "Ausgabe an jede Person, die die Zimmernummer kennt",
+     "Ausgabe nur, wenn der Gegenstand einen hohen Wert hat",
+     "Ausgabe erst nach drei Monaten Lagerung"
+    ],
+    "x": "Fundsachen gibst du nur gegen Identifikation oder Bestätigung gemäss Hausstandard heraus.",
+    "id": "t3-08"
+   },
+   {
+    "q": "Wie machst du den Schlusscheck nach der Zimmerreinigung?",
+    "o": [
+     "Blick von der Tür: symmetrisch, keine Fingerabdrücke, Licht aus",
+     "Kurz das Bett prüfen, der Rest wurde ja bereits gereinigt",
+     "Den Gast bei der Anreise fragen, ob ihm etwas aufgefallen ist",
+     "Fotos machen und an die Rezeption zur Kontrolle schicken"
+    ],
+    "x": "Der Schlusscheck aus Gästesicht: Blick von der Tür aus.",
+    "id": "t3-09"
+   },
+   {
+    "q": "Du hast ein Zimmer fertig gereinigt. Was tust du mit dem Zimmerstatus?",
+    "o": [
+     "Zeitnah aktualisieren (clean, inspected oder defekt)",
+     "Erst am Schichtende alle Zimmer gesammelt melden",
+     "Nichts, die Rezeption sieht das bei der Zuteilung",
+     "Nur melden, wenn ein Gast bereits an der Rezeption wartet"
+    ],
+    "x": "Zwischenmeldungen: Zimmerstatus zeitnah aktualisieren, damit die Rezeption zuteilen kann.",
+    "id": "t3-10"
+   }
+  ],
+  "t4": [
+   {
+    "q": "Wann fragst du nach Allergien und Unverträglichkeiten?",
+    "o": [
+     "Aktiv bei jeder Bestellung",
+     "Nur wenn der Gast etwas erwähnt",
+     "Nur bei Kindern und Gruppen",
+     "Nur bei Gerichten mit Nüssen"
+    ],
+    "x": "«Gibt es Allergien oder Unverträglichkeiten, die wir beachten sollen?» – immer aktiv fragen.",
+    "id": "t4-01"
+   },
+   {
+    "q": "Ein Gast fragt, ob das Risotto glutenfrei ist. Du bist nicht sicher. Was tust du?",
+    "o": [
+     "In der Küche nachfragen, bevor du etwas zusagst",
+     "«Kein Problem» sagen, Risotto ist meistens glutenfrei",
+     "Ein anderes Gericht empfehlen, ohne nachzufragen",
+     "Erklären, dass Allergien auf eigenes Risiko gehen"
+    ],
+    "x": "Bei Allergien niemals «kein Problem» ohne Check – immer prüfen oder die Küche fragen.",
+    "id": "t4-02"
+   },
+   {
+    "q": "Die Gäste sitzen. Was bietest du zuerst an?",
+    "o": [
+     "Getränke: Wasser und kurz die Aperitif-Optionen",
+     "Die Tageskarte mit allen Gerichten im Detail erklären",
+     "Gleich die Bestellung für alle Gänge auf einmal aufnehmen",
+     "Die Zahlungsart und das Splitten der Rechnung"
+    ],
+    "x": "Getränke zuerst: Wasser anbieten, Aperitif kurz nennen.",
+    "id": "t4-03"
+   },
+   {
+    "q": "Wann fragst du nach dem Servieren, ob alles passt?",
+    "o": [
+     "Nach 2 bis 3 Minuten",
+     "Nach dem Hauptgang",
+     "Erst beim Abräumen",
+     "Nur wenn der Gast winkt"
+    ],
+    "x": "Wer zu spät fragt, verpasst die Chance zur Korrektur.",
+    "id": "t4-04"
+   },
+   {
+    "q": "Wann räumst du die Teller an einem Tisch ab?",
+    "o": [
+     "Wenn alle am Tisch fertig sind",
+     "Sobald ein Gast fertig ist",
+     "Nach genau 15 Minuten",
+     "Wenn der nächste Gang bereit ist"
+    ],
+    "x": "Erst abräumen, wenn alle fertig sind – ausser der Gast wünscht es anders.",
+    "id": "t4-05"
+   },
+   {
+    "q": "Ein Gast fragt nach einer Empfehlung. Wie gehst du vor?",
+    "o": [
+     "Eine klare Empfehlung geben, dann entscheidet der Gast",
+     "Fünf Gerichte nennen, damit er wirklich die freie Wahl hat",
+     "Keine Empfehlung, der Gast soll ganz in Ruhe selbst wählen",
+     "Das teuerste Gericht der Karte empfehlen, das lohnt sich"
+    ],
+    "x": "Formulierung im Standard: «Wenn du etwas Frisches möchtest, würde ich dir [Gericht] empfehlen.»",
+    "id": "t4-06"
+   },
+   {
+    "q": "Ein Gast sagt, sein Steak sei zu durch. Wie reagierst du?",
+    "o": [
+     "Zuhören, entschuldigen, neue Portion oder Alternative anbieten",
+     "Erklären, dass das Fleisch gemäss Rezept korrekt zubereitet wurde",
+     "Den Koch an den Tisch holen und selbst nichts weiter dazu sagen",
+     "Sofort einen Rabatt geben, ohne nachzufragen"
+    ],
+    "x": "Service Recovery: zuhören, entschuldigen, Lösung anbieten, später nachfassen.",
+    "id": "t4-07"
+   },
+   {
+    "q": "Was heisst «in Wegen arbeiten»?",
+    "o": [
+     "Jeden Weg mit einer klaren Zielkette verbinden",
+     "Möglichst viele Wege in kurzer Zeit gehen",
+     "Immer denselben Weg durch das Lokal nehmen",
+     "Gäste auf dem Weg zum Tisch begleiten"
+    ],
+    "x": "Merksatz im Standard: Immer in Wegen arbeiten – 1 Weg = 1 Zielkette.",
+    "id": "t4-08"
+   },
+   {
+    "q": "Was erledigst du vor dem Service?",
+    "o": [
+     "Station kennen, Tische prüfen, Briefing lesen, Kasse bereit",
+     "Nur die Tische eindecken, das Briefing folgt im Service",
+     "Die Bestellungen der Stammgäste schon vorbereiten",
+     "Die Getränkekarte lernen und dann kurz Pause machen"
+    ],
+    "x": "Vorbereitung: Station, Tische (Sauberkeit, Besteck, Gläser), Briefing (Specials, Allergene, Ausverkäufe), Zahlterminal und Kasse.",
+    "id": "t4-09"
+   },
+   {
+    "q": "Ein Gast möchte sein Gericht ohne Zwiebeln und mit extra Sauce. Was gilt?",
+    "o": [
+     "Den Wunsch wiederholen und nur zusagen, wenn du sicher bist",
+     "Sofort zusagen, die Küche macht das in der Regel problemlos",
+     "Ablehnen, Änderungen an Gerichten sind grundsätzlich nicht möglich",
+     "Notieren und dem Gast sagen, er merke es dann beim Essen"
+    ],
+    "x": "Bestellaufnahme: Sonderwünsche sauber wiederholen und nur zusagen, wenn du sicher bist.",
+    "id": "t4-10"
+   }
+  ],
+  "t5": [
+   {
+    "q": "Nach welchem Schema schreibst du eine Übergabe-Notiz?",
+    "o": [
+     "Was? Wo? Wann? Wer? Status? Nächster Schritt?",
+     "Wer? Warum? Wie viel? Wann? Wo? Wer ist schuld?",
+     "Was? Wie? Warum? Wer? Wann? Wie viel?",
+     "Wer? Was? Wo? Ursache? Schuld? Lösung?"
+    ],
+    "x": "So kann die nächste Schicht übernehmen, ohne nachzufragen.",
+    "id": "t5-01"
+   },
+   {
+    "q": "Welche Bereiche deckt eine vollständige Schichtübergabe ab?",
+    "o": [
+     "Gäste, Zimmer, Technik, Events/F&B, Kasse, Sicherheit",
+     "Gäste, Wetter, Personal, Einkauf, Kasse, Parkplatz",
+     "Zimmer, Marketing, Gäste, Lieferanten, Kasse, Social Media",
+     "Gäste, Zimmer, Freizeit, Dienstplan, Kasse, Werbung"
+    ],
+    "x": "Sechs Kategorien: Gäste, Zimmer, Technik/IT, Events/F&B, Kasse, Sicherheit.",
+    "id": "t5-02"
+   },
+   {
+    "q": "Welche Übergabe-Notiz entspricht dem Standard?",
+    "o": [
+     "Zi. 214: Lüftung brummt seit 20:30, Ticket offen, Rückmeldung bis 22:00",
+     "Zi. 214: Gast unzufrieden, irgendwas mit Technik, bitte im Auge behalten",
+     "Lüftung im 2. Stock macht Geräusche, Technik kommt irgendwann vorbei",
+     "Zi. 214: Gast hat reklamiert, ich habe gesagt, es kommt bald jemand"
+    ],
+    "x": "Was, wo, seit wann, Status und nächster Schritt – alles in einem Satz.",
+    "id": "t5-03"
+   },
+   {
+    "q": "Wann eskalierst du sofort an die Leitung?",
+    "o": [
+     "Bei Gefahr für Gesundheit oder Sicherheit und bei Datenschutzvorfällen",
+     "Bei jeder Reklamation, auch wenn sie am Desk bereits gelöst werden konnte",
+     "Wenn ein Gast ausdrücklich nach der Direktion oder dem Inhaber fragt",
+     "Erst nach drei erfolglosen Lösungsversuchen am Desk"
+    ],
+    "x": "Sofort eskalieren: Gesundheits- oder Sicherheitsgefahr, Datenschutzvorfall, grosse Kompensation, Systemausfall mit Einfluss auf Check-ins.",
+    "id": "t5-04"
+   },
+   {
+    "q": "Ein Engpass im Housekeeping verzögert Check-ins um 15 Minuten. Wie gehst du vor?",
+    "o": [
+     "Erst intern mit Housekeeping klären, bei Blockade an die Leitung",
+     "Sofort die Geschäftsleitung anrufen und über die Verspätung informieren",
+     "Nichts unternehmen, das erledigt sich von selbst",
+     "Die Gäste vorsorglich und ohne Rückfrage an einen anderen Betrieb verweisen"
+    ],
+    "x": "Operative Probleme zuerst intern klären, die Leitung erst, wenn es blockiert.",
+    "id": "t5-05"
+   },
+   {
+    "q": "Das Kassensystem hat eine Störung. Was ist richtig?",
+    "o": [
+     "Dokumentieren, Ticket erstellen, Workaround kommunizieren",
+     "Neu starten und niemandem etwas davon sagen",
+     "Warten, bis die IT von selbst reagiert",
+     "Das Problem gesammelt erst am Schichtende melden"
+    ],
+    "x": "IT/Tech: Störung dokumentieren, Ticket erstellen, Workaround im Team kommunizieren.",
+    "id": "t5-06"
+   },
+   {
+    "q": "Ein Anrufer fragt nach der Zimmernummer seiner Kollegin. Was tust du?",
+    "o": [
+     "Keine Auskunft ohne Identitätscheck",
+     "Auskunft geben, wenn er ihren Namen kennt",
+     "Die Nummer nennen, aber leise",
+     "Die Nummer nennen und dann verbinden"
+    ],
+    "x": "Telefon: keine Buchungsdetails ohne Identitätscheck.",
+    "id": "t5-07"
+   },
+   {
+    "q": "Du gehst kurz vom Desk weg. Was ist richtig?",
+    "o": [
+     "Bildschirm sperren und keine Unterlagen offen liegen lassen",
+     "Den Bildschirm laufen lassen, du bist ja in zwei Minuten zurück",
+     "Einen Gast bitten, kurz auf den Desk und das Telefon aufzupassen",
+     "Die Meldescheine stapeln, damit es am Desk ordentlich aussieht"
+    ],
+    "x": "Datenschutz am Desk: Bildschirm sperren, Rechnungen und Meldescheine nie offen liegen lassen.",
+    "id": "t5-08"
+   },
+   {
+    "q": "Mehrere Gäste stehen am Desk, ein Gast fragt nach seinem Schlüssel. Was beachtest du?",
+    "o": [
+     "Die Zimmernummer nicht laut sagen, wenn andere mithören",
+     "Die Zimmernummer laut wiederholen, damit nichts verwechselt wird",
+     "Den Gast bitten, seine Zimmernummer laut zu nennen",
+     "Den Schlüssel ohne weitere Prüfung über den Desk reichen"
+    ],
+    "x": "Datenschutz: keine Zimmernummern laut sagen, wenn viele Leute mithören können.",
+    "id": "t5-09"
+   }
+  ],
+  "t6": [
+   {
+    "q": "Wie läuft ein Seminar oder Event bei uns ab?",
+    "o": [
+     "Anfrage, Angebot, Bestätigung, Ablaufplan, Durchführung, Abrechnung, Feedback",
+     "Anfrage, Bestätigung, Angebot, Durchführung, Ablaufplan, Feedback, Abrechnung",
+     "Angebot, Anfrage, Ablaufplan, Bestätigung, Abrechnung, Durchführung, Feedback",
+     "Anfrage, Angebot, Durchführung, Bestätigung, Abrechnung, Ablaufplan, Feedback"
+    ],
+    "x": "Der Standardablauf führt von der Anfrage bis zum Feedback.",
+    "id": "t6-01"
+   },
+   {
+    "q": "Wie viel Vorlauf gilt bei Seminaren mindestens?",
+    "o": [
+     "1 Monat vor Eventbeginn",
+     "1 Woche vor Eventbeginn",
+     "2 Wochen vor Eventbeginn",
+     "3 Monate vor Eventbeginn"
+    ],
+    "x": "Mindestens 1 Monat Vorlauf vor Eventbeginn.",
+    "id": "t6-02"
+   },
+   {
+    "q": "Eine Firma fragt nach einem Seminar. Womit beginnst du?",
+    "o": [
+     "Mit dem Bedarf, dann passend anbieten",
+     "Mit dem Preis, damit es keine Überraschung gibt",
+     "Mit dem grössten Raum, damit es sicher reicht",
+     "Mit einem Standardpaket für alle Anfragen"
+    ],
+    "x": "Erst Bedarf klären, dann anbieten – nie mit dem Preis beginnen.",
+    "id": "t6-03"
+   },
+   {
+    "q": "Was musst du bei jeder Eventanfrage zusätzlich abfragen?",
+    "o": [
+     "Aufbau-, Abbau- und Pausenzeiten",
+     "Die Anreise der Referentin per Bahn",
+     "Die Kleidervorschrift für die Gäste",
+     "Das Firmenlogo für die Rechnung"
+    ],
+    "x": "Aufbau, Abbau und Pausenzeiten werden oft vergessen – immer abfragen.",
+    "id": "t6-04"
+   },
+   {
+    "q": "Was prüfst du 30 Minuten vor Eventbeginn?",
+    "o": [
+     "Raum, Technik, Material, Verpflegung, Beschilderung, Kontaktperson",
+     "Nur, ob der Raum offen und geheizt ist",
+     "Die Rechnung und die Zahlungsbedingungen mit dem Kunden",
+     "Die Bewertungen und das Feedback des letzten Events"
+    ],
+    "x": "Der 30-Minuten-Check deckt Setup, Technik, Material, Break, Wegeleitung und Kontaktperson ab.",
+    "id": "t6-05"
+   },
+   {
+    "q": "Welche Technik testest du vor dem Start?",
+    "o": [
+     "Beamer, Audio, WLAN und Adapter",
+     "Nur, ob der Beamer startet",
+     "Nichts, das macht der Kunde selbst",
+     "Nur das WLAN-Passwort"
+    ],
+    "x": "Technik vollständig testen: Beamer, Audio, WLAN, Adapter.",
+    "id": "t6-06"
+   },
+   {
+    "q": "Was gehört zur Nachbearbeitung eines Events?",
+    "o": [
+     "Abrechnung prüfen, Feedback holen, Learnings festhalten, Wiederbuchung",
+     "Raum aufräumen, Rechnung senden und den Kunden danach nicht weiter stören",
+     "Feedback nur einholen, wenn es Probleme gab, sonst einfach abschliessen",
+     "Rechnung pauschal stellen und Details auf Nachfrage liefern"
+    ],
+    "x": "Abrechnung prüfen, Feedback, interne Learnings und aktiv die Wiederbuchung anstossen.",
+    "id": "t6-07"
+   },
+   {
+    "q": "Welche Grunddaten nimmst du bei einer Eventanfrage auf?",
+    "o": [
+     "Datum, Zeiten, Personen, Anlass, Firma, Kontakt, Rechnungsadresse",
+     "Nur Datum und Personenzahl, der Rest klärt sich dann vor Ort",
+     "Budget und Wunschmenü, damit du gleich ein Angebot machen kannst",
+     "Nur den Firmennamen und die Telefonnummer der Assistenz"
+    ],
+    "x": "Grunddaten: Datum(e), Start/Ende, Personenanzahl, Anlass, Firma, Kontaktperson, Rechnungsadresse.",
+    "id": "t6-08"
+   }
+  ],
+  "t7": [
+   {
+    "q": "Ein Walk-in-Gast möchte für heute Nacht ein Zimmer. Wo legst du die Reservation an?",
+    "o": [
+     "In Simple Booking",
+     "Direkt in Mews (PMS)",
+     "In Aleno",
+     "In Booking.com"
+    ],
+    "x": "Auch Walk-ins: Neureservationen immer in Simple Booking.",
+    "id": "t7-01"
+   },
+   {
+    "q": "Welches System ist führend für Tischplan, Kapazität und No-Shows im Restaurant?",
+    "o": [
+     "Aleno",
+     "Mews",
+     "Simple Booking",
+     "Salto"
+    ],
+    "x": "Aleno ist das führende System fürs Restaurant.",
+    "id": "t7-02"
+   },
+   {
+    "q": "Wo werden Schlüsselkarten erstellt und gesperrt?",
+    "o": [
+     "In Salto",
+     "In Mews",
+     "In Aleno",
+     "In Simple Booking"
+    ],
+    "x": "Salto ist zuständig für Schlüsselkarte, Zutritt und Sperrung.",
+    "id": "t7-03"
+   },
+   {
+    "q": "Wo passt du Gastdaten und die Rechnung eines Aufenthalts an?",
+    "o": [
+     "In Mews (PMS)",
+     "In Simple Booking",
+     "In Aleno",
+     "In Booking.com"
+    ],
+    "x": "Mews ist das führende System für Zimmer/Stay, Gastdaten und Rechnung.",
+    "id": "t7-04"
+   },
+   {
+    "q": "Bis wann müssen virtuelle Kreditkarten (VCC) von Booking.com belastet sein?",
+    "o": [
+     "Vor der Ankunft des Gastes",
+     "Nach dem Check-out des Gastes",
+     "Innerhalb von 30 Tagen nach Check-in",
+     "Am Monatsende gesammelt"
+    ],
+    "x": "Alle VCCs müssen vor der Ankunft belastet werden – täglich die kommenden Anreisen prüfen.",
+    "id": "t7-05"
+   },
+   {
+    "q": "Ein Gast storniert über Booking.com. Was prüfst du?",
+    "o": [
+     "Ob es dort offiziell bestätigt ist, danach PMS-Abgleich",
+     "Nichts, die Stornierung läuft automatisch",
+     "Ob der Gast einen Grund angegeben hat",
+     "Ob die Bewertung des Gastes positiv war"
+    ],
+    "x": "Änderungen und Stornos: erst in Booking.com bestätigt, dann mit dem PMS abgleichen.",
+    "id": "t7-06"
+   },
+   {
+    "q": "Eine Buchung ist in Booking.com sichtbar, aber nicht im PMS. Was tust du?",
+    "o": [
+     "Buchungsnummer und Zeitstempel sammeln und ein Ticket erstellen",
+     "Die Buchung ohne Rücksprache manuell im PMS anlegen und weiterarbeiten",
+     "Abwarten, das gleicht sich über Nacht zwischen den Systemen von selbst ab",
+     "Den Gast bitten, die Buchung nochmals zu machen"
+    ],
+    "x": "Fehler und Abweichungen laufen als Helpdesk-Ticket – mit Buchungsnummer, Zeitpunkt und Screenshots.",
+    "id": "t7-07"
+   },
+   {
+    "q": "Was gehört in ein gutes IT-Ticket?",
+    "o": [
+     "Ziel, Fehlertext, seit wann, wer betroffen, IDs, Screenshots",
+     "Nur das System und die Dringlichkeit",
+     "Eine kurze Beschreibung und die Telefonnummer",
+     "Die Fehlermeldung und der Name der Kollegin"
+    ],
+    "x": "Was wollte ich tun? Was passiert stattdessen? Seit wann? Wen betrifft es? IDs, Screenshots.",
+    "id": "t7-08"
+   },
+   {
+    "q": "Simple Booking ist ausgefallen, und ein Gast will sofort buchen. Was ist richtig?",
+    "o": [
+     "Ausnahmsweise direkt in Mews anlegen und es intern melden",
+     "Den Gast bitten, morgen nochmals anzurufen, wenn das System läuft",
+     "In Mews anlegen und es nicht weitergeben, damit kein Aufwand entsteht",
+     "Die Buchung auf Papier notieren und irgendwann später im System erfassen"
+    ],
+    "x": "Nur im Ausnahmefall (Systemausfall) direkt in Mews – dann intern melden.",
+    "id": "t7-09"
+   },
+   {
+    "q": "Ein Gast schickt über Booking.com einen Sonderwunsch. Wohin damit?",
+    "o": [
+     "Als kurze Notiz im Aufenthalt ins PMS übertragen",
+     "In die Antwort an den Gast, sonst nirgends",
+     "Auf einen Zettel am Desk für die nächste Schicht",
+     "Nirgends, Booking.com leitet ihn automatisch weiter"
+    ],
+    "x": "Sonderwünsche gehören als kurze Notiz in den Aufenthalt im PMS.",
+    "id": "t7-10"
+   }
+  ]
+ },
+ "ki": {
+  "m1": [
+   {
+    "q": "Was beschreibt die Arbeitsweise eines Sprachmodells (LLM) am besten?",
+    "o": [
+     "Es berechnet das wahrscheinlichste nächste Wort aus gelernten Mustern",
+     "Es schlägt jede Antwort in einer geprüften Faktendatenbank nach",
+     "Es versteht Sprache wie ein Mensch und prüft selbst auf Wahrheit",
+     "Es übernimmt passende Textstellen eins zu eins aus dem Internet"
+    ],
+    "x": "Ein LLM optimiert auf Plausibilität, nicht auf Wahrheit – deshalb bleibt die Prüfung beim Menschen.",
+    "id": "m1-01"
+   },
+   {
+    "q": "Die KI schreibt eine Antwort an einen Gast und nennt konkrete Stornofristen. Was tust du?",
+    "o": [
+     "Die Fristen gegen unsere Bedingungen prüfen und erst dann senden",
+     "Direkt senden, die KI hat die Bedingungen sicher richtig übernommen",
+     "Den Text verwerfen, weil KI grundsätzlich keine Gästemails schreiben darf",
+     "Nur den Ton anpassen, die Fakten stimmen bei KI in der Regel"
+    ],
+    "x": "Stornobedingungen, Preise und Allergene sind typische Stellen, an denen KI erfindet.",
+    "id": "m1-02"
+   },
+   {
+    "q": "Welche Eingabe in ein öffentliches, nicht freigegebenes KI-Tool ist in Ordnung?",
+    "o": [
+     "«Gast, 2 Nächte, Doppelzimmer, beschwert sich über Lärm»",
+     "«Herr Weber, weber@mail.ch, Zimmer 12, beschwert sich»",
+     "«Lohnliste Service Dezember, bitte als Tabelle formatieren»",
+     "«Kreditkarte 4417… für die Buchungsbestätigung von Frau Meier»"
+    ],
+    "x": "Anonymisierte Situationen sind unproblematisch; Namen, Kontakt-, Zahlungs- und Lohndaten nicht.",
+    "id": "m1-03"
+   },
+   {
+    "q": "Was bedeutet «Halluzination» bei generativer KI?",
+    "o": [
+     "Die KI erfindet plausibel klingende, aber falsche Angaben",
+     "Die KI verweigert die Antwort auf eine heikle Frage",
+     "Die KI antwortet unerwartet in einer anderen Sprache",
+     "Die KI wiederholt denselben Satz mehrmals hintereinander"
+    ],
+    "x": "Halluzinationen klingen überzeugend – darum Fakten immer gegen eigene Unterlagen prüfen.",
+    "id": "m1-04"
+   },
+   {
+    "q": "Zählt eine KI-Funktion im PMS oder Channel-Manager zum KI-Einsatz des Betriebs?",
+    "o": [
+     "Ja, auch eingebettete KI gehört dazu und ins Inventar",
+     "Nein, eingebaute Funktionen verantwortet allein der Anbieter",
+     "Nein, zum KI-Einsatz zählen nur Chatbots mit Gästekontakt",
+     "Nur dann, wenn die Funktion zusätzlich etwas kostet"
+    ],
+    "x": "Auch eingebettete KI (Prognosen, Textvorschläge) ist KI-Einsatz und gehört ins Inventar.",
+    "id": "m1-05"
+   },
+   {
+    "q": "Eine Kollegin bittet die KI um Texte für eine Stellenanzeige. Worauf achtest du besonders?",
+    "o": [
+     "Auf faire, neutrale Formulierungen ohne Klischees",
+     "Darauf, dass der Text möglichst lang und ausführlich ist",
+     "Darauf, dass die KI möglichst keine Fachbegriffe verwendet",
+     "Darauf, dass der Text in Englisch geschrieben ist"
+    ],
+    "x": "Modelle übernehmen Klischees aus Trainingsdaten (Bias). Bei Texten über Menschen genau hinschauen.",
+    "id": "m1-06"
+   },
+   {
+    "q": "Wer ist verantwortlich für einen KI-Text, der an Gäste geht?",
+    "o": [
+     "Die Person, die ihn prüft und versendet",
+     "Der Anbieter des KI-Tools",
+     "Die IT-Abteilung des Betriebs",
+     "Niemand, weil der Text automatisch entstand"
+    ],
+    "x": "Goldene Regel 4: Verantwortlich ist immer der Mensch, der versendet oder veröffentlicht.",
+    "id": "m1-07"
+   },
+   {
+    "q": "Ihr wollt für Social Media ein KI-Bild im Stil einer bekannten Marke mit deren Logo. Was gilt?",
+    "o": [
+     "Tabu – fremde Marken und Logos verletzen Rechte Dritter",
+     "Erlaubt, solange das Bild als KI-generiert markiert ist",
+     "Erlaubt, wenn das Bild nur eine Woche online bleibt",
+     "Erlaubt, weil KI-Bilder keinen Urheber haben"
+    ],
+    "x": "KI-Bilder mit fremden Logos oder im Stil bekannter Marken sind tabu.",
+    "id": "m1-08"
+   }
+  ],
+  "m2": [
+   {
+    "q": "Euer Hotel nutzt einen Website-Chatbot eines externen Herstellers. Welche Rolle habt ihr nach dem AI Act?",
+    "o": [
+     "Betreiber (Deployer)",
+     "Anbieter (Provider)",
+     "Importeur (Importer)",
+     "Händler (Distributor)"
+    ],
+    "x": "Wer ein KI-System in eigener Verantwortung einsetzt, ist Betreiber.",
+    "id": "m2-01"
+   },
+   {
+    "q": "Wann kann der AI Act auch einen Schweizer Betrieb erfassen?",
+    "o": [
+     "Wenn der Output eines KI-Systems in der EU verwendet wird",
+     "Nur wenn der Betrieb Mitglied eines EU-Verbands ist",
+     "Immer, weil die Schweiz den AI Act übernommen hat",
+     "Nie, der AI Act gilt nur für Firmen mit EU-Sitz"
+    ],
+    "x": "Art. 2 knüpft an die Verwendung des Outputs in der EU an. Wie weit das reicht, ist im Einzelfall noch offen.",
+    "id": "m2-02"
+   },
+   {
+    "q": "Eine Kamera soll die Stimmung der Mitarbeitenden im Service analysieren. Wie ist das einzuordnen?",
+    "o": [
+     "Verboten – Emotionserkennung am Arbeitsplatz",
+     "Hochrisiko – mit Auflagen und Aufsicht erlaubt",
+     "Begrenztes Risiko – nur kennzeichnen",
+     "Minimales Risiko – reine Statistik"
+    ],
+    "x": "Emotionserkennung am Arbeitsplatz ist eine verbotene Praxis (ausser aus medizinischen oder Sicherheitsgründen).",
+    "id": "m2-03"
+   },
+   {
+    "q": "In welche Risikoklasse fällt ein Website-Chatbot für Gästefragen typischerweise?",
+    "o": [
+     "Begrenztes Risiko mit Transparenzpflicht",
+     "Hochrisiko mit Konformitätsbewertung und Registrierung",
+     "Minimales Risiko ohne jede Pflicht",
+     "Verbotene Praxis nach Art. 5"
+    ],
+    "x": "Chatbots fallen unter die Transparenzpflichten nach Art. 50.",
+    "id": "m2-04"
+   },
+   {
+    "q": "Welches Tool wäre nach dem AI Act ein Hochrisiko-System?",
+    "o": [
+     "KI, die Bewerbungen vorsortiert und Personen auswählt",
+     "KI, die Speisekarten ins Englische übersetzt",
+     "KI, die Spam aus dem Reservations-Postfach filtert",
+     "KI, die Entwürfe für Social-Media-Posts schreibt"
+    ],
+    "x": "KI in Personalauswahl und Leistungsbewertung gehört zu Anhang III (Hochrisiko).",
+    "id": "m2-05"
+   },
+   {
+    "q": "Ab wann gelten die Hochrisiko-Pflichten für Systeme wie KI in der Personalauswahl?",
+    "o": [
+     "Ab 2. Dezember 2027",
+     "Seit 2. August 2026",
+     "Seit 2. Februar 2025",
+     "Erst ab 2. August 2030"
+    ],
+    "x": "Der Digital Omnibus hat die Hochrisiko-Pflichten für Anhang-III-Systeme auf 2. Dezember 2027 verschoben.",
+    "id": "m2-06"
+   },
+   {
+    "q": "Wie hoch sind die Bussgelder für KMU bei Verstössen gegen Transparenzpflichten höchstens?",
+    "o": [
+     "Der tiefere Wert von 15 Mio. € oder 3 % des Umsatzes",
+     "Der höhere Wert von 15 Mio. € oder 3 % des weltweiten Umsatzes",
+     "Pauschal 35 Mio. €, unabhängig von der Grösse des Betriebs",
+     "Es gibt für KMU im AI Act grundsätzlich keine Bussgelder"
+    ],
+    "x": "Für KMU gilt jeweils der tiefere der beiden Beträge.",
+    "id": "m2-07"
+   },
+   {
+    "q": "Was gilt in der Schweiz Stand Dezember 2026?",
+    "o": [
+     "Kein eigenes KI-Gesetz, aber das DSG gilt auch für KI",
+     "Ein eigenes KI-Gesetz ist seit Anfang 2025 schweizweit in Kraft",
+     "Der AI Act gilt in der Schweiz direkt, genau wie in der EU",
+     "Für KI gelten in der Schweiz derzeit überhaupt keine Regeln"
+    ],
+    "x": "Die Schweiz setzt auf einen sektoriellen Ansatz; die Vernehmlassung ist für 2027 geplant. Das DSG gilt bereits heute.",
+    "id": "m2-08"
+   }
+  ],
+  "m3": [
+   {
+    "q": "Was verlangt Art. 4 AI Act seit dem Digital Omnibus von Betrieben?",
+    "o": [
+     "Massnahmen, die die KI-Kompetenz der Mitarbeitenden fördern",
+     "Ein staatlich anerkanntes Zertifikat für alle Mitarbeitenden",
+     "Eine Prüfung durch die Behörde vor dem ersten KI-Einsatz",
+     "Ein Mindestniveau, das jede Person einzeln nachweisen muss"
+    ],
+    "x": "Art. 4 verlangt Massnahmen zur Förderung der KI-Kompetenz – kein Zertifikat und kein Mindestniveau pro Person.",
+    "id": "m3-01"
+   },
+   {
+    "q": "Für wen soll ein Betrieb nach Art. 4 KI-Kompetenz fördern?",
+    "o": [
+     "Für alle, die im Auftrag des Betriebs mit KI arbeiten – auch Aushilfen",
+     "Nur für fest angestellte Personen im Büro und in der Verwaltung",
+     "Nur für die Geschäftsleitung und die IT-verantwortliche Person im Betrieb",
+     "Nur für Betriebe ab 50 Mitarbeitenden"
+    ],
+    "x": "Art. 4 kennt keine Grössengrenze und umfasst auch Aushilfen und Externe.",
+    "id": "m3-02"
+   },
+   {
+    "q": "Was bedeutet «rollengerecht» bei der KI-Schulung?",
+    "o": [
+     "Inhalt passend zu Rolle, Vorwissen und Einsatz",
+     "Alle machen exakt dieselbe Schulung, unabhängig von der Rolle",
+     "Nur Führungskräfte werden geschult, sie geben es dann weiter",
+     "Jede Rolle wählt ihre Inhalte frei und selbst aus"
+    ],
+    "x": "Die Rezeption braucht anderes Wissen als die Person, die Tools freigibt.",
+    "id": "m3-03"
+   },
+   {
+    "q": "Welche Angaben gehören mindestens in einen Schulungsnachweis?",
+    "o": [
+     "Wer, wann und wie lange, welche Inhalte, welches Ergebnis",
+     "Name, Abteilung, Geburtsdatum, private Adresse und AHV-Nummer",
+     "Nur das Datum der Schulung und die Unterschrift der Leitung",
+     "Nur der Name und die Anzahl der Fehlversuche"
+    ],
+    "x": "Ein belastbarer Nachweis beantwortet wer, wann/Umfang, welche Inhalte und mit welchem Ergebnis.",
+    "id": "m3-04"
+   },
+   {
+    "q": "Ein Saisonmitarbeiter startet nächste Woche und soll Gästemails mit KI-Hilfe beantworten. Was gilt?",
+    "o": [
+     "Vor dem KI-Einsatz rollengerecht schulen und dokumentieren",
+     "Saisonkräfte sind von Art. 4 ausgenommen",
+     "Schulung erst nach Ablauf der Probezeit",
+     "Eine mündliche Kurzinfo ohne Doku genügt"
+    ],
+    "x": "Neue Mitarbeitende: Schulung innerhalb der ersten 30 Tage, vor dem ersten KI-Einsatz – mit Nachweis.",
+    "id": "m3-05"
+   },
+   {
+    "q": "Warum ist eine jährliche Auffrischung sinnvoll?",
+    "o": [
+     "Tools, Risiken und Regeln ändern sich laufend",
+     "Weil das Zertifikat sonst automatisch verfällt",
+     "Weil die EU jedes Jahr eine Prüfung verlangt",
+     "Weil das Gesetz einen festen Rhythmus vorschreibt"
+    ],
+    "x": "Das Gesetz nennt keinen Rhythmus, aber Kompetenz muss aktuell bleiben – siehe Omnibus 2026.",
+    "id": "m3-06"
+   },
+   {
+    "q": "Was gilt zusätzlich, wenn ein Betrieb ein Hochrisiko-System betreibt?",
+    "o": [
+     "Für die Aufsicht braucht es geschulte, kompetente Personen",
+     "Es genügt die allgemeine Schulung nach Art. 4 für alle Mitarbeitenden",
+     "Die Verantwortung liegt dann vollständig und allein beim Anbieter",
+     "Hochrisiko-Systeme dürfen Betriebe gar nicht nutzen"
+    ],
+    "x": "Art. 26 verlangt für die menschliche Aufsicht Personen mit der nötigen Kompetenz und Schulung.",
+    "id": "m3-07"
+   },
+   {
+    "q": "Welcher Satz über Art. 4 ist ein Irrtum?",
+    "o": [
+     "«Wir sind zu klein für den AI Act»",
+     "«Auch ChatGPT-Nutzung zählt als KI-Einsatz»",
+     "«Kompetenz muss aktuell bleiben»",
+     "«Auch Aushilfen gehören dazu»"
+    ],
+    "x": "Art. 4 kennt keine Grössengrenze.",
+    "id": "m3-08"
+   }
+  ],
+  "m4": [
+   {
+    "q": "Warum braucht ein Betrieb ein KI-Inventar?",
+    "o": [
+     "Weil man nur steuern und absichern kann, was man kennt",
+     "Weil die Aufsichtsbehörde jährlich eine vollständige Kopie verlangt",
+     "Weil sonst die Lizenzen der eingesetzten Tools ungültig werden",
+     "Weil es nur für die Buchhaltung gebraucht wird"
+    ],
+    "x": "Das Inventar ist die Basis für Risikobewertung, Schulung und Nachweise.",
+    "id": "m4-01"
+   },
+   {
+    "q": "Eine Mitarbeiterin formuliert mit ihrer privaten ChatGPT-App die Beschwerde eines namentlich genannten Gastes um. Was ist das Kernproblem?",
+    "o": [
+     "Gästedaten landen ohne Vertrag und Kontrolle bei einem Drittanbieter",
+     "Die private App liefert schlechtere Antworten",
+     "Private Apps sind langsamer als die Firmenversion",
+     "Die Antwort ist dann nicht auf Schweizerdeutsch"
+    ],
+    "x": "Schatten-KI: keine Vereinbarung, kein Inventar, kein Nachweis – und der Betrieb haftet trotzdem.",
+    "id": "m4-02"
+   },
+   {
+    "q": "Welche Risikofrage führt am ehesten direkt zu «Rot»?",
+    "o": [
+     "Bewertet oder entscheidet das System über Menschen?",
+     "Wird der Output auf Social Media oder der Website veröffentlicht?",
+     "Interagiert das System selbstständig mit Gästen?",
+     "Bietet der Anbieter zusätzlich auch eine App für das Handy an?"
+    ],
+    "x": "Entscheidungen über Menschen oder unklarer Datenumgang: Stopp, vertieft prüfen.",
+    "id": "m4-03"
+   },
+   {
+    "q": "Ein Website-Chatbot: Gäste geben evtl. Namen ein, er antwortet selbstständig, ein AVV liegt vor. Welche Ampel?",
+    "o": [
+     "Gelb – freigeben mit Kennzeichnung und Eskalation an Menschen",
+     "Grün – freigeben ohne weitere Auflagen",
+     "Rot – Stopp und Freigabe nur durch die Geschäftsleitung nach Prüfung",
+     "Keine Ampel nötig, Chatbots sind ausgenommen"
+    ],
+    "x": "Gästekontakt führt zu Gelb: Kennzeichnung, Prüfprozess, Übergabe an Menschen.",
+    "id": "m4-04"
+   },
+   {
+    "q": "Wie oft sollte das KI-Inventar mindestens überprüft werden?",
+    "o": [
+     "Quartalsweise und sofort bei neuen Tools oder Vorfällen",
+     "Einmal jährlich im Rahmen des Jahresabschlusses",
+     "Nur wenn eine Behörde danach fragt",
+     "Alle zwei Jahre bei der Lizenzverlängerung"
+    ],
+    "x": "Quartals-Review plus anlassbezogen bei neuem Tool, neuem Zweck oder Vorfall.",
+    "id": "m4-05"
+   },
+   {
+    "q": "Ein Kollege gesteht, seit Monaten ein nicht gemeldetes KI-Tool zu nutzen. Wie reagierst du?",
+    "o": [
+     "Danken, Tool in die Freigabe geben, Datenrisiko prüfen",
+     "Mit einer schriftlichen Abmahnung reagieren, damit es abschreckt",
+     "Das Tool sofort verbieten und danach nicht weiter nachfragen",
+     "Ignorieren, solange keine Beschwerde eingeht"
+    ],
+    "x": "Keine Bestrafungskultur – nur so kommt Schatten-KI auf den Tisch.",
+    "id": "m4-06"
+   },
+   {
+    "q": "Welche Regel für private KI-Accounts ist praxistauglich?",
+    "o": [
+     "Erlaubt für Recherche ohne Betriebs- oder Personenbezug",
+     "Erlaubt für alles, solange es im Alltag schnell gehen muss",
+     "Komplett verboten, auch für allgemeine Recherche ohne Bezug",
+     "Erlaubt, wenn die eingegebenen Daten danach gelöscht werden"
+    ],
+    "x": "Klare Linie statt Totalverbot: keine Gäste-, Mitarbeiter- oder Geschäftsdaten in private Accounts.",
+    "id": "m4-07"
+   },
+   {
+    "q": "Welches Feld gehört ins KI-Inventar?",
+    "o": [
+     "Datenarten, die das Tool verarbeitet",
+     "Lieblingsfunktion der Nutzenden im Team",
+     "Anzahl Downloads im App-Store",
+     "Farbschema der Benutzeroberfläche"
+    ],
+    "x": "Zweck, Datenarten, Risikoklasse, Verantwortliche und Status machen das Inventar aus.",
+    "id": "m4-08"
+   }
+  ],
+  "m5": [
+   {
+    "q": "Seit wann gelten die Transparenzpflichten nach Art. 50?",
+    "o": [
+     "Seit dem 2. August 2026",
+     "Seit dem 2. Februar 2025",
+     "Ab dem 2. Dezember 2027",
+     "Ab dem 2. August 2028"
+    ],
+    "x": "Art. 50 gilt seit dem 2. August 2026.",
+    "id": "m5-01"
+   },
+   {
+    "q": "Ein Gast chattet auf eurer Website mit einem Bot. Was muss sichergestellt sein?",
+    "o": [
+     "Der Gast erkennt, dass er mit einer KI spricht",
+     "Der Bot trägt einen menschlichen Vornamen und ein Foto",
+     "Der Chat wird automatisch der Aufsichtsbehörde gemeldet",
+     "Der Gast muss vorher die AGB und den Datenschutz bestätigen"
+    ],
+    "x": "Wer mit KI interagiert, muss das erkennen können – ausser es ist offensichtlich.",
+    "id": "m5-02"
+   },
+   {
+    "q": "Eine Mitarbeiterin lässt eine Antwortmail von der KI entwerfen, prüft und ergänzt sie und sendet sie ab. Muss sie gekennzeichnet werden?",
+    "o": [
+     "Nein, bei menschlicher Prüfung und Verantwortung nicht",
+     "Ja, jede KI-unterstützte Mail muss gekennzeichnet sein",
+     "Nur bei Mails an Gäste mit Wohnsitz in der EU",
+     "Nur wenn die Mail länger als 100 Wörter ist"
+    ],
+    "x": "Geprüfte, verantwortete Texte sind nicht kennzeichnungspflichtig – die KI ist nur der Stift.",
+    "id": "m5-03"
+   },
+   {
+    "q": "Ihr postet ein fotorealistisches KI-Bild eures Restaurants auf Instagram. Was ist richtig?",
+    "o": [
+     "Das Bild sichtbar als KI-generiert kennzeichnen",
+     "Nichts tun, Social Media ist von Art. 50 ausgenommen",
+     "Das Logo entfernen, dann ist keine Kennzeichnung nötig",
+     "Das Bild nur in den Stories zeigen, nicht im Feed"
+    ],
+    "x": "Täuschend echte Darstellungen (Deepfakes) legt der Betreiber offen.",
+    "id": "m5-04"
+   },
+   {
+    "q": "Wer ist für den Hinweis «Sie sprechen mit einer KI» rechtlich in erster Linie verantwortlich?",
+    "o": [
+     "Der Anbieter des Chatbots – der Betrieb sorgt für die Sichtbarkeit",
+     "Allein der Betrieb, der den Chatbot auf seiner Website einsetzt und bezahlt",
+     "Die Gäste selbst, weil sie den Chat freiwillig und kostenlos benutzen",
+     "Die Datenschutzbehörde des jeweiligen Landes"
+    ],
+    "x": "Art. 50 Abs. 1 richtet sich an Anbieter; als Betreiber sorgt ihr dafür, dass der Hinweis bei euch sichtbar ist.",
+    "id": "m5-05"
+   },
+   {
+    "q": "Was gehört zu einer guten Chatbot-Kennzeichnung?",
+    "o": [
+     "Klarer Hinweis zu Beginn und ein Weg zu einem Menschen",
+     "Ein Hinweis in den AGB, verlinkt im Footer der Website",
+     "Ein technischer Fachbegriff, der den Bot genau beschreibt",
+     "Ein Hinweis erst dann, wenn der Gast danach fragt"
+    ],
+    "x": "Hinweis vor oder zu Beginn der Interaktion, verständlich, mit Weg zum Menschen.",
+    "id": "m5-06"
+   },
+   {
+    "q": "Ein KI-Bild zeigt euer Zimmer mit Seeblick, den das Zimmer in Wirklichkeit nicht hat. Was gilt?",
+    "o": [
+     "Nicht verwenden – das ist Täuschung",
+     "Erlaubt, wenn es gekennzeichnet ist",
+     "Erlaubt als Stimmungsbild ohne Hinweis",
+     "Erlaubt, wenn nur auf Social Media"
+    ],
+    "x": "Was es so nicht gibt, gehört nicht ins Marketing – auch nicht mit Kennzeichnung.",
+    "id": "m5-07"
+   },
+   {
+    "q": "Mitten im Chat übernimmt eine Mitarbeiterin vom Bot. Was ist richtig?",
+    "o": [
+     "Den Wechsel sichtbar machen, z. B. «Hier ist Anna vom Empfang»",
+     "Nichts sagen, damit der Gast den Wechsel nicht merkt",
+     "Weiter mit dem Namen des Bots schreiben",
+     "Den Chat beenden und den Gast anrufen"
+    ],
+    "x": "Kennzeichnung bleibt in beide Richtungen wahr.",
+    "id": "m5-08"
+   }
+  ],
+  "m6": [
+   {
+    "q": "In welcher Reihenfolge läuft die Freigabe eines neuen KI-Tools?",
+    "o": [
+     "Antrag, Prüfung, Test, Entscheid, Inventar & Kommunikation",
+     "Test, Antrag, Entscheid, Prüfung, Inventar & Kommunikation",
+     "Antrag, Entscheid, Test, Inventar, Prüfung & Kommunikation",
+     "Prüfung, Antrag, Inventar, Test, Entscheid & Kommunikation"
+    ],
+    "x": "Der Freigabeprozess hat fünf Schritte – vom Antrag bis zur Info ans Team.",
+    "id": "m6-01"
+   },
+   {
+    "q": "Der Chatbot hat einem Gast einen falschen Zimmerpreis genannt. Was ist der erste Schritt?",
+    "o": [
+     "Bot pausieren, Screenshots sichern und noch am selben Tag melden",
+     "Dem Gast erklären, dass ein Chatbot sich irren darf und der Preis nicht gilt",
+     "Den Bot löschen und den Vorfall intern nicht weitergeben, um Ärger zu vermeiden",
+     "Abwarten, ob sich der Gast nochmals meldet"
+    ],
+    "x": "Sofort stoppen und sichern, dann am selben Tag ohne Schuldfrage melden.",
+    "id": "m6-02"
+   },
+   {
+    "q": "Warum ist eine Meldekultur ohne Schuldzuweisung so wichtig?",
+    "o": [
+     "Weil man sonst von Vorfällen gar nicht erfährt",
+     "Weil dann niemand mehr Verantwortung tragen muss",
+     "Weil das Gesetz Strafen für Meldende vorsieht",
+     "Weil Vorfälle dann nicht dokumentiert werden müssen"
+    ],
+    "x": "Nur wer ohne Angst meldet, sorgt dafür, dass der Betrieb reagieren kann.",
+    "id": "m6-03"
+   },
+   {
+    "q": "Gästedaten sind versehentlich in ein nicht freigegebenes KI-Tool gelangt. Was ist zusätzlich zum Incident-Log nötig?",
+    "o": [
+     "Datenschutzprozess starten und je nach Recht fristgerecht melden",
+     "Nichts weiter, das Incident-Log deckt alle Pflichten des Betriebs ab",
+     "Einen öffentlichen Post zum Vorfall auf Instagram und Facebook vorbereiten",
+     "Den Chatverlauf löschen und weiterarbeiten"
+    ],
+    "x": "DSGVO: meldepflichtige Verletzungen in der Regel binnen 72 Stunden. DSG: dem EDÖB so rasch wie möglich, wenn voraussichtlich ein hohes Risiko besteht.",
+    "id": "m6-04"
+   },
+   {
+    "q": "Wann muss eine Datenschutzverletzung nach Schweizer DSG dem EDÖB gemeldet werden?",
+    "o": [
+     "So rasch wie möglich, wenn voraussichtlich ein hohes Risiko besteht",
+     "Innerhalb von 24 Stunden, unabhängig vom Risiko",
+     "Nur wenn mehr als 100 Personen betroffen sind",
+     "Nie, in der Schweiz gibt es keine Meldepflicht"
+    ],
+    "x": "Das DSG verlangt eine Meldung so rasch wie möglich bei voraussichtlich hohem Risiko.",
+    "id": "m6-05"
+   },
+   {
+    "q": "Eine Rezeptionistin will ein neues KI-Übersetzungstool nutzen. Was ist der richtige Weg?",
+    "o": [
+     "Das Tool bei der KI-verantwortlichen Person melden",
+     "Sofort nutzen, solange das Tool kostenlos und gut bewertet ist",
+     "Die Abteilung führt eine eigene, private Liste ihrer Tools",
+     "Der Anbieter des Tools entscheidet selbst über die Freigabe"
+    ],
+    "x": "Neue Tools laufen über den Freigabeprozess und kommen ins Inventar.",
+    "id": "m6-06"
+   },
+   {
+    "q": "Wer entscheidet bei «Rot»-Fällen?",
+    "o": [
+     "Die Geschäftsleitung",
+     "Die Person, die das Tool nutzen will",
+     "Der Anbieter des Tools",
+     "Die Abteilung per Mehrheitsentscheid"
+    ],
+    "x": "Die Geschäftsleitung trägt die Gesamtverantwortung und entscheidet bei Rot.",
+    "id": "m6-07"
+   },
+   {
+    "q": "Wie schnell sollte eine Freigabe für Standardfälle intern beantwortet werden?",
+    "o": [
+     "Innerhalb von etwa 5 Arbeitstagen",
+     "Innerhalb von 3 Monaten",
+     "Erst beim nächsten Quartals-Review",
+     "Ohne Frist, je nach Auslastung"
+    ],
+    "x": "Ein schneller Prozess ist der beste Schutz gegen Schatten-KI.",
+    "id": "m6-08"
+   }
+  ],
+  "m7": [
+   {
+    "q": "Welche Aussage entspricht dem Prinzip der Datenminimierung?",
+    "o": [
+     "Die KI erhält nur, was sie für die Aufgabe braucht",
+     "Mehr Kontext mit Namen liefert immer bessere Antworten",
+     "Daten sind egal, solange am Ende das Ergebnis stimmt",
+     "Nur die IT darf Personendaten eingeben"
+    ],
+    "x": "Meist braucht die KI gar keine Personendaten – nur die Situation.",
+    "id": "m7-01"
+   },
+   {
+    "q": "Ein Gast heisst Herr Weber und hat eine Nussallergie. Du willst per KI eine Info an die Küche vorformulieren. Was gilt?",
+    "o": [
+     "Anonymisiert formulieren: «Gast an Tisch 12 mit Nussallergie»",
+     "Name und Allergie eingeben, das ist normales Tagesgeschäft im Restaurant",
+     "Nur den Nachnamen eingeben, die Allergie weglassen",
+     "Die KI darf für Küchenmitteilungen grundsätzlich nie genutzt werden"
+    ],
+    "x": "Gesundheitsdaten mit Personenbezug gehören nicht in externe KI-Tools.",
+    "id": "m7-02"
+   },
+   {
+    "q": "Warum ist ein anonymisierter Prompt für eine Beschwerdemail genauso wirksam?",
+    "o": [
+     "Die KI braucht die Situation, nicht die Identität",
+     "Die KI erkennt den Gast trotzdem aus dem Kontext der Mail",
+     "Anonymisierte Prompts sind immer kürzer und darum genauer",
+     "Die KI ignoriert Namen sowieso"
+    ],
+    "x": "Anlass, Tonalität und Ziel reichen – Namen setzt du nach dem Prüfen selbst ein.",
+    "id": "m7-03"
+   },
+   {
+    "q": "Aus welchen vier Bausteinen besteht das empfohlene Prompt-Muster?",
+    "o": [
+     "Rolle – Kontext – Aufgabe – Format",
+     "Ziel – Budget – Termin – Freigabe",
+     "Frage – Beispiel – Länge – Sprache",
+     "Titel – Text – Bild – Link"
+    ],
+    "x": "Rolle, Kontext, Aufgabe, Format – so wird das Ergebnis besser.",
+    "id": "m7-04"
+   },
+   {
+    "q": "Welche Angaben gibst du der KI immer selbst vor?",
+    "o": [
+     "Preise, Zeiten und Ausstattungsdetails",
+     "Die Anrede und die passende Grussformel",
+     "Die gewünschte Wortanzahl des fertigen Textes",
+     "Die Sprache, in der die Antwort verfasst wird"
+    ],
+    "x": "Fakten nie raten lassen – Preise, Zeiten und Ausstattung selbst liefern.",
+    "id": "m7-05"
+   },
+   {
+    "q": "Was ersetzt du in einem Prompt durch einen Platzhalter?",
+    "o": [
+     "Namen, Kontaktdaten und Zimmernummern",
+     "Die Tonalität und den Anlass der Nachricht",
+     "Die Zielgruppe des Textes und den gewünschten Stil",
+     "Die gewünschte Länge und das Format der Antwort"
+    ],
+    "x": "Namen, Mail, Telefon und Zimmernummer weglassen oder als [NAME]/[KONTAKT] markieren.",
+    "id": "m7-06"
+   },
+   {
+    "q": "Was gilt für Texte, die an Gäste, Presse oder die Öffentlichkeit gehen?",
+    "o": [
+     "Ein Mensch liest sie vollständig, bei Heiklem ein zweiter",
+     "Sie gehen direkt raus, wenn die KI sie geprüft hat",
+     "Sie werden nur stichprobenartig gelesen",
+     "Sie werden zuerst übersetzt und dann versendet"
+    ],
+    "x": "Vier-Augen-Prinzip bei Aussenwirkung.",
+    "id": "m7-07"
+   },
+   {
+    "q": "Welche Voraussetzung muss ein freigegebenes KI-Tool für Personendaten erfüllen?",
+    "o": [
+     "Vertrag zur Auftragsbearbeitung, geklärter Standort, kein Training",
+     "Eine App fürs Handy, eine deutsche Oberfläche und ein Firmenkonto mit Login",
+     "Ein günstiger Preis, viele gute Bewertungen und ein bekannter Markenname",
+     "Eine Zertifizierung durch den Anbieter selbst"
+    ],
+    "x": "AVV/DPA, geklärter Datenstandort und keine Trainingsnutzung eurer Eingaben.",
+    "id": "m7-08"
+   }
+  ]
+ }
+}

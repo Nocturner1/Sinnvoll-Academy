@@ -1,0 +1,634 @@
+{
+ "modules": [
+  {
+   "icon": "🏨",
+   "badge": "T1",
+   "title": {
+    "de": "Front Office & Rezeption",
+    "en": "Front Office & Reception",
+    "es": "Front Office y Recepción"
+   },
+   "desc": {
+    "de": "Check-in, Check-out, Zimmerzuteilung, Reklamationen und Service Recovery – nach Sinnvollgastro Standard.",
+    "en": "Check-in, check-out, room allocation, complaints and service recovery.",
+    "es": "Check-in, check-out, asignación de habitaciones y gestión de reclamaciones."
+   },
+   "lessons": [
+    {
+     "type": "content",
+     "title": {
+      "de": "Schichtstart & Pre-Arrival",
+      "en": "Shift Start & Pre-Arrival",
+      "es": "Inicio de turno y Pre-Arrival"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T1 · Schichtstart</span>\n      <h2 class=\"c-h\">Schichtstart und Pre-Arrival</h2>\n      <p class=\"c-lead\">Ziel: Du startest die Schicht vorbereitet, erkennst Risiken früh (Überbuchung, Zimmerstatus, Gruppen) und hast deine Prioritäten klar.</p>\n      <div class=\"c-block\">\n        <h3>Standardprozess – Schritt für Schritt</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Systeme einloggen</strong> und prüfen ob alles läuft (Drucker, Schlüssel/Karten, Telefon, E-Mail, Zahlterminal).</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Anreisen/Abreisen des Tages checken:</strong> VIPs, Stammgäste, Allergien, Kinder, Hunde, Mobilitätseinschränkungen, Late Arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Zimmerstatus prüfen</strong> (clean/dirty/inspected/out of order) und offene Maintenance-Tickets.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Overbooking-Szenarien prüfen:</strong> Gibt es Engpässe? Welche Alternativen sind definiert?</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Anreiseunterlagen vorbereiten:</strong> Meldeschein, Schlüssel, Welcome-Infos, Park-/Anreisehinweise (hotelabhängig).</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Kurzbriefing mit Housekeeping und Service:</strong> Top-Prioritäten, frühe Check-ins, späte Check-outs, Gruppenbewegungen.</p></div>\n        </div>\n      </div>\n      <div class=\"ibox danger\"><div class=\"ibox-lbl\">Wichtig</div>\n        <ul><li>Du startest ohne Überblick → immer zuerst Anreisen/Abreisen und Zimmerstatus prüfen.</li>\n        <li>Du verpasst Late Arrivals → Late-Arrival-Liste pflegen und Übergabe an Spätdienst.</li></ul>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T1 · Shift Start</span>\n      <h2 class=\"c-h\">Shift Start & Pre-Arrival</h2>\n      <p class=\"c-lead\">Goal: Start your shift prepared, identify risks early (overbooking, room status, groups) and have your priorities clear.</p>\n      <div class=\"c-block\">\n        <h3>Standard Process – Step by Step</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Log into systems</strong> and check everything works (printer, key cards, phone, email, payment terminal).</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Check arrivals/departures:</strong> VIPs, regulars, allergies, children, dogs, mobility restrictions, late arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Check room status</strong> (clean/dirty/inspected/out of order) and open maintenance tickets.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Check overbooking scenarios:</strong> Any bottlenecks? What alternatives are defined?</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Prepare arrival documents:</strong> Registration form, keys, welcome info, parking/arrival notes.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Brief Housekeeping and Service:</strong> Top priorities, early check-ins, late check-outs, group movements.</p></div>\n        </div>\n      </div>\n      <div class=\"ibox danger\"><div class=\"ibox-lbl\">Important</div>\n        <ul><li>Starting without overview → always check arrivals/departures and room status first.</li>\n        <li>Missing late arrivals → maintain late arrival list and hand over to evening shift.</li></ul>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T1 · Inicio turno</span>\n      <h2 class=\"c-h\">Inicio de turno y Pre-Arrival</h2>\n      <p class=\"c-lead\">Objetivo: Inicias el turno preparado, identificas riesgos temprano y tienes tus prioridades claras.</p>\n      <div class=\"c-block\">\n        <h3>Proceso estándar – Paso a paso</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Log into systems</strong> and check everything works (printer, key cards, phone, email, payment terminal).</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Check arrivals/departures:</strong> VIPs, regulars, allergies, children, dogs, mobility restrictions, late arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Check room status</strong> (clean/dirty/inspected/out of order) and open maintenance tickets.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Check overbooking scenarios:</strong> Any bottlenecks? What alternatives are defined?</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Prepare arrival documents:</strong> Registration form, keys, welcome info, parking/arrival notes.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Brief Housekeeping and Service:</strong> Top priorities, early check-ins, late check-outs, group movements.</p></div>\n        </div>\n      </div>\n      <div class=\"ibox danger\"><div class=\"ibox-lbl\">Importante</div>\n        <ul><li>Starting without overview → always check arrivals/departures and room status first.</li>\n        <li>Missing late arrivals → maintain late arrival list and hand over to evening shift.</li></ul>\n      </div>"
+     }
+    },
+    {
+     "type": "content",
+     "title": {
+      "de": "Check-in Standard",
+      "en": "Check-in Standard",
+      "es": "Estándar Check-in"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T1 · Check-in</span>\n      <h2 class=\"c-h\">Check-in Standard für alle Hotels</h2>\n      <p class=\"c-lead\">Ziel: Der Gast fühlt sich willkommen, du hast alle nötigen Daten, Zahlungs- und Schlüsselausgabe ist korrekt, und der Gast weiss, was als Nächstes wichtig ist.</p>\n      <div class=\"c-block\">\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Begrüssung:</strong> Blickkontakt, Name (falls bekannt), kurze Orientierung: „Schön, dass du da bist.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Buchung finden und Daten abgleichen:</strong> Name, Reisedaten, Anzahl Personen, Rate/Paket, Inklusivleistungen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Identifikation und Meldepflicht</strong> gemäss Hausstandard: Ausweis prüfen, notwendige Daten erfassen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Zahlung klären:</strong> Zahlungsart, Deposit/Autorisierung gemäss Hausstandard, offene Beträge transparent erklären.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Zimmerzuteilung finalisieren</strong> und Schlüssel/Karten vorbereiten.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Basisinfos geben (kurz):</strong> Frühstück, Öffnungszeiten (hotelabhängig), WLAN, Parken, Check-out-Zeit, wie du erreichbar bist.</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Upsell nur wenn passend:</strong> z.B. Late Check-out, Upgrade, Zusatzleistungen (hotelabhängig).</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Abschluss:</strong> Weg erklären, Hilfe anbieten (Gepäck, Tischreservation, Aktivitäten), freundlich verabschieden.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Formulierungen</h3>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\"><em>Begrüssung:</em> \"Hallo, herzlich willkommen. Darf ich kurz deinen Namen haben?\"</div>\n          <div class=\"dq-item\"><em>Zahlung:</em> \"Ich erkläre dir kurz die Zahlung: [Betrag] ist noch offen. Wir machen eine Autorisierung von [Betrag], damit alles entspannt läuft.\"</div>\n          <div class=\"dq-item\"><em>Abschluss:</em> \"Frühstück ist von [Zeit] bis [Zeit]. WLAN-Daten findest du [Ort]. Wenn du etwas brauchst: Ruf einfach an.\"</div>\n        </div>\n      </div>\n      <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tipp</div>\n        <p>Zu viele Infos am Desk → Nur Basisinfos, Details auf Nachfrage oder via Infokarte/QR.</p>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T1 · Check-in</span>\n      <h2 class=\"c-h\">Check-in Standard (All Hotels)</h2>\n      <p class=\"c-lead\">Goal: The guest feels welcome, you have all necessary data, payment and key handover are correct, and the guest knows what is next.</p>\n      <div class=\"c-block\">\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Welcome:</strong> Eye contact, name (if known): \"Great to have you here.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Find and verify booking:</strong> Name, travel dates, number of guests, rate/package, inclusions.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>ID and registration</strong> per house standard: check ID, capture required data.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Clarify payment:</strong> Payment method, deposit/authorisation per house standard, explain outstanding amounts transparently.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Finalise room allocation</strong> and prepare key/cards.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Give basic info (brief):</strong> Breakfast, opening hours, WiFi, parking, check-out time, how to reach you.</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Upsell only if appropriate:</strong> e.g. late check-out, upgrade, additional services.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Close:</strong> Explain the way, offer help (luggage, dinner reservation, activities), friendly farewell.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Phrases</h3>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\"><em>Welcome:</em> \"Hello, welcome. May I have your name briefly?\"</div>\n          <div class=\"dq-item\"><em>Payment:</em> \"Let me briefly explain the payment: [Amount] is outstanding. We will authorise [Amount] so everything runs smoothly.\"</div>\n          <div class=\"dq-item\"><em>Close:</em> \"Breakfast is from [Time] to [Time]. WiFi details are at [Location]. If you need anything, just call.\"</div>\n        </div>\n      </div>\n      <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tip</div>\n        <p>Too much info at the desk → Basics only, details on request or via info card/QR.</p>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T1 · Check-in</span>\n      <h2 class=\"c-h\">Estándar Check-in (todos los hoteles)</h2>\n      <p class=\"c-lead\">Objetivo: El huésped se siente bienvenido, tienes todos los datos, el pago y entrega de llaves son correctos.</p>\n      <div class=\"c-block\">\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Welcome:</strong> Eye contact, name (if known): \"Great to have you here.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Find and verify booking:</strong> Name, travel dates, number of guests, rate/package, inclusions.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>ID and registration</strong> per house standard: check ID, capture required data.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Clarify payment:</strong> Payment method, deposit/authorisation per house standard, explain outstanding amounts transparently.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Finalise room allocation</strong> and prepare key/cards.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Give basic info (brief):</strong> Breakfast, opening hours, WiFi, parking, check-out time, how to reach you.</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Upsell only if appropriate:</strong> e.g. late check-out, upgrade, additional services.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Close:</strong> Explain the way, offer help (luggage, dinner reservation, activities), friendly farewell.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Frases</h3>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\"><em>Saludo:</em> \"Hello, welcome. May I have your name briefly?\"</div>\n          <div class=\"dq-item\"><em>Payment:</em> \"Let me briefly explain the payment: [Amount] is outstanding. We will authorise [Amount] so everything runs smoothly.\"</div>\n          <div class=\"dq-item\"><em>Close:</em> \"Breakfast is from [Time] to [Time]. WiFi details are at [Location]. If you need anything, just call.\"</div>\n        </div>\n      </div>\n      <div class=\"ibox tip\"><div class=\"ibox-lbl\">Consejo</div>\n        <p>Too much info at the desk → Basics only, details on request or via info card/QR.</p>\n      </div>"
+     }
+    },
+    {
+     "type": "content",
+     "title": {
+      "de": "Check-out & Reklamationen",
+      "en": "Check-out & Complaints",
+      "es": "Check-out y Reclamaciones"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T1 · Check-out</span>\n      <h2 class=\"c-h\">Check-out, Abrechnung & Service Recovery</h2>\n      <p class=\"c-lead\">Der Gast geht mit einem guten Gefühl, die Rechnung stimmt und du holst aktiv Feedback. Bei Reklamationen bleibst du ruhig, nimmst den Gast ernst und findest Lösungen.</p>\n      <div class=\"c-block\">\n        <h3>Check-out Standard</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>„Hattest du einen angenehmen Aufenthalt?\" — kurzer freundlicher Einstieg.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Rechnung prüfen:</strong> Logis, F&B, Zusatzleistungen, Steuern, City Tax, Rabatte, Packages.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p>Zahlung durchführen, Quittung/Rechnung anbieten (digital oder gedruckt).</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p>Schlüssel/Karten zurücknehmen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Feedback aufnehmen:</strong> Bei Kritik kurz nachfragen, entschuldigen, Lösung dokumentieren.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Verabschiedung:</strong> Dank, sichere Heimreise, Wiederkommen aktiv ansprechen.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Reklamationen & Service Recovery</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Zuhören</strong> ohne zu unterbrechen. Danke für das Feedback.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Zusammenfassen:</strong> „Ich habe verstanden, dass…\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Entschuldigen</strong> (ohne Schuldzuweisung): „Es tut mir leid, dass du diese Erfahrung hattest.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Lösung anbieten:</strong> Zimmerwechsel, Nachbesserung, Info an Abteilung.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Dokumentieren:</strong> Problem, Zeit, Zimmer, Massnahme, Verantwortlicher. — In Mews: Upgrade/Preisnachlass mit Begründung.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Follow-up:</strong> Rückmeldung nach angemessener Zeit (20–60 Min.).</p></div>\n        </div>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Wichtig</div>\n          <p>Upgrade erst zusagen wenn Verfügbarkeit sicher ist. Preisanpassungen immer in Mews dokumentieren mit Grund und Freigabe.</p>\n        </div>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\">\"Danke, dass du es sagst. Ich kümmere mich sofort darum.\"</div>\n          <div class=\"dq-item\">\"Ich kann dir jetzt Option A oder Option B anbieten. Was passt dir besser?\"</div>\n        </div>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T1 · Check-out</span>\n      <h2 class=\"c-h\">Check-out, Billing & Service Recovery</h2>\n      <p class=\"c-lead\">The guest leaves with a good feeling, the bill is correct and you actively collect feedback. With complaints you stay calm, take the guest seriously and find solutions.</p>\n      <div class=\"c-block\">\n        <h3>Check-out Standard</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>\"Did you have a pleasant stay?\" — brief friendly opener.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Check bill:</strong> Room, F&B, additional services, taxes, city tax, discounts, packages.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p>Process payment, offer receipt (digital or printed).</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p>Return keys/cards.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Collect feedback:</strong> If criticism, ask briefly, apologise, document solution.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Farewell:</strong> Thank you, safe journey, actively invite return.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Complaints & Service Recovery</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Listen</strong> without interrupting. Thank them for the feedback.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Summarise:</strong> \"I understand that…\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Apologise</strong> (without blame): \"I'm sorry you had this experience.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Offer solution:</strong> Room change, remedy, inform department.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Document:</strong> Problem, time, room, measure, responsible. In Mews: upgrade/price reduction with reason.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Follow-up:</strong> Feedback after appropriate time (20–60 min).</p></div>\n        </div>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Important</div>\n          <p>Only promise upgrade when availability is confirmed. Price adjustments always documented in Mews with reason and approval.</p>\n        </div>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\">\"Thank you for telling me. I will take care of it immediately.\"</div>\n          <div class=\"dq-item\">\"I can offer you Option A or Option B right now. Which suits you better?\"</div>\n        </div>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T1 · Check-out</span>\n      <h2 class=\"c-h\">Check-out, Facturación y Gestión de quejas</h2>\n      <p class=\"c-lead\">El huésped se va con buen sabor, la factura es correcta y recopilas feedback activamente.</p>\n      <div class=\"c-block\">\n        <h3>Estándar Check-out</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>\"Did you have a pleasant stay?\" — brief friendly opener.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Check bill:</strong> Room, F&B, additional services, taxes, city tax, discounts, packages.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p>Process payment, offer receipt (digital or printed).</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p>Return keys/cards.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Collect feedback:</strong> If criticism, ask briefly, apologise, document solution.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Farewell:</strong> Thank you, safe journey, actively invite return.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Reclamaciones y Service Recovery</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Listen</strong> without interrupting. Thank them for the feedback.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Summarise:</strong> \"I understand that…\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Apologise</strong> (without blame): \"I'm sorry you had this experience.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Offer solution:</strong> Room change, remedy, inform department.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Document:</strong> Problem, time, room, measure, responsible. In Mews: upgrade/price reduction with reason.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Follow-up:</strong> Feedback after appropriate time (20–60 min).</p></div>\n        </div>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Importante</div>\n          <p>Only promise upgrade when availability is confirmed. Price adjustments always documented in Mews with reason and approval.</p>\n        </div>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\">\"Thank you for telling me. I will take care of it immediately.\"</div>\n          <div class=\"dq-item\">\"I can offer you Option A or Option B right now. Which suits you better?\"</div>\n        </div>\n      </div>"
+     }
+    },
+    {
+     "type": "quiz",
+     "title": {
+      "de": "Quiz: Front Office",
+      "en": "Quiz: Front Office",
+      "es": "Quiz: Front Office"
+     },
+     "qKey": "t1_q"
+    }
+   ]
+  },
+  {
+   "icon": "📞",
+   "badge": "T2",
+   "title": {
+    "de": "Telefon & Reservierungen",
+    "en": "Phone & Reservations",
+    "es": "Teléfono y Reservas"
+   },
+   "desc": {
+    "de": "Anfragen professionell beantworten, Reservierungen sauber annehmen und abschliessen.",
+    "en": "Answer enquiries professionally, take and close reservations correctly.",
+    "es": "Responder consultas profesionalmente, tomar y cerrar reservas correctamente."
+   },
+   "lessons": [
+    {
+     "type": "content",
+     "title": {
+      "de": "Telefon-Grundstandard",
+      "en": "Phone Standard",
+      "es": "Estándar telefónico"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T2 · Telefon</span>\n      <h2 class=\"c-h\">Telefon-Grundstandard</h2>\n      <p class=\"c-lead\">Ziel: Der Gast fühlt sich sofort gut betreut. Du führst jedes Gespräch strukturiert: Begrüssen – Bedarf – Lösung – Abschluss – Dokumentation.</p>\n      <div class=\"c-block\">\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>Telefon innerhalb der Zielzeit abnehmen. <strong>Lächeln: Man hört es.</strong></p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Begrüssung:</strong> Hotelname und dein Vorname — klar, freundlich, nicht zu schnell.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Bedarf erfragen:</strong> Datum, Anzahl Personen, Zimmerwunsch, Anlass, Budget, Flexibilität.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Zusammenfassen und bestätigen:</strong> „Damit ich sicher bin: … stimmt das so?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Lösung anbieten:</strong> 1–3 passende Optionen mit klarem Preis und Inklusivleistungen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Abschluss aktiv:</strong> „Soll ich dir das so fix einbuchen?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Bestätigung:</strong> E-Mail, Telefon, Sonderwünsche, Anreisezeit.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Dokumentation</strong> direkt im System (Simple Booking für alle Neureservationen!).</p></div>\n        </div>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Wichtig</div>\n          <p>Alle Neureservationen — egal ob Telefon, E-Mail oder Walk-in — werden immer in Simple Booking angelegt. Nie direkt in Mews!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>E-Mail-Standard</h3>\n        <ul>\n          <li>Betreff klar: Datum + Thema (z.B. „Anfrage 12.–14. Mai | Doppelzimmer\")</li>\n          <li>Start: Danke + Zusammenfassung der Anfrage in 1 Satz.</li>\n          <li>Hauptteil: 1 Empfehlung + optional 1 Alternative.</li>\n          <li>Bedingungen kurz (Storno, Zahlung) und Call-to-Action: „Soll ich fix buchen?\"</li>\n          <li>Signatur: Name, Hotel, Telefon, Erreichbarkeit.</li>\n        </ul>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tipp</div>\n          <p>Maximale E-Mail-Länge: 10–15 Zeilen. Jede E-Mail braucht eine Abschlussfrage.</p>\n        </div>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T2 · Phone</span>\n      <h2 class=\"c-h\">Phone Standard</h2>\n      <p class=\"c-lead\">Goal: The guest immediately feels well served. You lead every conversation structured: Welcome – Need – Solution – Close – Documentation.</p>\n      <div class=\"c-block\">\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>Answer within target time. <strong>Smile: You can hear it.</strong></p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Greeting:</strong> Hotel name and your first name — clear, friendly, not too fast.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Enquire about need:</strong> Date, number of guests, room preference, occasion, budget, flexibility.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Summarise and confirm:</strong> \"Just to be sure: … is that correct?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Offer solution:</strong> 1–3 matching options with clear price and inclusions.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Active close:</strong> \"Shall I book that for you?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Confirmation:</strong> Email, phone, special requests, arrival time.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Documentation</strong> directly in the system (Simple Booking for all new reservations!).</p></div>\n        </div>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Important</div>\n          <p>All new reservations — phone, email or walk-in — are always created in Simple Booking. Never directly in Mews!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Email Standard</h3>\n        <ul>\n          <li>Clear subject: Date + topic (e.g. \"Enquiry 12–14 May | Double room\")</li>\n          <li>Start: Thank you + summary of enquiry in 1 sentence.</li>\n          <li>Main: 1 recommendation + optionally 1 alternative.</li>\n          <li>Brief conditions (cancellation, payment) and call to action: \"Shall I book?\"</li>\n          <li>Signature: Name, hotel, phone, availability.</li>\n        </ul>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tip</div>\n          <p>Maximum email length: 10–15 lines. Every email needs a closing question.</p>\n        </div>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T2 · Phone</span>\n      <h2 class=\"c-h\">Estándar telefónico</h2>\n      <p class=\"c-lead\">Objetivo: El huésped se siente bien atendido inmediatamente.</p>\n      <div class=\"c-block\">\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>Answer within target time. <strong>Smile: You can hear it.</strong></p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Greeting:</strong> Hotel name and your first name — clear, friendly, not too fast.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Enquire about need:</strong> Date, number of guests, room preference, occasion, budget, flexibility.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Summarise and confirm:</strong> \"Just to be sure: … is that correct?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Offer solution:</strong> 1–3 matching options with clear price and inclusions.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Active close:</strong> \"Shall I book that for you?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Confirmation:</strong> Email, phone, special requests, arrival time.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Documentation</strong> directly in the system (Simple Booking for all new reservations!).</p></div>\n        </div>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Importante</div>\n          <p>All new reservations — phone, email or walk-in — are always created in Simple Booking. Never directly in Mews!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Estándar Email</h3>\n        <ul>\n          <li>Clear subject: Date + topic (e.g. \"Enquiry 12–14 May | Double room\")</li>\n          <li>Start: Thank you + summary of enquiry in 1 sentence.</li>\n          <li>Main: 1 recommendation + optionally 1 alternative.</li>\n          <li>Brief conditions (cancellation, payment) and call to action: \"Shall I book?\"</li>\n          <li>Signature: Name, hotel, phone, availability.</li>\n        </ul>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Consejo</div>\n          <p>Maximum email length: 10–15 lines. Every email needs a closing question.</p>\n        </div>\n      </div>"
+     }
+    },
+    {
+     "type": "quiz",
+     "title": {
+      "de": "Quiz: Telefon & Reservierungen",
+      "en": "Quiz: Phone & Reservations",
+      "es": "Quiz: Teléfono y Reservas"
+     },
+     "qKey": "t2_q"
+    }
+   ]
+  },
+  {
+   "icon": "🛎️",
+   "badge": "T3",
+   "title": {
+    "de": "Housekeeping & Zimmerstandards",
+    "en": "Housekeeping & Room Standards",
+    "es": "Housekeeping y Estándares de habitaciones"
+   },
+   "desc": {
+    "de": "Sauberkeit, Sicherheit und reibungslose Zusammenarbeit — inkl. Lost & Found und Ozongerät.",
+    "en": "Cleanliness, safety and smooth teamwork — incl. Lost & Found and ozone device.",
+    "es": "Limpieza, seguridad y trabajo en equipo — incl. objetos perdidos y dispositivo de ozono."
+   },
+   "lessons": [
+    {
+     "type": "content",
+     "title": {
+      "de": "Tagesablauf & Zimmerreinigung",
+      "en": "Daily Workflow & Room Cleaning",
+      "es": "Flujo diario y limpieza de habitaciones"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T3 · Housekeeping</span>\n      <h2 class=\"c-h\">Tagesablauf und Zimmerreinigung Standard</h2>\n      <p class=\"c-lead\">Merksatz Prioritätslogik: Anreise schlägt alles (wenn geplant) · Abreise zuerst, Restant danach · Defekte sofort melden, nicht „später\".</p>\n      <div class=\"c-block\">\n        <h3>Tagesablauf Housekeeping</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Schichtstart-Briefing</strong> mit Housekeeping-Leitung: Early Check-in, Late Check-out, Gruppen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Priorität 1:</strong> Zimmer für Early Check-in und reguläre Anreisen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Priorität 2:</strong> Abreisezimmer, dann Restant-Zimmer.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Public Areas:</strong> Nach Plan und bei Bedarf (Spitzenzeiten).</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Zwischenmeldungen:</strong> Zimmerstatus zeitnah aktualisieren (clean/inspected/defekt).</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Schichtende:</strong> Übergabe, offene Zimmer, Besonderheiten, Materialbestand.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Zimmerreinigung Standard (Schritt für Schritt)</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Vorbereitung:</strong> Wagen auffüllen, Handschuhe, Farbsystem Tücher, Lüften.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Bett:</strong> Wäsche wechseln, Matratzencheck, saubere Kanten, Kissen/Decke ordentlich.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Oberflächen:</strong> Von oben nach unten, von sauber nach schmutzig. Nachttische, Schalter, Fernbedienung.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Bad:</strong> Spiegel, Waschbecken, Armaturen, Dusche/Badewanne, WC. Haare entfernen. Boden zuletzt.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Boden:</strong> Saugen/Wischen — Ecken und unter Möbeln beachten.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Auffüllen:</strong> Verbrauchsmaterial, Gläser/Tassen, Kaffee/Tee (hotelabhängig), Hygieneartikel.</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Geruch/Atmosphäre prüfen:</strong> Mief, Abfluss, Rauch — bei Auffälligkeit melden.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Schlusscheck:</strong> Blick von der Tür aus. Alles symmetrisch, keine Fingerabdrücke, Licht aus.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Lost & Found</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>Fund fotografieren (falls Standard), dann gemäss Prozess sichern.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Dokumentieren:</strong> Datum, Zimmer, Gegenstand, Zustand, Fundort, Findername.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Wertsachen separat sichern</strong> (Safe/Schrank gemäss Hausstandard).</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Rezeption informieren</strong> → Gast aktiv kontaktieren.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p>Ausgabe nur gegen Identifikation/Bestätigung gemäss Hausstandard.</p></div>\n        </div>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T3 · Housekeeping</span>\n      <h2 class=\"c-h\">Daily Workflow & Room Cleaning Standard</h2>\n      <p class=\"c-lead\">Priority rule: Arrivals beat everything (if planned) · Departures first, stay-overs after · Report defects immediately, not \"later\".</p>\n      <div class=\"c-block\">\n        <h3>Housekeeping Daily Workflow</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Shift start briefing</strong> with HK management: early check-in, late check-out, groups.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Priority 1:</strong> Rooms for early check-in and regular arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Priority 2:</strong> Departure rooms, then stay-over rooms.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Public Areas:</strong> Per schedule and on demand (peak times).</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Interim updates:</strong> Update room status promptly (clean/inspected/defect).</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>End of shift:</strong> Handover, open rooms, special notes, supplies.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Room Cleaning Standard (Step by Step)</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Preparation:</strong> Fill trolley, gloves, colour-coded cloths, ventilate.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Bed:</strong> Change linen, check mattress, clean edges, pillows/duvets tidy.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Surfaces:</strong> Top to bottom, clean to dirty. Bedside tables, switches, remote control.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Bathroom:</strong> Mirror, washbasin, taps, shower/bath, toilet. Remove hair. Floor last.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Floor:</strong> Vacuum/mop — pay attention to corners and under furniture.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Replenish:</strong> Consumables, glasses/cups, coffee/tea (hotel-specific), toiletries.</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Check smell/atmosphere:</strong> Stale air, drain, smoke — report if anything unusual.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Final check:</strong> View from the door. Everything symmetrical, no fingerprints, lights off.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Lost & Found</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>Photograph find (if standard), then secure per process.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Document:</strong> Date, room, item, condition, location, finder name.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Store valuables separately</strong> (safe/cupboard per house standard).</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Inform reception</strong> → actively contact the guest.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p>Hand over only with identification/confirmation per house standard.</p></div>\n        </div>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T3 · Housekeeping</span>\n      <h2 class=\"c-h\">Flujo diario y estándar de limpieza</h2>\n      <p class=\"c-lead\">Regla de prioridad: Las llegadas son lo primero · Salidas primero, después los que continúan · Reportar defectos de inmediato.</p>\n      <div class=\"c-block\">\n        <h3>Flujo diario Housekeeping</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Shift start briefing</strong> with HK management: early check-in, late check-out, groups.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Priority 1:</strong> Rooms for early check-in and regular arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Priority 2:</strong> Departure rooms, then stay-over rooms.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Public Areas:</strong> Per schedule and on demand (peak times).</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Interim updates:</strong> Update room status promptly (clean/inspected/defect).</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>End of shift:</strong> Handover, open rooms, special notes, supplies.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Estándar de limpieza de habitaciones</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Preparation:</strong> Fill trolley, gloves, colour-coded cloths, ventilate.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Bed:</strong> Change linen, check mattress, clean edges, pillows/duvets tidy.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Surfaces:</strong> Top to bottom, clean to dirty. Bedside tables, switches, remote control.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Bathroom:</strong> Mirror, washbasin, taps, shower/bath, toilet. Remove hair. Floor last.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Floor:</strong> Vacuum/mop — pay attention to corners and under furniture.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Replenish:</strong> Consumables, glasses/cups, coffee/tea (hotel-specific), toiletries.</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Check smell/atmosphere:</strong> Stale air, drain, smoke — report if anything unusual.</p></div>\n          <div class=\"step\"><div class=\"step-n\">8</div><p><strong>Final check:</strong> View from the door. Everything symmetrical, no fingerprints, lights off.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Lost & Found</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p>Photograph find (if standard), then secure per process.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Document:</strong> Date, room, item, condition, location, finder name.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Store valuables separately</strong> (safe/cupboard per house standard).</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Inform reception</strong> → actively contact the guest.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p>Hand over only with identification/confirmation per house standard.</p></div>\n        </div>\n      </div>"
+     }
+    },
+    {
+     "type": "quiz",
+     "title": {
+      "de": "Quiz: Housekeeping",
+      "en": "Quiz: Housekeeping",
+      "es": "Quiz: Housekeeping"
+     },
+     "qKey": "t3_q"
+    }
+   ]
+  },
+  {
+   "icon": "🍽️",
+   "badge": "T4",
+   "title": {
+    "de": "Service Restaurant & Bar",
+    "en": "Restaurant & Bar Service",
+    "es": "Servicio Restaurante y Bar"
+   },
+   "desc": {
+    "de": "Gästereise im Restaurant: Begrüssung, Serviceablauf, Qualität, Reklamationen, Kassieren.",
+    "en": "Guest journey in the restaurant: greeting, service flow, quality, complaints, billing.",
+    "es": "Recorrido del huésped: bienvenida, flujo de servicio, calidad, reclamaciones, cobro."
+   },
+   "lessons": [
+    {
+     "type": "content",
+     "title": {
+      "de": "Serviceablauf & Grundstandard",
+      "en": "Service Flow & Standard",
+      "es": "Flujo de servicio y estándar"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T4 · Service</span>\n      <h2 class=\"c-h\">Service Restaurant & Bar — Grundstandard</h2>\n      <p class=\"c-lead\">Ziel: Der Gast fühlt sich jederzeit gesehen. Du arbeitest effizient, aber nicht hektisch. Merksatz: Immer in Wegen arbeiten (1 Weg = 1 Zielkette).</p>\n      <div class=\"c-block\">\n        <h3>Vor dem Service</h3>\n        <ul>\n          <li>Station kennen, Tische prüfen (Sauberkeit, Besteck, Gläser).</li>\n          <li>Briefing lesen (Specials, Allergene, Ausverkäufe).</li>\n          <li>Zahlterminal und Kasse bereit.</li>\n        </ul>\n        <h3>Serviceablauf</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Begrüssung</strong> innerhalb kurzer Zeit: Blickkontakt, Lächeln, „Guten Tag, schön bist du da.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Platzieren:</strong> Wünsche klären (innen/aussen, ruhig, Kinderwagen) und ehrlich kommunizieren wenn es dauert.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Getränke zuerst:</strong> Wasser anbieten, Aperitif-Optionen kurz nennen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Allergien aktiv abfragen:</strong> „Gibt es Allergien oder Unverträglichkeiten, die wir beachten sollen?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Bestellaufnahme:</strong> Sonderwünsche sauber wiederholen und nur zusagen wenn du sicher bist.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Qualitätscheck</strong> nach 2–3 Minuten: „Schmeckt alles, passt alles?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Abräumen erst</strong> wenn alle fertig sind. Dessert/Kaffee anbieten, dann Abschluss mit Rechnung.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Formulierungen</h3>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\"><em>Allergien:</em> \"Gibt es Allergien oder Unverträglichkeiten? Dann schaue ich gerne kurz mit der Küche.\"</div>\n          <div class=\"dq-item\"><em>Empfehlung:</em> \"Wenn du etwas Frisches möchtest, würde ich dir [Gericht] empfehlen. Das ist heute sehr beliebt.\"</div>\n          <div class=\"dq-item\"><em>Reklamation:</em> \"Das tut mir leid. Ich nehme es sofort mit und wir lösen das. Möchtest du lieber eine neue Portion oder eine Alternative?\"</div>\n          <div class=\"dq-item\"><em>Abschluss:</em> \"Danke dir, schön warst du da. Einen guten Abend und bis bald.\"</div>\n        </div>\n      </div>\n      <div class=\"ibox warn\"><div class=\"ibox-lbl\">Achtung</div>\n        <ul>\n          <li>Bei Allergien niemals „kein Problem\" sagen ohne Check. Immer prüfen oder Küche fragen.</li>\n          <li>Zu spät nach Qualität fragen → immer nach wenigen Minuten, sonst ist die Chance zur Korrektur weg.</li>\n        </ul>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T4 · Service</span>\n      <h2 class=\"c-h\">Restaurant & Bar Service — Standard</h2>\n      <p class=\"c-lead\">Goal: The guest always feels seen. You work efficiently but not hectic. Rule: Always work in routes (1 route = 1 purpose chain).</p>\n      <div class=\"c-block\">\n        <h3>Before Service</h3>\n        <ul>\n          <li>Know your station, check tables (cleanliness, cutlery, glasses).</li>\n          <li>Read briefing (specials, allergens, sold out).</li>\n          <li>Payment terminal and till ready.</li>\n        </ul>\n        <h3>Service Flow</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Greeting</strong> quickly: eye contact, smile, \"Good day, great to have you here.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Seating:</strong> Clarify wishes (inside/outside, quiet, pushchair) and communicate honestly if there is a wait.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Drinks first:</strong> Offer water, briefly mention aperitif options.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Actively ask about allergies:</strong> \"Are there any allergies or intolerances we should know about?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Order taking:</strong> Clearly repeat special requests and only confirm when certain.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Quality check</strong> after 2–3 minutes: \"Is everything good, does everything suit you?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Clear only</strong> when everyone is finished. Offer dessert/coffee, then close with bill.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Phrases</h3>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\"><em>Allergies:</em> \"Are there any allergies or intolerances? I will gladly check briefly with the kitchen.\"</div>\n          <div class=\"dq-item\"><em>Recommendation:</em> \"If you'd like something fresh, I would recommend [dish]. It is very popular today.\"</div>\n          <div class=\"dq-item\"><em>Complaint:</em> \"I'm sorry about that. I will take care of it immediately. Would you prefer a new portion or an alternative?\"</div>\n          <div class=\"dq-item\"><em>Close:</em> \"Thank you, it was great to have you here. Have a good evening and see you soon.\"</div>\n        </div>\n      </div>\n      <div class=\"ibox warn\"><div class=\"ibox-lbl\">Warning</div>\n        <ul>\n          <li>With allergies never say \"no problem\" without checking. Always verify or ask the kitchen.</li>\n          <li>Asking about quality too late → always after a few minutes, otherwise the chance to correct is gone.</li>\n        </ul>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T4 · Service</span>\n      <h2 class=\"c-h\">Servicio Restaurante y Bar — Estándar</h2>\n      <p class=\"c-lead\">Objetivo: El huésped siempre se siente visto. Trabaja con eficiencia, nunca con prisa. Regla: Siempre trabaja por rutas.</p>\n      <div class=\"c-block\">\n        <h3>Antes del servicio</h3>\n        <ul>\n          <li>Know your station, check tables (cleanliness, cutlery, glasses).</li>\n          <li>Read briefing (specials, allergens, sold out).</li>\n          <li>Payment terminal and till ready.</li>\n        </ul>\n        <h3>Flujo de servicio</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Greeting</strong> quickly: eye contact, smile, \"Good day, great to have you here.\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Seating:</strong> Clarify wishes (inside/outside, quiet, pushchair) and communicate honestly if there is a wait.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Drinks first:</strong> Offer water, briefly mention aperitif options.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Actively ask about allergies:</strong> \"Are there any allergies or intolerances we should know about?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Order taking:</strong> Clearly repeat special requests and only confirm when certain.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Quality check</strong> after 2–3 minutes: \"Is everything good, does everything suit you?\"</p></div>\n          <div class=\"step\"><div class=\"step-n\">7</div><p><strong>Clear only</strong> when everyone is finished. Offer dessert/coffee, then close with bill.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Frases</h3>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\"><em>Allergies:</em> \"Are there any allergies or intolerances? I will gladly check briefly with the kitchen.\"</div>\n          <div class=\"dq-item\"><em>Recommendation:</em> \"If you'd like something fresh, I would recommend [dish]. It is very popular today.\"</div>\n          <div class=\"dq-item\"><em>Complaint:</em> \"I'm sorry about that. I will take care of it immediately. Would you prefer a new portion or an alternative?\"</div>\n          <div class=\"dq-item\"><em>Close:</em> \"Thank you, it was great to have you here. Have a good evening and see you soon.\"</div>\n        </div>\n      </div>\n      <div class=\"ibox warn\"><div class=\"ibox-lbl\">Atención</div>\n        <ul>\n          <li>With allergies never say \"no problem\" without checking. Always verify or ask the kitchen.</li>\n          <li>Asking about quality too late → always after a few minutes, otherwise the chance to correct is gone.</li>\n        </ul>\n      </div>"
+     }
+    },
+    {
+     "type": "quiz",
+     "title": {
+      "de": "Quiz: Service Restaurant",
+      "en": "Quiz: Restaurant Service",
+      "es": "Quiz: Servicio Restaurante"
+     },
+     "qKey": "t4_q"
+    }
+   ]
+  },
+  {
+   "icon": "💬",
+   "badge": "T5",
+   "title": {
+    "de": "Interne Kommunikation",
+    "en": "Internal Communication",
+    "es": "Comunicación interna"
+   },
+   "desc": {
+    "de": "Saubere Übergaben, klare Dokumentation, Eskalationswege und Datenschutz im Alltag.",
+    "en": "Clean handovers, clear documentation, escalation paths and data protection in daily work.",
+    "es": "Traspasos limpios, documentación clara, vías de escalada y protección de datos."
+   },
+   "lessons": [
+    {
+     "type": "content",
+     "title": {
+      "de": "Schichtübergabe & Dokumentation",
+      "en": "Shift Handover & Documentation",
+      "es": "Traspaso de turno y documentación"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T5 · Kommunikation</span>\n      <h2 class=\"c-h\">Schichtübergabe und Dokumentation</h2>\n      <p class=\"c-lead\">Ziel: Die nächste Schicht kann nahtlos übernehmen, ohne nachzufragen oder Fehler zu machen. Schreibe nach dem Schema: Was? Wo? Wann? Wer? Status? Nächster Schritt?</p>\n      <div class=\"c-block\">\n        <h3>Übergabe-Struktur</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Gäste:</strong> Wichtige Anreisen/Abreisen, Sonderwünsche, Beschwerden, Late Arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Zimmer:</strong> Zimmerstatus-Engpässe, Blockierungen, Zimmerwechsel.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Technik/IT:</strong> Offene Tickets mit Status und Owner.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Events/F&B:</strong> Reservationen mit Zeitkritik (Seminar, Gruppe, Peak).</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Kasse:</strong> Offene Zahlungen, Deposits, Rückzahlungen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Sicherheit:</strong> Schlüssel, Zutritte, Zwischenfälle.</p></div>\n        </div>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tipp</div>\n          <p>Gutes Beispiel: „Zimmer 214: Gast meldet ab 20:30 Uhr lautes Brummen der Lüftung. Technik informiert (Ticket im Trello). Gast wünscht Rückmeldung bis 22:00. Alternative Zimmer 210 wäre verfügbar.\"</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Eskalation — wann und wie</h3>\n        <table class=\"ct\">\n          <tr><th>Typ</th><th>Wann eskalieren</th></tr>\n          <tr><td>Sofort</td><td>Gesundheits-/Sicherheitsgefahr, Datenschutzvorfall, grosse Kompensation, Systemausfall mit Check-in-Einfluss</td></tr>\n          <tr><td>Operativ</td><td>Erst intern klären (HK/Service), dann Leitung wenn blockiert.</td></tr>\n          <tr><td>IT/Tech</td><td>Störung dokumentieren, Ticket erstellen, Workaround kommunizieren.</td></tr>\n        </table>\n        <h3 style=\"margin-top:1.1rem\">Datenschutz</h3>\n        <ul>\n          <li>Keine Zimmernummern laut sagen wenn viele Leute mithören können.</li>\n          <li>Rechnungen und Meldescheine nie offen liegen lassen.</li>\n          <li>Telefon: keine Buchungsdetails ohne Identitätscheck.</li>\n          <li>E-Mail: Empfänger prüfen vor dem Senden.</li>\n          <li>Bildschirm sperren wenn du weggehst.</li>\n        </ul>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T5 · Communication</span>\n      <h2 class=\"c-h\">Shift Handover & Documentation</h2>\n      <p class=\"c-lead\">Goal: The next shift can take over seamlessly without asking questions or making mistakes. Write using the schema: What? Where? When? Who? Status? Next step?</p>\n      <div class=\"c-block\">\n        <h3>Handover Structure</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Guests:</strong> Important arrivals/departures, special requests, complaints, late arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Rooms:</strong> Room status bottlenecks, blocks, room changes.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Tech/IT:</strong> Open tickets with status and owner.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Events/F&B:</strong> Reservations with time sensitivity (seminar, group, peak).</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Till:</strong> Open payments, deposits, refunds.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Security:</strong> Keys, access, incidents.</p></div>\n        </div>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tip</div>\n          <p>Good example: \"Room 214: Guest reports loud humming from ventilation since 20:30. Technical informed (ticket in Trello). Guest wants feedback by 22:00. Alternative room 210 would be available.\"</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Escalation — when and how</h3>\n        <table class=\"ct\">\n          <tr><th>Type</th><th>When to escalate</th></tr>\n          <tr><td>Immediate</td><td>Health/safety hazard, data breach, large compensation, system failure affecting check-in</td></tr>\n          <tr><td>Operational</td><td>First clarify internally (HK/Service), then management if blocked.</td></tr>\n          <tr><td>IT/Tech</td><td>Document disruption, create ticket, communicate workaround.</td></tr>\n        </table>\n        <h3 style=\"margin-top:1.1rem\">Datenschutz</h3>\n        <ul>\n          <li>Do not say room numbers aloud when many people can hear.</li>\n          <li>Never leave bills and registration forms lying open.</li>\n          <li>Phone: no booking details without identity check.</li>\n          <li>Email: check recipient before sending.</li>\n          <li>Lock screen when you leave.</li>\n        </ul>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T5 · Communication</span>\n      <h2 class=\"c-h\">Traspaso de turno y documentación</h2>\n      <p class=\"c-lead\">Objetivo: El siguiente turno puede tomar el relevo sin preguntas ni errores. Escribe según el esquema: ¿Qué? ¿Dónde? ¿Cuándo? ¿Quién? Estado? ¿Siguiente paso?</p>\n      <div class=\"c-block\">\n        <h3>Estructura del traspaso</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Guests:</strong> Important arrivals/departures, special requests, complaints, late arrivals.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Rooms:</strong> Room status bottlenecks, blocks, room changes.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Tech/IT:</strong> Open tickets with status and owner.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Events/F&B:</strong> Reservations with time sensitivity (seminar, group, peak).</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Till:</strong> Open payments, deposits, refunds.</p></div>\n          <div class=\"step\"><div class=\"step-n\">6</div><p><strong>Security:</strong> Keys, access, incidents.</p></div>\n        </div>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Consejo</div>\n          <p>Buen ejemplo: \"Habitación 214: El huésped reporta un zumbido fuerte de la ventilación desde las 20:30. Técnico informado (ticket en Trello). El huésped quiere respuesta antes de las 22:00. La habitación alternativa 210 estaría disponible.\"</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Escalada — cuándo y cómo</h3>\n        <table class=\"ct\">\n          <tr><th>Tipo</th><th>Cuándo escalar</th></tr>\n          <tr><td>Immediate</td><td>Health/safety hazard, data breach, large compensation, system failure affecting check-in</td></tr>\n          <tr><td>Operational</td><td>First clarify internally (HK/Service), then management if blocked.</td></tr>\n          <tr><td>IT/Tech</td><td>Document disruption, create ticket, communicate workaround.</td></tr>\n        </table>\n        <h3 style=\"margin-top:1.1rem\">Datenschutz</h3>\n        <ul>\n          <li>Do not say room numbers aloud when many people can hear.</li>\n          <li>Never leave bills and registration forms lying open.</li>\n          <li>Phone: no booking details without identity check.</li>\n          <li>Email: check recipient before sending.</li>\n          <li>Lock screen when you leave.</li>\n        </ul>\n      </div>"
+     }
+    },
+    {
+     "type": "quiz",
+     "title": {
+      "de": "Quiz: Interne Kommunikation",
+      "en": "Quiz: Internal Communication",
+      "es": "Quiz: Comunicación interna"
+     },
+     "qKey": "t5_q"
+    }
+   ]
+  },
+  {
+   "icon": "🎪",
+   "badge": "T6",
+   "title": {
+    "de": "Seminare & Events",
+    "en": "Seminars & Events",
+    "es": "Seminarios y Eventos"
+   },
+   "desc": {
+    "de": "Von der Anfrage bis zur Nachbearbeitung — Standardprozess für Seminar- und Eventanfragen.",
+    "en": "From enquiry to follow-up — standard process for seminar and event requests.",
+    "es": "Desde la consulta hasta el seguimiento — proceso estándar para solicitudes de seminarios y eventos."
+   },
+   "lessons": [
+    {
+     "type": "content",
+     "title": {
+      "de": "Anfrageaufnahme bis Eventdurchführung",
+      "en": "Enquiry to Event Execution",
+      "es": "De la solicitud a la ejecución del evento"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T6 · Events</span>\n      <h2 class=\"c-h\">Seminare & Events — Standardablauf</h2>\n      <p class=\"c-lead\">Standardablauf: Anfrage → Angebot → Bestätigung → Ablaufplan → Durchführung → Abrechnung → Feedback. Wichtig: Bei Seminaren gilt mindestens 1 Monat Vorlauf vor Eventbeginn.</p>\n      <div class=\"c-block\">\n        <h3>1. Anfrageaufnahme — der richtige Fragenkatalog</h3>\n        <table class=\"ct\">\n          <tr><th>Kategorie</th><th>Was klären</th></tr>\n          <tr><td>Grunddaten</td><td>Datum(e), Start/Ende, Personenanzahl, Anlass, Firma, Kontaktperson, Rechnungsadresse.</td></tr>\n          <tr><td>Raum/Setup</td><td>Gewünschter Raum, Bestuhlung, Technikbedarf, Breakout-Räume.</td></tr>\n          <tr><td>Verpflegung</td><td>Kaffee, Pausen, Lunch, Dinner, Apero, vegane/allergene Wünsche.</td></tr>\n          <tr><td>Zimmer</td><td>Anzahl, Anreise/Abreise, Einzel/Doppel, Budget.</td></tr>\n          <tr><td>Ablauf</td><td>Programmpunkte, fixe Zeiten, besondere Momente (Rede, Geschenk, Musik).</td></tr>\n        </table>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tipp</div>\n          <p>Erst Bedarf klären, dann passend anbieten — nie mit dem Preis beginnen. Immer Aufbau/Abbau und Pausenzeiten abfragen!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>2. Eventtag — 30-Minuten-Check vor Start</h3>\n        <ul>\n          <li>Raumsetup korrekt.</li>\n          <li>Technik getestet (Beamer, Audio, WLAN, Adapter).</li>\n          <li>Flipcharts/Marker/Moderationskoffer bereit (wenn gebucht).</li>\n          <li>Wasser/Kaffee/Break bereit (wenn gebucht).</li>\n          <li>Beschilderung/Wegeleitung vorhanden.</li>\n          <li>Kontaktperson vor Ort bekannt.</li>\n        </ul>\n      </div>\n      <div class=\"c-block\">\n        <h3>3. Nachbearbeitung</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Abrechnung prüfen:</strong> Raum, Technik, F&B, Zusatzleistungen, Zimmer, Konsumationen.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Feedback einholen:</strong> Was war top, was verbessern?</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Learnings intern festhalten:</strong> Was hat funktioniert, was nicht?</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Wiederbuchung anstossen:</strong> Dankesmail, Angebot für nächstes Jahr.</p></div>\n        </div>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\">\"Danke dir für das Vertrauen. Wenn du möchtest, reserviere ich dir schon provisorisch einen Termin für das nächste Jahr.\"</div>\n        </div>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T6 · Events</span>\n      <h2 class=\"c-h\">Seminars & Events — Standard Process</h2>\n      <p class=\"c-lead\">Standard flow: Enquiry → Offer → Confirmation → Schedule → Execution → Billing → Feedback. Important: For seminars, at least 1 month lead time before the event.</p>\n      <div class=\"c-block\">\n        <h3>1. Enquiry — the right questions</h3>\n        <table class=\"ct\">\n          <tr><th>Category</th><th>What to clarify</th></tr>\n          <tr><td>Basic data</td><td>Date(s), start/end, number of people, occasion, company, contact, billing address.</td></tr>\n          <tr><td>Room/Setup</td><td>Desired room, seating, technical requirements, breakout rooms.</td></tr>\n          <tr><td>Catering</td><td>Coffee, breaks, lunch, dinner, apéro, vegan/allergy requests.</td></tr>\n          <tr><td>Rooms</td><td>Number, arrival/departure, single/double, budget.</td></tr>\n          <tr><td>Schedule</td><td>Programme items, fixed times, special moments (speech, gift, music).</td></tr>\n        </table>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Tip</div>\n          <p>Clarify needs first, then offer — never start with the price. Always ask about setup/breakdown and break times!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>2. Event Day — 30-Minute Pre-Start Check</h3>\n        <ul>\n          <li>Room setup correct.</li>\n          <li>Technology tested (projector, audio, WiFi, adapters).</li>\n          <li>Flipcharts/markers/facilitator kit ready (if booked).</li>\n          <li>Water/coffee/break ready (if booked).</li>\n          <li>Signage/directions in place.</li>\n          <li>On-site contact person known.</li>\n        </ul>\n      </div>\n      <div class=\"c-block\">\n        <h3>3. Follow-up</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Check billing:</strong> Room, technology, F&B, additional services, rooms, consumption.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Collect feedback:</strong> What was great, what to improve?</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Document lessons learned:</strong> What worked, what did not?</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Initiate rebooking:</strong> Thank-you email, offer for next year.</p></div>\n        </div>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\">\"Thank you for your trust. If you like, I will provisionally reserve a date for you for next year.\"</div>\n        </div>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T6 · Events</span>\n      <h2 class=\"c-h\">Seminarios y Eventos — Proceso estándar</h2>\n      <p class=\"c-lead\">Flujo estándar: Solicitud → Oferta → Confirmación → Plan → Ejecución → Facturación → Feedback. Importante: al menos 1 mes de antelación para seminarios.</p>\n      <div class=\"c-block\">\n        <h3>1. Solicitud — las preguntas correctas</h3>\n        <table class=\"ct\">\n          <tr><th>Categoría</th><th>Qué aclarar</th></tr>\n          <tr><td>Basic data</td><td>Date(s), start/end, number of people, occasion, company, contact, billing address.</td></tr>\n          <tr><td>Room/Setup</td><td>Desired room, seating, technical requirements, breakout rooms.</td></tr>\n          <tr><td>Catering</td><td>Coffee, breaks, lunch, dinner, apéro, vegan/allergy requests.</td></tr>\n          <tr><td>Rooms</td><td>Number, arrival/departure, single/double, budget.</td></tr>\n          <tr><td>Schedule</td><td>Programme items, fixed times, special moments (speech, gift, music).</td></tr>\n        </table>\n        <div class=\"ibox tip\"><div class=\"ibox-lbl\">Consejo</div>\n          <p>Clarify needs first, then offer — never start with the price. Always ask about setup/breakdown and break times!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>2. Día del evento — comprobación 30 min. antes</h3>\n        <ul>\n          <li>Room setup correct.</li>\n          <li>Technology tested (projector, audio, WiFi, adapters).</li>\n          <li>Flipcharts/markers/facilitator kit ready (if booked).</li>\n          <li>Water/coffee/break ready (if booked).</li>\n          <li>Signage/directions in place.</li>\n          <li>On-site contact person known.</li>\n        </ul>\n      </div>\n      <div class=\"c-block\">\n        <h3>3. Seguimiento</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Check billing:</strong> Room, technology, F&B, additional services, rooms, consumption.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Collect feedback:</strong> What was great, what to improve?</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Document lessons learned:</strong> What worked, what did not?</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>Initiate rebooking:</strong> Thank-you email, offer for next year.</p></div>\n        </div>\n        <div class=\"dialogue\">\n          <div class=\"dq-item\">\"Thank you for your trust. If you like, I will provisionally reserve a date for you for next year.\"</div>\n        </div>\n      </div>"
+     }
+    },
+    {
+     "type": "quiz",
+     "title": {
+      "de": "Quiz: Seminare & Events",
+      "en": "Quiz: Seminars & Events",
+      "es": "Quiz: Seminarios y Eventos"
+     },
+     "qKey": "t6_q"
+    }
+   ]
+  },
+  {
+   "icon": "💻",
+   "badge": "T7",
+   "title": {
+    "de": "Systeme & Tools",
+    "en": "Systems & Tools",
+    "es": "Sistemas y Herramientas"
+   },
+   "desc": {
+    "de": "Mews, Simple Booking, Salto, Aleno, Booking.com — Warum und Wie wir sie nutzen.",
+    "en": "Mews, Simple Booking, Salto, Aleno, Booking.com — why and how we use them.",
+    "es": "Mews, Simple Booking, Salto, Aleno, Booking.com — por qué y cómo los usamos."
+   },
+   "lessons": [
+    {
+     "type": "content",
+     "title": {
+      "de": "Systemphilosophie & Quick Reference",
+      "en": "System Philosophy & Quick Reference",
+      "es": "Filosofía de sistemas y referencia rápida"
+     },
+     "html": {
+      "de": "\n      <span class=\"c-tag\">T7 · Systeme</span>\n      <h2 class=\"c-h\">Eine Wahrheit, klare Verantwortungen</h2>\n      <p class=\"c-lead\">Grundprinzip: Nutze immer das führende System für jede Aufgabe. Saubere Daten verhindern Reklamationen, Rückfragen und Doppelarbeit.</p>\n      <div class=\"c-block\">\n        <h3>Schnelle Entscheidungen — Wo mache ich was?</h3>\n        <table class=\"ct\">\n          <tr><th>Aufgabe</th><th>Führendes System</th></tr>\n          <tr><td>Neue Hotelreservation (alle Kanäle)</td><td><strong>Simple Booking</strong></td></tr>\n          <tr><td>Zimmer/Stay, Gastdaten, Rechnung</td><td><strong>Mews (PMS)</strong></td></tr>\n          <tr><td>Schlüsselkarte, Zutritt, Sperrung</td><td><strong>Salto</strong></td></tr>\n          <tr><td>Tischplan, Kapazität, No-Show</td><td><strong>Aleno</strong></td></tr>\n          <tr><td>OTA Buchungen, Nachrichten, Stornos</td><td><strong>Booking.com</strong></td></tr>\n          <tr><td>Fehler/Incident</td><td><strong>Helpdesk Ticket</strong> helpdesk.curaden.com</td></tr>\n        </table>\n      </div>\n      <div class=\"c-block\">\n        <h3>Simple Booking — der Standard für alle Neureservationen</h3>\n        <ul>\n          <li><strong>Egal ob Telefon, E-Mail oder Walk-in:</strong> Reservation immer in Simple Booking.</li>\n          <li>Packages und Zusatzleistungen direkt in Simple Booking hinzufügen.</li>\n          <li>Kontrolliere ob die Reservation korrekt ins PMS übernommen wurde.</li>\n          <li>Nur im Ausnahmefall (Systemausfall) direkt in Mews anlegen — dann intern melden.</li>\n        </ul>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Wichtig</div>\n          <p>Neureservationen in Mews anlegen, nur weil es schneller wirkt → VERBOTEN. Statistiken, Preisverlauf und Packages fehlen dann!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Booking.com — Tägliche Routine (10 Minuten)</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Nachrichten prüfen:</strong> Offene Fragen sofort beantworten.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Neue Buchungen prüfen:</strong> Datum, Personen, Kategorie, Preis, Hinweise.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Änderungen/Stornos:</strong> Im Booking.com System offiziell bestätigt? Danach PMS-Abgleich.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>VCC-Zahlungen:</strong> Alle VCCs müssen vor der Ankunft des Gastes belastet werden.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Sonderwünsche:</strong> In das PMS übertragen als kurze Notiz im Aufenthalt.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Gutes IT-Ticket in 30 Sekunden</h3>\n        <ul>\n          <li>Was wollte ich tun? Was passiert stattdessen? (Fehlertext wörtlich)</li>\n          <li>Seit wann? (Datum und Uhrzeit)</li>\n          <li>Wen betrifft es? (1 User/1 Gerät oder alle)</li>\n          <li>Betroffene IDs: Buchung, Zimmer, Reservation, Datum/Uhrzeit.</li>\n          <li>Screenshots anhängen.</li>\n        </ul>\n      </div>",
+      "en": "\n      <span class=\"c-tag\">T7 · Systems</span>\n      <h2 class=\"c-h\">One Truth, Clear Responsibilities</h2>\n      <p class=\"c-lead\">Core principle: Always use the leading system for each task. Clean data prevents complaints, queries and duplicate work.</p>\n      <div class=\"c-block\">\n        <h3>Quick Decisions — Where do I do what?</h3>\n        <table class=\"ct\">\n          <tr><th>Task</th><th>Leading System</th></tr>\n          <tr><td>New hotel reservation (all channels)</td><td><strong>Simple Booking</strong></td></tr>\n          <tr><td>Room/stay, guest data, billing</td><td><strong>Mews (PMS)</strong></td></tr>\n          <tr><td>Key card, access, blocking</td><td><strong>Salto</strong></td></tr>\n          <tr><td>Table plan, capacity, no-show</td><td><strong>Aleno</strong></td></tr>\n          <tr><td>OTA bookings, messages, cancellations</td><td><strong>Booking.com</strong></td></tr>\n          <tr><td>Error/incident</td><td><strong>Helpdesk Ticket</strong> helpdesk.curaden.com</td></tr>\n        </table>\n      </div>\n      <div class=\"c-block\">\n        <h3>Simple Booking — Standard for all new reservations</h3>\n        <ul>\n          <li><strong>Whether phone, email or walk-in:</strong> reservation always in Simple Booking.</li>\n          <li>Add packages and additional services directly in Simple Booking.</li>\n          <li>Check that the reservation was correctly transferred to the PMS.</li>\n          <li>Only in exceptional cases (system failure) create directly in Mews — then notify internally.</li>\n        </ul>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Important</div>\n          <p>Creating new reservations in Mews just because it seems faster → FORBIDDEN. Statistics, price history and packages will be missing!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Booking.com — Daily Routine (10 minutes)</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Check messages:</strong> Answer open questions immediately.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Check new bookings:</strong> Date, guests, category, price, notes.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Changes/cancellations:</strong> Officially confirmed in Booking.com? Then PMS reconciliation.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>VCC payments:</strong> All VCCs must be charged before the guest arrives.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Special requests:</strong> Transfer to PMS as a brief note on the stay.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Good IT Ticket in 30 Seconds</h3>\n        <ul>\n          <li>What did I want to do? What happened instead? (error text verbatim)</li>\n          <li>Since when? (date and time)</li>\n          <li>Who is affected? (1 user/1 device or all)</li>\n          <li>Affected IDs: booking, room, reservation, date/time.</li>\n          <li>Attach screenshots.</li>\n        </ul>\n      </div>",
+      "es": "\n      <span class=\"c-tag\">T7 · Systems</span>\n      <h2 class=\"c-h\">Una verdad, responsabilidades claras</h2>\n      <p class=\"c-lead\">Principio fundamental: Usa siempre el sistema líder para cada tarea. Los datos limpios previenen reclamaciones, consultas y trabajo duplicado.</p>\n      <div class=\"c-block\">\n        <h3>Decisiones rápidas — ¿Dónde hago qué?</h3>\n        <table class=\"ct\">\n          <tr><th>Tarea</th><th>Sistema líder</th></tr>\n          <tr><td>New hotel reservation (all channels)</td><td><strong>Simple Booking</strong></td></tr>\n          <tr><td>Room/stay, guest data, billing</td><td><strong>Mews (PMS)</strong></td></tr>\n          <tr><td>Key card, access, blocking</td><td><strong>Salto</strong></td></tr>\n          <tr><td>Table plan, capacity, no-show</td><td><strong>Aleno</strong></td></tr>\n          <tr><td>OTA bookings, messages, cancellations</td><td><strong>Booking.com</strong></td></tr>\n          <tr><td>Error/incident</td><td><strong>Helpdesk Ticket</strong> helpdesk.curaden.com</td></tr>\n        </table>\n      </div>\n      <div class=\"c-block\">\n        <h3>Simple Booking — el estándar para todas las nuevas reservas</h3>\n        <ul>\n          <li><strong>Whether phone, email or walk-in:</strong> reservation always in Simple Booking.</li>\n          <li>Add packages and additional services directly in Simple Booking.</li>\n          <li>Check that the reservation was correctly transferred to the PMS.</li>\n          <li>Only in exceptional cases (system failure) create directly in Mews — then notify internally.</li>\n        </ul>\n        <div class=\"ibox danger\"><div class=\"ibox-lbl\">Importante</div>\n          <p>Creating new reservations in Mews just because it seems faster → FORBIDDEN. Statistics, price history and packages will be missing!</p>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Booking.com — Rutina diaria (10 minutos)</h3>\n        <div class=\"steps\">\n          <div class=\"step\"><div class=\"step-n\">1</div><p><strong>Check messages:</strong> Answer open questions immediately.</p></div>\n          <div class=\"step\"><div class=\"step-n\">2</div><p><strong>Check new bookings:</strong> Date, guests, category, price, notes.</p></div>\n          <div class=\"step\"><div class=\"step-n\">3</div><p><strong>Changes/cancellations:</strong> Officially confirmed in Booking.com? Then PMS reconciliation.</p></div>\n          <div class=\"step\"><div class=\"step-n\">4</div><p><strong>VCC payments:</strong> All VCCs must be charged before the guest arrives.</p></div>\n          <div class=\"step\"><div class=\"step-n\">5</div><p><strong>Special requests:</strong> Transfer to PMS as a brief note on the stay.</p></div>\n        </div>\n      </div>\n      <div class=\"c-block\">\n        <h3>Buen ticket de IT en 30 segundos</h3>\n        <ul>\n          <li>What did I want to do? What happened instead? (error text verbatim)</li>\n          <li>Since when? (date and time)</li>\n          <li>Who is affected? (1 user/1 device or all)</li>\n          <li>Affected IDs: booking, room, reservation, date/time.</li>\n          <li>Attach screenshots.</li>\n        </ul>\n      </div>"
+     }
+    },
+    {
+     "type": "quiz",
+     "title": {
+      "de": "Quiz: Systeme & Tools",
+      "en": "Quiz: Systems & Tools",
+      "es": "Quiz: Sistemas y Herramientas"
+     },
+     "qKey": "t7_q"
+    }
+   ]
+  }
+ ],
+ "quizzes": {
+  "t1_q": {
+   "de": [
+    {
+     "q": "Was ist der erste Schritt beim Schichtstart an der Rezeption?",
+     "opts": [
+      "Gäste begrüssen",
+      "Systeme einloggen und prüfen (Drucker, Karten, Telefon, Zahlterminal)",
+      "Zimmerstatus prüfen",
+      "Briefing mit Service"
+     ],
+     "correct": 1,
+     "explain": "Erst Systeme prüfen, dann Anreisen/Abreisen checken und Zimmerstatus prüfen."
+    },
+    {
+     "q": "Wo werden Upgrades und Preisänderungen bei Reklamationen korrekt umgesetzt?",
+     "opts": [
+      "Simple Booking",
+      "Aleno",
+      "Mews (PMS)",
+      "Telefonisch mit dem Gast"
+     ],
+     "correct": 2,
+     "explain": "Anpassungen am bestehenden Aufenthalt erfolgen in Mews — mit Grund und Freigabe dokumentiert."
+    },
+    {
+     "q": "Was ist die korrekte Reihenfolge bei der Zimmerzuteilung?",
+     "opts": [
+      "Wünsche zuerst, dann Kategorie",
+      "Kategorie zuerst sichern, dann Wünsche optimieren",
+      "Alphabetisch nach Gästename",
+      "Nach Anreisezeitpunkt"
+     ],
+     "correct": 1,
+     "explain": "Grundsatz: Erst Kategorie sichern (vertragliche Leistung), dann Gästewünsche optimieren."
+    },
+    {
+     "q": "Was muss bei einer Reklamation immer dokumentiert werden?",
+     "opts": [
+      "Nur der Name des Gastes",
+      "Problem, Zeit, Zimmer, Massnahme, Verantwortlicher",
+      "Nur die Lösung",
+      "Nur wenn der Gast es wünscht"
+     ],
+     "correct": 1,
+     "explain": "Vollständige Dokumentation: Was, wann, wen betrifft es, welche Massnahme, wer ist verantwortlich, wann Follow-up."
+    },
+    {
+     "q": "Wann eskalierst du sofort an die Leitung?",
+     "opts": [
+      "Bei jeder Reklamation",
+      "Bei Gesundheits-/Sicherheitsgefahr, Datenschutzvorfall oder grosser Kompensation",
+      "Erst nach drei erfolglosen Lösungsversuchen",
+      "Nur wenn der Gast es explizit verlangt"
+     ],
+     "correct": 1,
+     "explain": "Sofort eskalieren bei: Gesundheits-/Sicherheitsgefahr, Datenschutzvorfällen, grossen Kompensationen und Systemausfall mit Check-in-Einfluss."
+    }
+   ]
+  },
+  "t2_q": {
+   "de": [
+    {
+     "q": "Wo werden alle Neureservationen angelegt — egal ob Telefon, E-Mail oder Walk-in?",
+     "opts": [
+      "Direkt in Mews",
+      "In Simple Booking",
+      "In Aleno",
+      "Per E-Mail an die Leitung"
+     ],
+     "correct": 1,
+     "explain": "Simple Booking ist das führende System für alle Neureservationen. So bleiben Statistiken, Preisverlauf und Packages sauber dokumentiert."
+    },
+    {
+     "q": "Wie viele Optionen bietest du einem Gast am Telefon maximal an?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "Unbegrenzt, damit der Gast wählen kann"
+     ],
+     "correct": 2,
+     "explain": "Maximal 3 Optionen, dann eine klare Empfehlung geben. Zu viele Optionen verwirren den Gast."
+    },
+    {
+     "q": "Was gehört zur Bestätigung nach einer Telefonreservation?",
+     "opts": [
+      "Nur der Preis",
+      "E-Mail, Telefon, Sonderwünsche, Anreisezeit",
+      "Nur der Name des Gastes",
+      "Gar nichts, Gespräch reicht"
+     ],
+     "correct": 1,
+     "explain": "Immer schriftlich bestätigen: E-Mail, Telefon, Sonderwünsche und Anreisezeit gehören dazu."
+    },
+    {
+     "q": "Was enthält ein gutes schriftliches Angebot immer?",
+     "opts": [
+      "Nur den Preis",
+      "Zeitraum, Kategorie, Preis, Inklusivleistungen, Stornobedingungen und klare Handlungsaufforderung",
+      "Nur die Zimmerkategorie",
+      "Nur die Stornobedingungen"
+     ],
+     "correct": 1,
+     "explain": "Vollständiges Angebot: Zeitraum, Zimmerkategorie, Preis (pro Nacht und Total), Inklusivleistungen, Bedingungen und Call-to-Action."
+    }
+   ]
+  },
+  "t3_q": {
+   "de": [
+    {
+     "q": "Was hat bei der Zimmerreinigung Priorität 1?",
+     "opts": [
+      "Public Areas",
+      "Zimmer für reguläre Abreisen",
+      "Zimmer für Early Check-in und geplante Anreisen",
+      "Restant-Zimmer"
+     ],
+     "correct": 2,
+     "explain": "Anreise schlägt alles (wenn geplant). Priorität 1: Zimmer für Early Check-in und reguläre Anreisen."
+    },
+    {
+     "q": "In welcher Reihenfolge wird das Badezimmer gereinigt?",
+     "opts": [
+      "WC zuerst, dann Spiegel",
+      "Von oben nach unten — Spiegel, Waschbecken, Armaturen, Dusche/Badewanne, WC, Boden zuletzt",
+      "Von unten nach oben",
+      "Beliebige Reihenfolge"
+     ],
+     "correct": 1,
+     "explain": "Immer von oben nach unten — Schmutz fällt nach unten und wird am Ende weggwischt."
+    },
+    {
+     "q": "Was passiert wenn du etwas im Zimmer findest (Lost & Found)?",
+     "opts": [
+      "Auf den Wagen legen",
+      "Sofort wegwerfen wenn es nichts Wertvolles ist",
+      "Fotografieren, dokumentieren (Datum, Zimmer, Gegenstand, Fundort, Finder) und Rezeption informieren",
+      "Beim Gast nachfragen"
+     ],
+     "correct": 2,
+     "explain": "Lost & Found immer sofort sichern und dokumentieren — Rezeption informiert dann den Gast aktiv."
+    },
+    {
+     "q": "Wann gilt ein Zimmer als bereit für die Übergabe?",
+     "opts": [
+      "Wenn der Boden gesaugt ist",
+      "Wenn alle Aufgaben gemäss Checkliste erledigt und das Zimmer vollständig geprüft ist (clean/inspected)",
+      "Wenn das Bett gemacht ist",
+      "Wenn der Wagen voll ist"
+     ],
+     "correct": 1,
+     "explain": "Ein Zimmer ist erst bereit wenn es vollständig fertig und geprüft ist. Status clean/inspected gemäss Hausstandard."
+    }
+   ]
+  },
+  "t4_q": {
+   "de": [
+    {
+     "q": "Was fragst du immer aktiv bei der Bestellaufnahme?",
+     "opts": [
+      "Nach dem Geburtstag des Gastes",
+      "Nach Allergien oder Unverträglichkeiten",
+      "Ob der Gast schon früher hier war",
+      "Nach der Zahlungsart"
+     ],
+     "correct": 1,
+     "explain": "„Gibt es Allergien oder Unverträglichkeiten, die wir beachten sollen?\" — immer aktiv fragen, nie warten bis der Gast es erwähnt."
+    },
+    {
+     "q": "Wann räumst du Teller ab?",
+     "opts": [
+      "Sobald ein Gast fertig ist",
+      "Sobald einer am Tisch fertig ist",
+      "Erst wenn alle am Tisch fertig sind (ausser Gast wünscht es anders)",
+      "Nach genau 15 Minuten"
+     ],
+     "correct": 2,
+     "explain": "Abräumen erst wenn alle fertig sind — das ist Respekt am Tisch und verhindert, dass schnell essende Gäste andere unter Druck setzen."
+    },
+    {
+     "q": "Was ist die maximale Anzahl Empfehlungen die du einem Gast gibst?",
+     "opts": [
+      "5 — damit er die beste Wahl treffen kann",
+      "3",
+      "1 klare Empfehlung, dann Entscheidung lassen",
+      "Keine — der Gast soll selbst wählen"
+     ],
+     "correct": 1,
+     "explain": "1 klare Empfehlung geben, dann die Entscheidung dem Gast überlassen. Zu viele Empfehlungen wirken verkäuferisch."
+    },
+    {
+     "q": "Was tust du wenn ein Gast sagt das Steak sei zu durch?",
+     "opts": [
+      "Erklären dass es korrekt zubereitet wurde",
+      "Zuhören, entschuldigen, neue Portion oder Alternative anbieten, nachkontrollieren",
+      "Den Koch rufen ohne selbst etwas zu sagen",
+      "Den Gast beruhigen und nichts tun"
+     ],
+     "correct": 1,
+     "explain": "Service Recovery: Zuhören — Entschuldigen — Lösung anbieten (neue Portion oder Alternative) — Follow-up nach dem Gang."
+    }
+   ]
+  },
+  "t5_q": {
+   "de": [
+    {
+     "q": "Was gehört immer in eine gute Schichtübergabe?",
+     "opts": [
+      "Nur mündlich — da geht nichts verloren",
+      "Wichtige Gäste, Zimmerengpässe, offene IT-Tickets, Events mit Zeitkritik, offene Zahlungen, Sicherheitsrelevantes",
+      "Nur die Tageseinnahmen",
+      "Nur Probleme die ungelöst sind"
+     ],
+     "correct": 1,
+     "explain": "6 Kategorien: Gäste, Zimmer, Technik/IT, Events/F&B, Kasse, Sicherheit. Immer schriftlich — mündlich reicht nicht."
+    },
+    {
+     "q": "Was muss bei einem IT-Ticket immer enthalten sein?",
+     "opts": [
+      "Nur der Systemname",
+      "Was wollte ich tun, was passiert stattdessen, seit wann, betroffene IDs und Screenshots",
+      "Nur der Fehlermeldungstext",
+      "Nur Datum und Uhrzeit"
+     ],
+     "correct": 1,
+     "explain": "Gutes Ticket: Was wollte ich tun? Was passiert stattdessen? Seit wann? Betroffene IDs. Screenshots. Dringlichkeit."
+    },
+    {
+     "q": "Was ist ein typischer Datenschutzfehler an der Rezeption?",
+     "opts": [
+      "Zu lange Rechnungen schreiben",
+      "Zimmernummern laut sagen wenn andere Gäste mithören können",
+      "Zu langsam checken",
+      "Zu wenige Informationen geben"
+     ],
+     "correct": 1,
+     "explain": "Zimmernummern nie laut nennen — Datenschutz heisst auch: leise oder schriftlich wenn andere mithören können."
+    }
+   ]
+  },
+  "t6_q": {
+   "de": [
+    {
+     "q": "Welche Mindestvorlaufzeit gilt bei Seminaren für finale Details und Bestätigungen?",
+     "opts": [
+      "1 Woche",
+      "2 Wochen",
+      "1 Monat",
+      "3 Monate"
+     ],
+     "correct": 2,
+     "explain": "Standard: Details und Fixierungen spätestens 1 Monat vor Eventbeginn. Kann je nach Grösse variieren."
+    },
+    {
+     "q": "Was enthält ein Function Sheet (Ablaufplan)?",
+     "opts": [
+      "Nur die Personenzahl",
+      "Zeiten, Räume, Setups, Technik, F&B, Verantwortliche, Kontaktperson vor Ort",
+      "Nur den Preis",
+      "Nur die Menüliste"
+     ],
+     "correct": 1,
+     "explain": "Function Sheet enthält: Kontaktperson vor Ort, Zeitplan, Raumsetup je Slot, Technikliste, F&B-Zeiten, Allergien, Abrechnung — wer unterschreibt."
+    },
+    {
+     "q": "Was ist der erste Schritt beim Eventtag 30 Minuten vor Start?",
+     "opts": [
+      "Gäste empfangen",
+      "Raumsetup prüfen, Technik testen (Beamer, Audio, WLAN, Adapter), F&B bereitstellen",
+      "Abrechnung vorbereiten",
+      "Küche briefen"
+     ],
+     "correct": 1,
+     "explain": "30-Minuten-Check: Raumsetup, Techniktest, F&B bereit, Beschilderung, Kontaktperson bekannt."
+    }
+   ]
+  },
+  "t7_q": {
+   "de": [
+    {
+     "q": "Wo legst du eine Neureservation an die per Telefon reinkommt?",
+     "opts": [
+      "Direkt in Mews (PMS)",
+      "In Simple Booking",
+      "In Aleno",
+      "Per E-Mail an die Leitung"
+     ],
+     "correct": 1,
+     "explain": "Alle Neureservationen — egal ob Telefon, E-Mail, Walk-in — immer in Simple Booking. Nie direkt in Mews."
+    },
+    {
+     "q": "Was ist das führende System für den Tischplan und Restaurantreservationen?",
+     "opts": [
+      "Mews",
+      "Simple Booking",
+      "Aleno",
+      "Booking.com"
+     ],
+     "correct": 2,
+     "explain": "Aleno ist das führende System für Tischplan, Kapazität, No-Show-Status und Restaurantreservationen."
+    },
+    {
+     "q": "Bis wann müssen VCC-Zahlungen von Booking.com-Buchungen belastet werden?",
+     "opts": [
+      "Nach dem Check-out des Gastes",
+      "Vor der Ankunft des Gastes",
+      "Innerhalb von 30 Tagen nach Check-in",
+      "Beliebig"
+     ],
+     "correct": 1,
+     "explain": "Alle VCCs müssen vor der Ankunft des Gastes belastet werden. Täglich kommende Anreisen auf unbelastete Karten prüfen."
+    },
+    {
+     "q": "Was tust du wenn eine Buchung in Booking.com sichtbar ist aber nicht im PMS?",
+     "opts": [
+      "Gar nichts — das regelt sich automatisch",
+      "Infos sammeln (Buchungsnummer, Zeitstempel) und Ticket erstellen",
+      "Die Buchung manuell im PMS neu anlegen ohne Rücksprache",
+      "Den Gast bitten nochmals zu buchen"
+     ],
+     "correct": 1,
+     "explain": "Beispielfall aus dem Dokument: Buchung ist in Booking.com aber nicht im PMS — Ticket mit Buchungsnummer und Zeitstempel erstellen, nicht selbst basteln."
+    },
+    {
+     "q": "Welches System ist für Schlüsselkarte, Zutritt und Sperrung zuständig?",
+     "opts": [
+      "Mews",
+      "Simple Booking",
+      "Aleno",
+      "Salto"
+     ],
+     "correct": 3,
+     "explain": "Salto ist das führende System für Zutritt. Wichtig: Karten nur mit Identitätscheck ausgeben."
+    }
+   ]
+  }
+ }
+}

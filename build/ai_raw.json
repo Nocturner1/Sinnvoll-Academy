@@ -1,0 +1,637 @@
+{
+ "MODULES": [
+  {
+   "id": "m1",
+   "short": "M1",
+   "title": "KI verstehen – Grundlagen für die Hospitality",
+   "teaser": "Was generative KI kann, wo sie im Betrieb hilft und warum sie manchmal überzeugend Unsinn erzählt.",
+   "intro": "Bevor wir über Gesetze sprechen, brauchst du ein solides Grundverständnis: Was ist generative KI, wie arbeitet sie – und wo liegen ihre Grenzen? Genau dieses Grundverständnis verlangt übrigens auch Art. 4 des AI Act.",
+   "lessons": [
+    {
+     "t": "Was ist generative KI – in 10 Minuten",
+     "b": "\n<p>Generative KI (z. B. ChatGPT, Claude, Gemini, Copilot) erzeugt neue Inhalte: Texte, Bilder, Übersetzungen, Zusammenfassungen. Das Herzstück sind sogenannte <b>Large Language Models (LLMs)</b> – Sprachmodelle, die mit riesigen Textmengen trainiert wurden.</p>\n<h4>Wie ein Sprachmodell arbeitet</h4>\n<p>Ein LLM „weiss\" nichts im menschlichen Sinn. Es berechnet, welches Wort (genauer: welcher Wortbaustein, „Token\") am wahrscheinlichsten als nächstes folgt. Aus Milliarden Beispielen hat es Muster gelernt: Grammatik, Stil, Fachwissen, Tonalität.</p>\n<ul>\n<li><b>Training:</b> Das Modell lernt aus Texten bis zu einem Stichtag („Knowledge Cutoff\"). Neuere Ereignisse kennt es nur, wenn es zusätzlich im Web suchen darf.</li>\n<li><b>Prompt:</b> Deine Eingabe. Je klarer Kontext, Rolle und Aufgabe, desto besser das Ergebnis.</li>\n<li><b>Output:</b> Eine wahrscheinliche, flüssige Antwort – nicht automatisch eine richtige.</li>\n</ul>\n<div class=\"callout\"><b>Merksatz</b>Ein Sprachmodell optimiert auf Plausibilität, nicht auf Wahrheit. Deshalb bleibt die fachliche Verantwortung immer beim Menschen.</div>\n<h4>Diese KI-Arten begegnen dir im Betrieb</h4>\n<table><tr><th>Art</th><th>Beispiel im Hotel/Restaurant</th></tr>\n<tr><td>Text-KI (LLM)</td><td>Gästemails, Angebote, Bewertungsantworten, Übersetzungen</td></tr>\n<tr><td>Bild-KI</td><td>Social-Media-Visuals, Moodbilder (Achtung: Kennzeichnung, Modul 5)</td></tr>\n<tr><td>Chat-/Voicebots</td><td>Website-Chat, Telefonassistent für Reservierungen</td></tr>\n<tr><td>Eingebettete KI</td><td>Revenue-Management, Nachfrageprognosen im PMS, Spam-Filter</td></tr>\n</table>\n<p>Wichtig: Auch KI, die in bestehender Software steckt (PMS, Channel-Manager, Bewertungstools), zählt zum KI-Einsatz deines Betriebs – und gehört später ins Inventar (Modul 4).</p>"
+    },
+    {
+     "t": "KI im Alltag von Hotel & Restaurant",
+     "b": "\n<p>KI ersetzt keine Gastfreundschaft. Sie nimmt dir Routinearbeit ab, damit mehr Zeit für Gäste bleibt. Bewährte Einsatzfelder:</p>\n<h4>Front Office & Reservierung</h4>\n<ul>\n<li>Antwortentwürfe für Gästeanfragen in jeder Sprache – du prüfst und personalisierst.</li>\n<li>Zusammenfassen langer Mail-Verläufe vor der Schichtübergabe.</li>\n<li>FAQ-Chatbot für Standardfragen (Check-in-Zeiten, Parkplatz, Hund erlaubt?).</li>\n</ul>\n<h4>Service, Küche & Events</h4>\n<ul>\n<li>Menü- und Wochenkartentexte, Allergen-freundliche Umformulierungen.</li>\n<li>Bankett-Offerten als Erstentwurf auf Basis eurer Vorlagen.</li>\n<li>Übersetzung von Speisekarten – mit Fachbegriff-Kontrolle durch die Küche.</li>\n</ul>\n<h4>Marketing & Verwaltung</h4>\n<ul>\n<li>Social-Media-Posts, Newsletter-Entwürfe, SEO-Texte.</li>\n<li>Individuelle, wertschätzende Antworten auf Online-Bewertungen.</li>\n<li>Strukturieren von Sitzungsnotizen, Erstellen von Checklisten und SOPs.</li>\n</ul>\n<div class=\"callout teal\"><b>Faustregel Entwurf statt Endprodukt</b>KI liefert die erste Fassung. Freigegeben und verschickt wird nur, was ein Mensch geprüft hat. Dieses Prinzip zieht sich durch den ganzen Kurs.</div>"
+    },
+    {
+     "t": "Grenzen & Risiken: Halluzination, Bias, Datenschutz",
+     "b": "\n<h4>1. Halluzinationen</h4>\n<p>KI erfindet manchmal Fakten – Preise, Öffnungszeiten, Gesetzesartikel, sogar Quellen – und klingt dabei völlig überzeugt. Typische Gefahrenstellen im Betrieb: Zimmerausstattung, Stornobedingungen, Allergene, rechtliche Aussagen.</p>\n<ul>\n<li>Alles Faktische gegen eure eigenen Unterlagen prüfen (PMS, Website, Factsheets).</li>\n<li>Bei Zahlen, Preisen und Rechtlichem: doppelte Kontrolle, im Zweifel Vorgesetzte fragen.</li>\n</ul>\n<h4>2. Bias (Verzerrung)</h4>\n<p>Modelle übernehmen Muster aus ihren Trainingsdaten – inklusive Klischees. Achte bei Texten über Gäste, Mitarbeitende oder Bewerbungen auf faire, neutrale Formulierungen.</p>\n<h4>3. Datenschutz</h4>\n<p>Was du in ein öffentliches KI-Tool eingibst, verlässt deinen Betrieb. Deshalb gilt ausnahmslos:</p>\n<ul>\n<li><b>Keine Gästedaten</b> (Namen, Kontaktdaten, Kreditkarten, Aufenthaltsdaten) in nicht freigegebene Tools.</li>\n<li><b>Keine Mitarbeiterdaten</b> und keine vertraulichen Geschäftszahlen.</li>\n<li>Anonymisieren geht fast immer: „Gast, 2 Nächte, Doppelzimmer, beschwert sich über Lärm\" reicht der KI völlig. Wie das konkret aussieht, üben wir in Modul 7.</li>\n</ul>\n<h4>4. Urheberrecht & Markenrecht</h4>\n<p>KI-Bilder im Stil bekannter Marken oder mit fremden Logos sind tabu. Bei Bild-KI zusätzlich: Kennzeichnungspflichten beachten (Modul 5).</p>\n<div class=\"callout red\"><b>Die 4 goldenen Regeln</b>1. KI-Output ist ein Entwurf. 2. Fakten werden geprüft. 3. Personendaten bleiben draussen. 4. Verantwortlich ist immer der Mensch, der versendet oder veröffentlicht.</div>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was beschreibt die Arbeitsweise eines Sprachmodells (LLM) am besten?",
+     "o": [
+      "Es schlägt Antworten in einer geprüften Datenbank nach",
+      "Es berechnet das jeweils wahrscheinlichste nächste Wort auf Basis gelernter Muster",
+      "Es versteht Sprache wie ein Mensch und weiss, was wahr ist",
+      "Es kopiert Texte 1:1 aus dem Internet"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Ein Gast fragt per Mail nach den Stornobedingungen. Die KI formuliert eine Antwort mit konkreten Fristen. Was tust du?",
+     "o": [
+      "Direkt senden – die KI kennt unsere AGB sicher",
+      "Die Fristen gegen unsere tatsächlichen Bedingungen prüfen und erst dann senden",
+      "Die Antwort löschen, KI darf keine Gästemails schreiben",
+      "Den Gast an die Website verweisen"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welche Eingabe in ein öffentliches, nicht freigegebenes KI-Tool ist in Ordnung?",
+     "o": [
+      "Name und Mailadresse eines Gastes für eine Antwortmail",
+      "Die Kreditkartennummer für eine Buchungsbestätigung",
+      "Eine anonymisierte Beschreibung: Gast, 2 Nächte, beschwert sich über Lärm",
+      "Die Lohnliste zur Formatierung als Tabelle"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Was bedeutet „Halluzination“ bei generativer KI?",
+     "o": [
+      "Das Modell verweigert die Antwort",
+      "Das Modell erfindet plausibel klingende, aber falsche Informationen",
+      "Das Modell antwortet in der falschen Sprache",
+      "Das Modell wiederholt sich"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zählt KI, die in eurem PMS oder Channel-Manager eingebaut ist, zum KI-Einsatz des Betriebs?",
+     "o": [
+      "Nein, nur Chatbots zählen",
+      "Nein, eingebaute Funktionen sind Sache des Softwareanbieters",
+      "Ja – auch eingebettete KI gehört zum KI-Einsatz und später ins Inventar",
+      "Nur wenn sie extra kostet"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "short": "M2",
+   "title": "Der EU AI Act – Überblick & Risikoklassen",
+   "teaser": "Wen das Gesetz betrifft (auch Schweizer Betriebe!), die vier Risikoklassen und der Zeitplan mit Bussgeldern.",
+   "intro": "Der AI Act ist das weltweit erste umfassende KI-Gesetz. Hier lernst du die Logik dahinter – damit du jedes KI-Tool in deinem Betrieb selbst einordnen kannst.",
+   "lessons": [
+    {
+     "t": "Wen betrifft der AI Act – und warum auch uns",
+     "b": "\n<p>Der EU AI Act (Verordnung (EU) 2024/1689) ist seit dem 1. August 2024 in Kraft und gilt stufenweise. Er unterscheidet zwei zentrale Rollen:</p>\n<table><tr><th>Rolle</th><th>Bedeutung</th><th>Beispiel Hospitality</th></tr>\n<tr><td><b>Anbieter</b> (Provider)</td><td>Entwickelt oder vertreibt ein KI-System unter eigenem Namen</td><td>OpenAI, Anthropic, ein Chatbot-Hersteller</td></tr>\n<tr><td><b>Betreiber</b> (Deployer)</td><td>Setzt ein KI-System in eigener Verantwortung ein</td><td>Euer Hotel, das einen Chatbot auf der Website nutzt</td></tr></table>\n<p>Als Hotel oder Restaurant seid ihr fast immer <b>Betreiber</b>. Eure Hauptpflichten: KI-Kompetenz im Team (Art. 4), Transparenz gegenüber Gästen (Art. 50) und – falls je relevant – besondere Sorgfalt bei Hochrisiko-Systemen.</p>\n<h4>Gilt das auch für Schweizer Betriebe?</h4>\n<p>Für Unternehmen mit Sitz in der EU gilt der AI Act direkt. Für Schweizer Anbieter und Betreiber greift er, wenn der <b>Output eines KI-Systems in der EU verwendet wird</b> (Art. 2 Abs. 1 lit. c). Wie weit das im Einzelfall reicht, ist noch nicht abschliessend geklärt. Praxisnah heisst das:</p>\n<ul>\n<li>Ein Schweizer Hotel mit Website-Chatbot, den Gäste aus Deutschland nutzen → sehr wahrscheinlich betroffen.</li>\n<li>Betriebe mit Standorten in der EU (z. B. Italien) → direkt und vollständig betroffen.</li>\n<li>Reines Inlandgeschäft ohne EU-Bezug → vom AI Act formal nicht erfasst. Das Schweizer Datenschutzgesetz gilt aber ohnehin, und eure Gäste erwarten Transparenz.</li>\n</ul>\n<h4>Und das Schweizer Recht?</h4>\n<p>Ein eigenes KI-Gesetz hat die Schweiz noch nicht (Stand Dezember 2026). Der Bundesrat setzt auf einen sektoriellen Ansatz und will die KI-Konvention des Europarats ratifizieren; die Vernehmlassung zu den nötigen Gesetzesänderungen ist für Frühling 2027 geplant. Bereits heute gilt: Das Datenschutzgesetz (DSG) ist technologieneutral und gilt auch für KI-gestützte Bearbeitungen von Personendaten – inklusive Transparenz gegenüber den betroffenen Personen.</p>\n<div class=\"callout\"><b>Praxis-Empfehlung</b>Behandle den AI Act als euren Standard – unabhängig vom Standort. Das ist rechtlich die sichere Seite und spart später doppelte Prozesse.</div>"
+    },
+    {
+     "t": "Die Risikopyramide: vier Klassen, vier Konsequenzen",
+     "b": "\n<p>Der AI Act reguliert nicht „KI an sich\", sondern den <b>Verwendungszweck</b>. Je höher das Risiko für Menschen, desto strenger die Regeln:</p>\n<div class=\"pyramid\">\n<div class=\"pyr pyr1\">Unannehmbares Risiko<small>Verboten</small></div>\n<div class=\"pyr pyr2\">Hohes Risiko<small>Strenge Auflagen, Konformität, Aufsicht</small></div>\n<div class=\"pyr pyr3\">Begrenztes Risiko<small>Transparenzpflichten (Art. 50)</small></div>\n<div class=\"pyr pyr4\">Minimales Risiko<small>Keine besonderen Pflichten – aber Art. 4 gilt immer</small></div>\n</div>\n<h4>Was heisst das für uns konkret?</h4>\n<table><tr><th>Klasse</th><th>Hospitality-Beispiele</th><th>Konsequenz</th></tr>\n<tr><td><span class=\"risk-pill rp-red\">Verboten</span></td><td>Emotionserkennung am Arbeitsplatz (z. B. Kamera analysiert Stimmung der Mitarbeitenden), Social Scoring von Gästen</td><td>Nicht einsetzen. Punkt.</td></tr>\n<tr><td><span class=\"risk-pill rp-amber\">Hochrisiko</span></td><td>KI, die über Menschen entscheidet: Bewerber-Vorauswahl im Recruiting, automatische Schichtbewertung von Mitarbeitenden</td><td>Nur mit konformem Anbieter, menschlicher Aufsicht, Dokumentation. Im Zweifel: Fachberatung.</td></tr>\n<tr><td><span class=\"risk-pill rp-teal\">Begrenzt</span></td><td>Chatbot, Voicebot, KI-generierte Bilder/Videos, Deepfakes</td><td>Kennzeichnen (Modul 5).</td></tr>\n<tr><td><span class=\"risk-pill rp-green\">Minimal</span></td><td>Textentwürfe, Übersetzungen, Spam-Filter, Rechtschreibhilfe, interne Zusammenfassungen</td><td>Normale Sorgfalt, Schulung, Inventar.</td></tr></table>\n<div class=\"callout teal\"><b>90/10-Realität</b>Über 90 % eures KI-Einsatzes wird in „minimal\" oder „begrenzt\" fallen. Die Kunst ist, die wenigen heiklen Fälle zu erkennen – genau dafür gibt es die Risikobewertung in Modul 4.</div>"
+    },
+    {
+     "t": "Zeitplan & Bussgelder – was wann gilt",
+     "b": "\n<p>Der AI Act gilt gestaffelt. Mit dem «Digital Omnibus» hat die EU den Zeitplan angepasst (in Kraft seit 27. Juli 2026). Stand Dezember 2026 sind für Betreiber diese Termine wichtig:</p>\n<table><tr><th>Datum</th><th>Was gilt</th></tr>\n<tr><td><b>2. Feb 2025</b></td><td>Verbote unannehmbarer Praktiken + <b>Art. 4 KI-Kompetenz</b>: Massnahmen, die die KI-Kompetenz im Team fördern</td></tr>\n<tr><td><b>2. Aug 2025</b></td><td>Regeln für General-Purpose-AI-Modelle (betrifft primär Anbieter), Behördenstrukturen, Sanktionen</td></tr>\n<tr><td><b>2. Aug 2026</b></td><td><b>Transparenzpflichten (Art. 50)</b>: KI-Interaktion, Deepfakes und KI-Texte zu Themen von öffentlichem Interesse offenlegen. Für die maschinenlesbare Markierung durch Anbieter galt bei älteren Systemen eine Übergangsfrist bis 2. Dez 2026.</td></tr>\n<tr><td><b>2. Dez 2026</b></td><td>Zusätzliche Verbote: KI-Systeme, die ohne Einwilligung realistische intime Darstellungen identifizierbarer Personen oder Darstellungen von Kindesmissbrauch erzeugen</td></tr>\n<tr><td><b>2. Dez 2027</b></td><td>Hochrisiko-Pflichten für eigenständige Systeme nach Anhang III (z. B. KI in Personalauswahl oder Leistungsbewertung)</td></tr>\n<tr><td><b>2. Aug 2028</b></td><td>Hochrisiko-Pflichten für KI in regulierten Produkten (Anhang I)</td></tr></table>\n<div class=\"callout red\"><b>Heisst für euch (Stand Dezember 2026)</b>Art. 4 und Art. 50 gelten bereits. Chatbot-Hinweise und die Kennzeichnung täuschend echter KI-Bilder und -Videos müssen umgesetzt sein, nicht erst geplant. Mehr Zeit gibt es nur für Hochrisiko-Systeme – und die setzen die meisten Betriebe in Hotellerie und Gastronomie gar nicht ein.</div>\n<h4>Bussgelder</h4>\n<ul>\n<li>Verbotene Praktiken: bis zu 35 Mio. € oder 7 % des weltweiten Jahresumsatzes.</li>\n<li>Verstösse gegen andere Pflichten (z. B. Transparenz): bis zu 15 Mio. € oder 3 %.</li>\n<li>Falsche Angaben gegenüber Behörden: bis zu 7,5 Mio. € oder 1 %.</li>\n<li>Für KMU gilt jeweils der tiefere der beiden Beträge.</li>\n</ul>\n<p>Realistisch drohen kleinen Betrieben keine Maximalstrafen – wohl aber Abmahnungen, Reputationsschäden und Ärger mit Aufsichtsbehörden. Ein sauberes, dokumentiertes Vorgehen ist die günstigste Versicherung.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Euer Hotel nutzt einen Website-Chatbot eines externen Herstellers. Welche Rolle habt ihr nach dem AI Act?",
+     "o": [
+      "Anbieter",
+      "Betreiber (Deployer)",
+      "Importeur",
+      "Keine – nur der Hersteller ist verantwortlich"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Warum kann der AI Act auch einen Schweizer Betrieb betreffen?",
+     "o": [
+      "Weil die Schweiz EU-Mitglied ist",
+      "Weil er weltweit für alle Unternehmen gilt",
+      "Weil er greift, wenn KI-Output in der EU genutzt wird oder man sich an EU-Kundschaft richtet",
+      "Er kann Schweizer Betriebe nie betreffen"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Eine Kamera soll die Stimmung der Service-Mitarbeitenden während der Schicht analysieren. Wie ist das einzuordnen?",
+     "o": [
+      "Minimales Risiko – reine Statistik",
+      "Begrenztes Risiko – nur kennzeichnen",
+      "Hochrisiko – mit Auflagen erlaubt",
+      "Emotionserkennung am Arbeitsplatz ist verboten"
+     ],
+     "a": 3
+    },
+    {
+     "q": "In welche Risikoklasse fällt ein Website-Chatbot für Gästefragen typischerweise?",
+     "o": [
+      "Verboten",
+      "Hochrisiko",
+      "Begrenztes Risiko – Transparenzpflicht",
+      "Gar keine, Chatbots sind ausgenommen"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Seit wann gilt die Pflicht zur KI-Kompetenz (Art. 4)?",
+     "o": [
+      "Erst ab August 2027",
+      "Seit dem 2. Februar 2025",
+      "Erst wenn die Schweiz ein eigenes Gesetz erlässt",
+      "Nur für Konzerne ab 250 Mitarbeitenden"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "short": "M3",
+   "title": "Art. 4 – KI-Kompetenz & Nachweis",
+   "teaser": "Was das Gesetz wirklich verlangt, welche Kompetenzen aufgebaut werden müssen und wie ein sauberer Nachweis aussieht.",
+   "intro": "Art. 4 betrifft jeden Betrieb mit KI-Einsatz – egal wie klein. Die gute Nachricht: Mit diesem Kurs und dem Toolkit baut ihr KI-Kompetenz strukturiert auf und dokumentiert sie nachvollziehbar.",
+   "lessons": [
+    {
+     "t": "Was Art. 4 verlangt – im Klartext",
+     "b": "\n<p>Art. 4 AI Act verpflichtet Anbieter und Betreiber, <b>Massnahmen zu ergreifen, die die KI-Kompetenz fördern</b> – bei ihrem Personal und bei allen Personen, die in ihrem Auftrag mit KI-Systemen arbeiten. Seit dem Digital Omnibus (Juli 2026) schreibt das Gesetz kein bestimmtes Kompetenzniveau pro Person mehr vor. Es verlangt aber, dass der Betrieb nachvollziehbar etwas dafür tut – genau das belegt ihr mit Schulung, Test und Nachweis.</p>\n<div class=\"callout teal\"><b>Strengere Regeln bei Hochrisiko-KI</b>Wer ein Hochrisiko-System betreibt (z. B. KI in der Personalauswahl), muss zusätzlich Personen mit der nötigen Kompetenz und Schulung für die menschliche Aufsicht einsetzen (Art. 26).</div>\n<h4>Die drei Kernaussagen</h4>\n<ul>\n<li><b>Wer:</b> Alle, die KI-Systeme bedienen, deren Ergebnisse nutzen oder darüber entscheiden – von der Rezeption über Marketing bis zur Geschäftsleitung. Auch Aushilfen und externe Dienstleister, die in eurem Auftrag arbeiten.</li>\n<li><b>Was:</b> Kein Einheits-Zertifikat, sondern Kompetenz <b>angemessen zu Rolle, Vorwissen und Einsatzkontext</b>. Die Rezeption braucht anderes Wissen als die Person, die neue Tools freigibt.</li>\n<li><b>Wie:</b> Das Gesetz schreibt kein Format vor – aber ohne Dokumentation kannst du im Zweifel nichts belegen. Deshalb: rollengerechte Schulung, Test und nachvollziehbarer Nachweis.</li>\n</ul>\n<div class=\"callout\"><b>Rollengerecht heisst konkret</b>Basis-Level für alle (dieser Kurs, Module 1–2, 5, 7) · Anwender-Level für Vielnutzer (komplett) · Verantwortlichen-Level für KI-Beauftragte und Führung (komplett + Toolkit-Ownership + jährliches Update).</div>\n<h4>Häufige Irrtümer</h4>\n<table><tr><th>Irrtum</th><th>Richtig ist</th></tr>\n<tr><td>„Wir sind zu klein für den AI Act.\"</td><td>Art. 4 kennt keine Grössengrenze.</td></tr>\n<tr><td>„Wir nutzen nur ChatGPT, das zählt nicht.\"</td><td>Genau dieser Einsatz löst die Pflicht aus.</td></tr>\n<tr><td>„Einmal schulen reicht für immer.\"</td><td>Kompetenz muss aktuell bleiben – Tools und Regeln ändern sich. Jährliche Auffrischung ist der pragmatische Standard.</td></tr></table>"
+    },
+    {
+     "t": "Diese Inhalte gehören in ein KI-Kompetenzprogramm",
+     "b": "\n<p>Aus Art. 4 und den Leitlinien der EU-Kommission lässt sich ein klarer Themenkatalog ableiten. Dieser Kurs deckt die zentralen Inhalte für Anwenderinnen und Anwender in Hospitality-Betrieben ab:</p>\n<table><tr><th>Pflichtthema</th><th>Wo in diesem Kurs</th></tr>\n<tr><td>Grundverständnis: Was ist KI, wie funktioniert sie, was sind ihre Grenzen</td><td>Modul 1</td></tr>\n<tr><td>Chancen und Risiken des konkreten Einsatzes im eigenen Betrieb</td><td>Module 1, 4</td></tr>\n<tr><td>Rechtlicher Rahmen: Risikoklassen, Pflichten als Betreiber, Fristen</td><td>Modul 2</td></tr>\n<tr><td>Transparenz gegenüber betroffenen Personen</td><td>Modul 5</td></tr>\n<tr><td>Datenschutz und Umgang mit Personendaten</td><td>Modul 7</td></tr>\n<tr><td>Interne Regeln: Freigabe, Inventar, Vorfälle melden</td><td>Module 4, 6</td></tr>\n<tr><td>Kritischer Umgang mit Output (Halluzinationen, Prüfung, Verantwortung)</td><td>Module 1, 7</td></tr></table>\n<h4>Betriebsspezifisch ergänzen</h4>\n<p>Ergänze den Kurs um eine kurze interne Einheit (30–45 Min.), die nur euch betrifft:</p>\n<ul>\n<li>Welche Tools sind bei euch freigegeben? (→ euer KI-Inventar)</li>\n<li>Wer ist eure KI-verantwortliche Person, wie meldet man Vorfälle?</li>\n<li>Eure Haus-Prompts und Vorlagen (Tonalität, Du-Kultur, Markensprache).</li>\n</ul>"
+    },
+    {
+     "t": "Der Nachweis: wer, wann, was, Ergebnis",
+     "b": "\n<p>Ein belastbarer Schulungsnachweis beantwortet vier Fragen – pro Person und pro Schulung:</p>\n<table><tr><th>Frage</th><th>Dokumentiert als</th></tr>\n<tr><td><b>Wer</b> wurde geschult?</td><td>Name, Rolle/Abteilung</td></tr>\n<tr><td><b>Wann</b> und in welchem Umfang?</td><td>Datum, Dauer, Format (online/präsenz)</td></tr>\n<tr><td><b>Welche Inhalte?</b></td><td>Kurs/Modul-Titel, Version des Curriculums</td></tr>\n<tr><td><b>Mit welchem Ergebnis?</b></td><td>Testresultat (z. B. 80 %+), Zertifikat, nächste Auffrischung</td></tr></table>\n<p>Genau dafür bekommst du hier zwei Bausteine:</p>\n<ul>\n<li>Das <b>persönliche Zertifikat</b> nach der Abschlussprüfung (mit Datum und Ergebnis).</li>\n<li>Das <b>Schulungsnachweis-Register</b> im Compliance-Toolkit – eine Liste aller Mitarbeitenden mit Status, exportierbar als CSV für Audits oder die Personalakte.</li>\n</ul>\n<div class=\"callout teal\"><b>Empfohlener Rhythmus</b>Neue Mitarbeitende: Schulung innerhalb der ersten 30 Tage, vor dem ersten KI-Einsatz. Alle: jährliche Auffrischung (Kurzform, 45–60 Min.) plus Ad-hoc-Update bei neuen Tools oder Regeländerungen.</div>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Für wen gilt die Pflicht zur KI-Kompetenz nach Art. 4?",
+     "o": [
+      "Nur für IT-Personal",
+      "Nur für Unternehmen ab 50 Mitarbeitenden",
+      "Für alle Personen, die im Auftrag des Betriebs mit KI-Systemen arbeiten – inkl. Aushilfen und Externe",
+      "Nur für die Geschäftsleitung"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Was bedeutet „angemessene“ KI-Kompetenz?",
+     "o": [
+      "Alle machen exakt dieselbe Schulung",
+      "Kompetenz passend zu Rolle, Vorwissen und Einsatzkontext",
+      "Ein Informatikstudium",
+      "Ein staatliches Pflichtzertifikat"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welche vier Angaben gehören mindestens in einen Schulungsnachweis?",
+     "o": [
+      "Name, Lieblings-Tool, Gehalt, Foto",
+      "Wer, wann/Umfang, welche Inhalte, Ergebnis",
+      "Nur das Datum",
+      "Nur die Unterschrift der Geschäftsleitung"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Ein Saisonmitarbeiter startet nächste Woche und soll Gästemails mit KI-Unterstützung beantworten. Was gilt?",
+     "o": [
+      "Saisonkräfte sind von Art. 4 ausgenommen",
+      "Er darf erst nach der Probezeit geschult werden",
+      "Er braucht vor dem KI-Einsatz eine rollengerechte Schulung, die dokumentiert wird",
+      "Eine mündliche Kurzinfo ohne Doku genügt dauerhaft"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Warum ist eine jährliche Auffrischung sinnvoll, obwohl das Gesetz keinen festen Rhythmus nennt?",
+     "o": [
+      "Weil sonst das Zertifikat automatisch verfällt",
+      "Weil Tools, Risiken und Regeln sich ändern und Kompetenz aktuell bleiben muss",
+      "Weil die EU jährliche Prüfungen abnimmt",
+      "Sie ist nicht sinnvoll"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "short": "M4",
+   "title": "KI-Inventar & Risikobewertung",
+   "teaser": "Jedes Tool erfasst, jedes Risiko bewertet: Felder, Verantwortlichkeiten, Update-Zyklus – und der Umgang mit Schatten-KI.",
+   "intro": "Du kannst nur steuern, was du kennst. Das KI-Inventar ist das Fundament eurer Governance – und die Risikobewertung entscheidet, welches Tool welche Regeln braucht.",
+   "lessons": [
+    {
+     "t": "Das KI-Inventar: Felder, Verantwortung, Pflege",
+     "b": "\n<p>Das Inventar ist eine lebende Liste aller KI-Systeme im Betrieb – von ChatGPT bis zur KI-Funktion im PMS. Diese Felder haben sich bewährt:</p>\n<table><tr><th>Feld</th><th>Beispiel</th></tr>\n<tr><td>Tool / System</td><td>Claude (Team-Account)</td></tr>\n<tr><td>Anbieter & Sitz</td><td>Anthropic, USA (EU-Datenverarbeitung vereinbart)</td></tr>\n<tr><td>Abteilung / Nutzerkreis</td><td>Marketing, Front Office</td></tr>\n<tr><td>Zweck</td><td>Textentwürfe, Übersetzungen, Bewertungsantworten</td></tr>\n<tr><td>Datenarten</td><td>Keine Personendaten (Regel: anonymisiert)</td></tr>\n<tr><td>Risikoklasse</td><td>Minimal</td></tr>\n<tr><td>Verantwortliche Person</td><td>Name der KI-verantwortlichen Person</td></tr>\n<tr><td>Status & letzte Prüfung</td><td>Freigegeben, geprüft am TT.MM.JJJJ</td></tr></table>\n<h4>Wer pflegt es, wie oft?</h4>\n<ul>\n<li><b>Eine</b> Person verantwortet das Inventar (KI-Verantwortliche/r). Abteilungen melden neue Tools, Änderungen und Vorfälle zu; die verantwortliche Person pflegt die zentrale Version.</li>\n<li><b>Quartalsweise</b> Review: Sind alle Einträge aktuell? Gibt es neue Tools oder neue KI-Funktionen in bestehender Software?</li>\n<li><b>Anlassbezogen</b> sofort: neues Tool, neuer Verwendungszweck, Anbieterwechsel, Vorfall.</li>\n</ul>\n<div class=\"callout\"><b>Toolkit nutzen</b>Im Compliance-Toolkit dieses Kurses findest du das Inventar als ausfüllbare Tabelle mit CSV-Export – direkt einsatzbereit.</div>"
+    },
+    {
+     "t": "Schatten-KI & private Accounts",
+     "b": "\n<p>Die grösste Compliance-Lücke ist selten das offizielle Tool – sondern die stille Nutzung privater Accounts: die private ChatGPT-App auf dem Handy, ein Übersetzer im Browser, ein Bildgenerator „nur mal schnell\".</p>\n<h4>Warum das kritisch ist</h4>\n<ul>\n<li>Eingaben in private Accounts können vom Anbieter fürs Training genutzt werden – Gästedaten inklusive.</li>\n<li>Der Betrieb weiss nichts davon → kein Inventar, keine Schulung, kein Nachweis.</li>\n<li>Bei einem Datenschutzvorfall haftet trotzdem der Betrieb.</li>\n</ul>\n<h4>Praktikable Regeln statt Totalverbot</h4>\n<ol>\n<li><b>Freigegebene Tools bereitstellen:</b> Wer gute, offizielle Werkzeuge hat, braucht keine Schatten-IT.</li>\n<li><b>Klare Linie für Private Accounts:</b> Erlaubt für allgemeine Recherche ohne jeden Betriebs- oder Personenbezug – verboten für alles mit Gäste-, Mitarbeiter- oder Geschäftsdaten.</li>\n<li><b>Niederschwelliger Meldeweg:</b> „Du willst ein neues Tool nutzen? Melde es – die Prüfung dauert bei Standardfällen keine Woche.\" (Freigabeprozess in Modul 6.)</li>\n<li><b>Keine Bestrafungskultur:</b> Wer bisherige Schatten-Nutzung meldet, bekommt Hilfe, keinen Ärger. Nur so kommt alles auf den Tisch.</li>\n</ol>"
+    },
+    {
+     "t": "Risikobewertung in fünf Fragen",
+     "b": "\n<p>Nicht jedes Tool braucht ein Gutachten. Für die Ersteinschätzung reichen fünf Fragen – beantworte sie für jedes System im Inventar:</p>\n<ol>\n<li><b>Personendaten?</b> Verarbeitet das System Daten von Gästen, Mitarbeitenden oder Bewerbenden?</li>\n<li><b>Entscheidungen über Menschen?</b> Bewertet, sortiert oder entscheidet es über Personen (Bewerbungen, Leistung, Zugang, Preise pro Person)?</li>\n<li><b>Direkter Gästekontakt?</b> Interagiert es selbstständig mit Gästen (Chatbot, Voicebot)?</li>\n<li><b>Veröffentlichter Output?</b> Werden Ergebnisse publiziert (Bilder, Videos, Texte auf Website/Social Media)?</li>\n<li><b>Anbieter & Datenstandort?</b> Gibt es einen Auftragsverarbeitungsvertrag (AVV/DPA), EU/CH-konforme Datenverarbeitung, keine Trainingsnutzung eurer Daten?</li>\n</ol>\n<h4>Die Ampel-Auswertung</h4>\n<table>\n<tr><td><span class=\"risk-pill rp-green\">Grün</span></td><td>Frage 1–4 alle Nein, Frage 5 sauber → freigeben, Standardregeln, ins Inventar.</td></tr>\n<tr><td><span class=\"risk-pill rp-amber\">Gelb</span></td><td>Gästekontakt oder veröffentlichter Output → freigeben mit Auflagen: Kennzeichnung (Modul 5), definierter Prüfprozess, Eskalation an Menschen.</td></tr>\n<tr><td><span class=\"risk-pill rp-red\">Rot</span></td><td>Entscheidungen über Menschen oder unklarer Datenumgang → Stopp. Vertiefte Prüfung, ggf. externe Fachberatung, Freigabe nur durch Geschäftsleitung.</td></tr>\n</table>\n<div class=\"callout teal\"><b>Beispiel durchgespielt</b>Website-Chatbot: F1 Ja (Gast tippt evtl. Namen ein), F2 Nein, F3 Ja, F4 Nein, F5 AVV vorhanden → Gelb: freigeben mit Kennzeichnung, Übergabe an Menschen bei Beschwerden, Log-Prüfung monatlich.</div>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum braucht ein Betrieb ein KI-Inventar?",
+     "o": [
+      "Weil es hübsch aussieht",
+      "Weil man nur steuern, schulen und absichern kann, was man kennt – und es die Basis für Risikobewertung und Nachweise ist",
+      "Nur Konzerne brauchen eines",
+      "Damit die IT mehr Arbeit hat"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Eine Mitarbeiterin nutzt ihre private ChatGPT-App, um eine Beschwerde-Mail eines namentlich genannten Gastes umzuformulieren. Was ist das Kernproblem?",
+     "o": [
+      "Private Apps sind zu langsam",
+      "Gästedaten landen unkontrolliert bei einem Drittanbieter – ohne Vertrag, Inventar oder Nachweis; der Betrieb haftet",
+      "Die Antwort wird stilistisch schlechter",
+      "Es gibt kein Problem"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welche der fünf Risikofragen führt am ehesten direkt zu „Rot“?",
+     "o": [
+      "Wird der Output veröffentlicht?",
+      "Hat das Tool eine App?",
+      "Bewertet oder entscheidet das System über Menschen?",
+      "Ist das Tool kostenlos?"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Wie oft sollte das Inventar mindestens überprüft werden?",
+     "o": [
+      "Alle fünf Jahre",
+      "Nie – einmal erstellt reicht",
+      "Quartalsweise plus sofort bei neuen Tools, neuen Zwecken oder Vorfällen",
+      "Nur bei Behördenbesuch"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Ein Kollege gesteht, seit Monaten ein nicht gemeldetes Tool zu nutzen. Was ist die richtige Reaktion?",
+     "o": [
+      "Abmahnung androhen, damit es abschreckt",
+      "Ignorieren",
+      "Danke fürs Melden – Tool in den Freigabeprozess geben, Daten-Risiko prüfen, ohne Schuldzuweisung",
+      "Das Tool heimlich weiterverwenden"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "short": "M5",
+   "title": "Transparenzpflichten in der Praxis",
+   "teaser": "Chatbot, Voicebot, KI-Bilder: wann du kennzeichnen musst – mit Formulierungen zum Kopieren.",
+   "intro": "Art. 50 AI Act verlangt: Menschen müssen erkennen können, wenn sie mit KI interagieren oder KI-generierte Inhalte sehen. Seit dem 2. August 2026 ist das verbindlich. Hier bekommst du die konkreten Sätze dafür.",
+   "lessons": [
+    {
+     "t": "Wann Kennzeichnung Pflicht ist – und wann nicht",
+     "b": "\n<p>Art. 50 nennt vier Situationen. Für die Hospitality relevant sind vor allem die ersten drei:</p>\n<table><tr><th>Situation</th><th>Pflicht</th><th>Hospitality-Beispiel</th></tr>\n<tr><td>KI interagiert direkt mit Menschen</td><td>Info, dass es KI ist – ausser es ist offensichtlich</td><td>Website-Chatbot, Telefon-Voicebot</td></tr>\n<tr><td>Synthetische Inhalte (Bild, Audio, Video, Text)</td><td>Maschinenlesbare Kennzeichnung durch den Anbieter; als Betreiber wählt ihr Tools, die das können</td><td>KI-generierte Moodbilder</td></tr>\n<tr><td>Deepfakes / täuschend echte Darstellungen</td><td>Sichtbare Offenlegung, dass der Inhalt künstlich erzeugt oder manipuliert ist</td><td>KI-Video mit fotorealistischen Personen oder Orten</td></tr>\n<tr><td>KI-Texte zu Themen öffentlichen Interesses</td><td>Offenlegung, wenn ohne menschliche redaktionelle Kontrolle publiziert</td><td>Automatisch publizierte News-Texte (selten im Hotel)</td></tr></table>\n<p><b>Wer ist zuständig?</b> Für den Hinweis «Sie sprechen mit einer KI» ist rechtlich in erster Linie der Anbieter des Chatbots verantwortlich. Als Betreiber sorgt ihr dafür, dass der Hinweis bei euch tatsächlich sichtbar ist. Wer einen Bot selbst zusammenstellt und unter eigenem Namen betreibt, kann selbst als Anbieter gelten. Deepfakes und veröffentlichte KI-Texte kennzeichnet ihr als Betreiber selbst.</p>\n<h4>Was NICHT kennzeichnungspflichtig ist</h4>\n<ul>\n<li>Eine Gästemail, die die KI <b>entworfen</b> hat und die ein Mensch geprüft, angepasst und verantwortet versendet.</li>\n<li>Interne Dokumente, Übersetzungs-Entwürfe, Brainstormings.</li>\n<li>Leichte Bildbearbeitung (Farbkorrektur, Zuschnitt) ohne täuschende Wirkung.</li>\n</ul>\n<div class=\"callout\"><b>Die einfache Leitfrage</b>Könnte eine Person glauben, mit einem Menschen zu sprechen oder etwas Echtes zu sehen, obwohl es KI ist? Wenn ja → kennzeichnen.</div>"
+    },
+    {
+     "t": "Formulierungen zum Kopieren",
+     "b": "\n<p>Transparenz darf freundlich klingen. Diese Formulierungen kannst du direkt übernehmen und an eure Tonalität anpassen:</p>\n<div class=\"copybox\"><span class=\"cb-label\">Chatbot – Begrüssung</span>Hallo! Ich bin der digitale Assistent des Hotels – eine KI. Ich beantworte deine Fragen rund um die Uhr. Wenn du lieber mit einem Menschen sprichst, verbinde ich dich gerne mit unserem Team.</div>\n<div class=\"copybox\"><span class=\"cb-label\">Chatbot – Hinweis unter dem Chatfenster</span>Dieser Chat wird von einer KI geführt. Antworten können Fehler enthalten – verbindliche Auskünfte gibt dir unser Team.</div>\n<div class=\"copybox\"><span class=\"cb-label\">Voicebot – Telefonansage</span>Herzlich willkommen! Du sprichst mit unserem digitalen Sprachassistenten. Ich helfe dir bei Reservierungen und häufigen Fragen. Sage jederzeit „Mitarbeiter\", um mit einem Menschen verbunden zu werden.</div>\n<div class=\"copybox\"><span class=\"cb-label\">KI-generiertes Bild – Bildunterschrift / Alt-Text</span>Bild mit KI erstellt. / Symbolbild, KI-generiert.</div>\n<div class=\"copybox\"><span class=\"cb-label\">Website – Transparenzhinweis (z. B. Impressum/Datenschutz)</span>Wir setzen KI-gestützte Werkzeuge ein, etwa für unseren Website-Chat und für die Erstellung einzelner Inhalte. KI-generierte Bilder kennzeichnen wir. Verbindliche Auskünfte erhältst du jederzeit von unserem Team.</div>\n<h4>Gestaltungsregeln</h4>\n<ul>\n<li>Hinweis <b>vor oder zu Beginn</b> der Interaktion – nicht versteckt in den AGB.</li>\n<li>Klar, leicht verständlich, in der Sprache der Zielgruppe (bei internationalen Gästen: mehrsprachig).</li>\n<li>Immer einen <b>Weg zum Menschen</b> anbieten – das ist guter Service und entschärft Beschwerden.</li>\n</ul>"
+    },
+    {
+     "t": "Sonderfälle & Haltung",
+     "b": "\n<h4>Mensch übernimmt den Chat</h4>\n<p>Wechselt mitten im Gespräch ein Mensch in den Chat, mache den Wechsel sichtbar: „Hier ist Anna vom Empfang, ich übernehme gerne persönlich.\" So bleibt die Kennzeichnung wahr – in beide Richtungen.</p>\n<h4>KI-unterstützte Mails</h4>\n<p>Rechtlich braucht eine menschlich geprüfte Mail keinen KI-Hinweis. Kulturell gilt: Schreibe nichts, was du nicht vertreten kannst. Der Gast bekommt eine Antwort von <b>euch</b> – die KI ist nur der Stift.</p>\n<h4>Bewertungen & Testimonials</h4>\n<p>Niemals KI nutzen, um gefälschte Gästebewertungen oder erfundene Zitate zu erzeugen. Das ist unabhängig vom AI Act unlauter und ruinös fürs Vertrauen.</p>\n<h4>Fotorealismus bei Bildern</h4>\n<p>Je echter ein KI-Bild wirkt (euer Haus, eure Zimmer, Menschen), desto wichtiger die sichtbare Kennzeichnung. Faustregel: Stimmungs-Illustration = kleiner Hinweis genügt; fotorealistische Darstellung, die für echt gehalten werden kann = deutliche Offenlegung. Zeigt das Bild etwas, das es so nicht gibt (z. B. einen Seeblick, den das Zimmer nicht hat), lass es ganz – das ist Täuschung, kein Marketing.</p>\n<div class=\"callout teal\"><b>Haltung schlägt Paragraf</b>Transparenz ist kein Compliance-Trick, sondern Gastfreundschaft: Gäste dürfen wissen, mit wem sie sprechen. Betriebe, die das offen leben, haben nichts zu befürchten – auch nicht seit dem 2. August 2026.</div>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Seit wann gelten die Transparenzpflichten nach Art. 50?",
+     "o": [
+      "Seit 2020",
+      "Seit dem 2. August 2026",
+      "Erst ab 2030",
+      "Nie, sie sind freiwillig"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Ein Gast chattet auf eurer Website mit einem Bot. Was verlangt Art. 50?",
+     "o": [
+      "Nichts, Chats sind ausgenommen",
+      "Der Gast muss erkennen können, dass er mit einer KI spricht",
+      "Der Chatbot muss einen menschlichen Namen tragen",
+      "Der Chat muss aufgezeichnet und der Behörde gemeldet werden"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Eine Mitarbeiterin lässt die KI eine Antwortmail entwerfen, prüft sie, passt sie an und sendet sie ab. Muss die Mail als KI-generiert gekennzeichnet werden?",
+     "o": [
+      "Ja, immer",
+      "Nein – bei menschlicher Prüfung und Verantwortung besteht keine Kennzeichnungspflicht",
+      "Nur bei Mails an EU-Bürger",
+      "Nur wenn die Mail länger als 100 Wörter ist"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Ihr postet ein fotorealistisches KI-Bild eures Restaurants auf Instagram. Was ist richtig?",
+     "o": [
+      "Nichts tun – Social Media ist ausgenommen",
+      "Das Bild sichtbar als KI-generiert kennzeichnen",
+      "Das Logo entfernen, dann ist es erlaubt",
+      "KI-Bilder sind grundsätzlich verboten"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Was gehört zu einer guten Chatbot-Kennzeichnung dazu?",
+     "o": [
+      "Ein Hinweis tief in den AGB",
+      "Ein möglichst technischer Fachbegriff",
+      "Klarer Hinweis zu Beginn plus die Möglichkeit, zu einem Menschen zu wechseln",
+      "Gar nichts, Hauptsache der Bot ist höflich"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "short": "M6",
+   "title": "Governance: Freigabe, Vorfälle, Rollen",
+   "teaser": "Der Freigabeprozess für neue Tools, das Incident-Log für den Ernstfall und klare Verantwortlichkeiten.",
+   "intro": "Gute KI-Governance ist kein Bürokratie-Monster. Es sind drei schlanke Prozesse, die dafür sorgen, dass nichts Unkontrolliertes passiert – und dass ihr im Ernstfall handlungsfähig seid.",
+   "lessons": [
+    {
+     "t": "Der Freigabeprozess: Neue KI? Erst prüfen, dann einsetzen.",
+     "b": "\n<p>Jedes neue KI-Tool – und jeder neue Verwendungszweck eines bestehenden Tools – durchläuft fünf Schritte:</p>\n<ol>\n<li><b>Antrag (5 Min.):</b> Mitarbeitende/r meldet: Welches Tool? Wofür? Welche Daten? Formlos per Mail oder Formular an die KI-verantwortliche Person.</li>\n<li><b>Prüfung (Risikobewertung):</b> Die fünf Fragen aus Modul 4 → Ampel. Bei Gelb/Rot: Datenschutz-Check (AVV, Datenstandort, Trainingsnutzung), ggf. Rücksprache Geschäftsleitung.</li>\n<li><b>Test:</b> 2–4 Wochen Pilotphase mit klarem Rahmen: wer testet, mit welchen (anonymisierten!) Daten, was ist das Erfolgskriterium.</li>\n<li><b>Entscheid & Freigabe:</b> Freigegeben / freigegeben mit Auflagen / abgelehnt – schriftlich, mit Datum und Begründung in einer Zeile.</li>\n<li><b>Inventar & Kommunikation:</b> Eintrag ins KI-Inventar, kurze Info ans Team (was ist neu, was sind die Regeln), ggf. Mini-Schulung.</li>\n</ol>\n<div class=\"callout\"><b>Service-Level intern</b>Versprecht dem Team eine Antwort innerhalb von 5 Arbeitstagen für Standardfälle. Ein schneller Prozess ist der beste Schutz gegen Schatten-KI.</div>\n<p>Die passende Checkliste findest du im Compliance-Toolkit unter „Freigabe\".</p>"
+    },
+    {
+     "t": "Das Incident-Log: wenn etwas schiefgeht",
+     "b": "\n<p>Ein KI-Vorfall ist jedes Ereignis, bei dem KI-Einsatz zu einem Schaden oder Beinahe-Schaden geführt hat. Beispiele:</p>\n<ul>\n<li><b>Halluzination mit Aussenwirkung:</b> Der Chatbot nennt einen falschen Preis, ein Gast beruft sich darauf.</li>\n<li><b>Datenschutz:</b> Gästedaten wurden versehentlich in ein nicht freigegebenes Tool eingegeben.</li>\n<li><b>Fehlerhafte Veröffentlichung:</b> Ein KI-Text mit falschen Fakten ging online.</li>\n<li><b>Sicherheit:</b> Phishing-Mail, die täuschend echt wirkt; verdächtiges KI-Tool verlangt Zugangsdaten.</li>\n</ul>\n<h4>So läuft die Meldung</h4>\n<ol>\n<li><b>Sofort stoppen & sichern:</b> Betroffene Ausgabe offline nehmen bzw. Nutzung pausieren, Screenshots machen.</li>\n<li><b>Melden ohne Schuldfrage:</b> An die KI-verantwortliche Person – am selben Tag. Wer meldet, hilft; die Fehlerkultur entscheidet, ob ihr von Vorfällen erfahrt.</li>\n<li><b>Dokumentieren:</b> Datum, Tool, was ist passiert, betroffene Daten/Personen, Sofortmassnahme, Ursache, dauerhafte Massnahme. (Vorlage im Toolkit.)</li>\n<li><b>Eskalieren wenn nötig:</b> Bei Personendaten-Vorfällen Datenschutz-Prozess auslösen. Unter der DSGVO gilt bei meldepflichtigen Verletzungen grundsätzlich 72 Stunden; nach Schweizer DSG gilt die Meldung an den EDÖB so rasch wie möglich, wenn voraussichtlich ein hohes Risiko besteht.</li>\n<li><b>Lernen:</b> Quartalsweise alle Vorfälle reviewen → Regeln, Schulung oder Inventar anpassen.</li>\n</ol>"
+    },
+    {
+     "t": "Rollen & Verantwortung",
+     "b": "\n<p>Governance funktioniert nur mit klaren Zuständigkeiten. Das Minimal-Setup für einen Betrieb oder eine Gruppe:</p>\n<table><tr><th>Rolle</th><th>Aufgaben</th></tr>\n<tr><td><b>KI-Verantwortliche/r</b> (1 Person, Stellvertretung geregelt)</td><td>Owner von Inventar, Freigaben, Incident-Log, Schulungsregister; Ansprechperson fürs Team; beobachtet Regeländerungen</td></tr>\n<tr><td><b>Geschäftsleitung</b></td><td>Trägt die Gesamtverantwortung, entscheidet bei Rot-Fällen, gibt Policy und Budget frei</td></tr>\n<tr><td><b>Abteilungsleitungen</b></td><td>Sorgen für Schulung im Team, melden neue Bedarfe, setzen Auflagen im Alltag durch</td></tr>\n<tr><td><b>Alle Mitarbeitenden</b></td><td>Nutzen nur freigegebene Tools, halten die 4 goldenen Regeln ein, melden Vorfälle und neue Tool-Wünsche</td></tr></table>\n<h4>Der Jahresrhythmus auf einen Blick</h4>\n<ul>\n<li><b>Quartalsweise:</b> Inventar-Review + Vorfalls-Review (30–45 Min.).</li>\n<li><b>Jährlich:</b> Auffrischungsschulung fürs ganze Team, Policy-Check, Zertifikats-Update.</li>\n<li><b>Laufend:</b> Freigaben, Incident-Meldungen, Onboarding neuer Mitarbeitender.</li>\n</ul>\n<div class=\"callout teal\"><b>Aufwand realistisch</b>Für einen mittleren Betrieb: Aufbau einmalig 1–2 Tage, laufend 2–4 Stunden pro Monat. Das ist weniger, als ein einziger Datenschutzvorfall kostet.</div>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In welcher Reihenfolge läuft der Freigabeprozess für ein neues KI-Tool?",
+     "o": [
+      "Einsetzen → Testen → Melden",
+      "Antrag → Prüfung → Test → Entscheid → Inventar & Kommunikation",
+      "Kaufen → Schulen → Vergessen",
+      "Inventar → Antrag → Löschen"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Der Chatbot hat einem Gast einen falschen Zimmerpreis genannt. Was ist der erste Schritt?",
+     "o": [
+      "Nichts tun und hoffen",
+      "Den Gast belehren, dass Bots irren dürfen",
+      "Vorfall stoppen/sichern (Bot ggf. pausieren, Screenshot) und noch am selben Tag melden",
+      "Den Chatbot löschen und niemandem etwas sagen"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Warum ist eine Kultur ohne Schuldzuweisung bei Vorfallsmeldungen entscheidend?",
+     "o": [
+      "Damit niemand Verantwortung trägt",
+      "Weil man sonst von Vorfällen schlicht nichts erfährt und nicht reagieren kann",
+      "Weil das Gesetz Strafen für Melder vorsieht",
+      "Sie ist nicht entscheidend"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Gästedaten sind versehentlich in ein nicht freigegebenes KI-Tool gelangt. Was ist zusätzlich zum Incident-Log der richtige nächste Schritt?",
+     "o": [
+      "Nichts weiter – das Incident-Log reicht immer",
+      "Datenschutz-Prozess starten: Risiko beurteilen, Verantwortliche informieren und je nach Rechtsraum/Meldepflicht fristgerecht melden",
+      "Einen öffentlichen Social-Media-Post dazu vorbereiten",
+      "Nur den Chatverlauf löschen und weiterarbeiten"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Eine Rezeptionistin möchte ein neues KI-Übersetzungstool für Gästemails nutzen. Was ist der sauberste Weg?",
+     "o": [
+      "Sie nutzt es sofort, solange es kostenlos ist",
+      "Sie meldet das Tool an die KI-verantwortliche Person; dort werden Risiko, Freigabe und Inventareintrag geprüft",
+      "Der Softwareanbieter entscheidet automatisch über die Freigabe",
+      "Es reicht, wenn die Abteilung eine eigene private Liste führt"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "short": "M7",
+   "title": "Datenschutz & sicheres Prompten",
+   "teaser": "DSGVO und Schweizer DSG im KI-Alltag, Anonymisieren in der Praxis und Prompts, die gute Ergebnisse liefern.",
+   "intro": "Das letzte Modul macht dich alltagstauglich: Wie arbeitest du täglich mit KI, ohne Datenschutz zu verletzen – und wie holst du dabei die besten Ergebnisse heraus?",
+   "lessons": [
+    {
+     "t": "DSGVO & Schweizer DSG: die Grundregeln für KI",
+     "b": "\n<p>Ob EU-DSGVO oder Schweizer DSG – die Logik ist ähnlich: Personendaten brauchen einen klaren Zweck, Sparsamkeit und Kontrolle. Die Meldefristen und Schwellen unterscheiden sich jedoch. Für den KI-Einsatz heisst das:</p>\n<ul>\n<li><b>Datenminimierung:</b> Gib der KI nur, was sie für die Aufgabe braucht. Meist braucht sie gar keine Personendaten.</li>\n<li><b>Rechtsgrundlage & Zweck:</b> Gästedaten wurden für den Aufenthalt erhoben – nicht dafür, ein externes KI-Modell zu füttern.</li>\n<li><b>Auftragsverarbeitung:</b> Freigegebene Tools brauchen einen AVV/DPA, geklärten Datenstandort und die Zusicherung, dass eure Eingaben nicht fürs Training verwendet werden.</li>\n<li><b>Betroffenenrechte:</b> Auskunft, Berichtigung, Löschung müssen machbar bleiben – ein Grund mehr, Personendaten gar nicht erst in KI-Tools zu streuen.</li>\n<li><b>Besonders geschützte Daten</b> (Gesundheit, Religion, etc. – z. B. Allergien mit Namen, Barrierefreiheits-Bedürfnisse eines Gastes) haben in externen KI-Tools nichts verloren.</li>\n</ul>\n<div class=\"callout red\"><b>Der eine Satz, der fast alles regelt</b>In die KI kommt nichts, woran ein Aussenstehender eine echte Person oder ein Geschäftsgeheimnis erkennen könnte.</div>"
+    },
+    {
+     "t": "Anonymisieren in der Praxis – Vorher/Nachher",
+     "b": "\n<p>Anonymisieren dauert zehn Sekunden und macht fast jede Aufgabe datenschutzkonform. So sieht es konkret aus:</p>\n<h4>Beispiel Beschwerdemail</h4>\n<div class=\"copybox\"><span class=\"cb-label\">So nicht (Original mit Personendaten)</span>Schreibe eine Antwort an Herrn Peter Müller, mueller@example.com, Zimmer 204, der sich am 12.07. über Lärm beschwert hat. Er ist Stammgast und reist mit seiner Frau an ihrem Hochzeitstag.</div>\n<div class=\"copybox\"><span class=\"cb-label\">So richtig (anonymisiert)</span>Schreibe eine herzliche, lösungsorientierte Antwort auf eine Lärmbeschwerde. Kontext: Stammgast, besonderer Anlass (Hochzeitstag), Doppelzimmer. Biete eine konkrete Wiedergutmachung an. Tonalität: warm, per Du, wie es zu einem familiären Schweizer Hotel passt. Platzhalter für Name und Details lasse ich offen.</div>\n<p>Die Qualität der Antwort ist identisch – die KI braucht die Identität nicht, nur die Situation. Namen, Kontaktdaten und Zimmernummern setzt du nach dem Prüfen selbst ein.</p>\n<h4>Ersetzungs-Spickzettel</h4>\n<table><tr><th>Statt…</th><th>Schreibe…</th></tr>\n<tr><td>Name des Gastes</td><td>„der Gast\" / „[NAME]\"</td></tr>\n<tr><td>Mail, Telefon, Zimmernummer</td><td>weglassen oder „[KONTAKT]\"</td></tr>\n<tr><td>Exakte Daten, wenn irrelevant</td><td>„vergangenes Wochenende\"</td></tr>\n<tr><td>Firmenname eines B2B-Kunden</td><td>„ein Eventkunde (ca. 80 Personen)\"</td></tr>\n<tr><td>Interne Zahlen</td><td>Grössenordnung oder Platzhalter</td></tr></table>"
+    },
+    {
+     "t": "Besser prompten, sicher liefern",
+     "b": "\n<p>Gute Prompts sparen Zeit und reduzieren Fehler. Das bewährte Grundmuster: <b>Rolle – Kontext – Aufgabe – Format</b>.</p>\n<div class=\"copybox\"><span class=\"cb-label\">Muster-Prompt</span>Du bist erfahrene Gastgeberin in einem familiären Hotel am See (per Du, herzlich, ohne Floskeln). Kontext: Ein Gast fragt nach einem Late Check-out am Sonntag; das Haus ist ausgebucht. Aufgabe: Formuliere eine freundliche Absage mit einer echten Alternative (Gepäckraum, Spa-Nutzung bis Abreise). Format: E-Mail, max. 120 Wörter, ohne Betreffzeile.</div>\n<h4>Fünf Gewohnheiten für den Alltag</h4>\n<ol>\n<li><b>Kontext statt Kommando:</b> Ein Satz Situation verbessert das Ergebnis mehr als drei Anläufe.</li>\n<li><b>Beispiele geben:</b> Füge eine frühere, gute Mail (anonymisiert!) als Stilvorlage an.</li>\n<li><b>Nachfassen statt neu anfangen:</b> „Kürzer\", „wärmer\", „ohne Ausrufezeichen\" – iterieren ist erlaubt.</li>\n<li><b>Fakten selbst liefern:</b> Preise, Zeiten, Ausstattung immer selbst vorgeben – nie die KI raten lassen.</li>\n<li><b>Vier-Augen-Prinzip bei Aussenwirkung:</b> Alles, was an Gäste, Presse oder Öffentlichkeit geht, liest ein Mensch vollständig – bei Heiklem ein zweiter.</li>\n</ol>\n<div class=\"callout teal\"><b>Der Abschluss-Gedanke</b>KI-Kompetenz heisst am Ende: Du bleibst Gastgeber:in, die KI bleibt Werkzeug. Wer das verinnerlicht, erfüllt nicht nur Art. 4 – er arbeitet einfach besser.</div>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Welche Aussage entspricht dem Prinzip der Datenminimierung beim KI-Einsatz?",
+     "o": [
+      "Je mehr Kontext inklusive Namen, desto besser",
+      "Die KI bekommt nur die Informationen, die sie für die Aufgabe braucht – meist ohne Personendaten",
+      "Daten sind egal, Hauptsache das Ergebnis stimmt",
+      "Nur die IT darf Daten eingeben"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Ein Gast hat eine Nussallergie und heisst Herr Weber. Du willst eine Info-Mail an die Küche per KI vorformulieren. Was gilt?",
+     "o": [
+      "Name + Allergie eingeben, das ist Alltagsgeschäft",
+      "Gesundheitsdaten mit Personenbezug gehören nicht in externe KI-Tools – anonymisiert formulieren („ein Gast mit Nussallergie, Tisch 12“)",
+      "Nur der Nachname ist erlaubt",
+      "KI darf nie für Küchen-Mails genutzt werden"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Was macht den anonymisierten Beschwerdemail-Prompt genauso wirksam wie das Original?",
+     "o": [
+      "Nichts, anonymisierte Prompts liefern schlechtere Ergebnisse",
+      "Die KI braucht die Situation (Anlass, Tonalität, Ziel), nicht die Identität der Person",
+      "Die KI erkennt den Gast trotzdem",
+      "Anonymisieren ist nur bei Bildern nötig"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Aus welchen vier Bausteinen besteht das empfohlene Prompt-Muster?",
+     "o": [
+      "Bitte – Danke – Lob – Emoji",
+      "Rolle – Kontext – Aufgabe – Format",
+      "Frage – Antwort – Frage – Antwort",
+      "Titel – Text – Bild – Link"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welche Angaben solltest du der KI immer selbst vorgeben statt sie raten zu lassen?",
+     "o": [
+      "Begrüssungsfloskeln",
+      "Preise, Zeiten und Ausstattungsdetails",
+      "Die Wortanzahl",
+      "Die Schriftart"
+     ],
+     "a": 1
+    }
+   ]
+  }
+ ],
+ "EXAM": [
+  {
+   "q": "Welche Rolle hat ein Hotel, das einen extern entwickelten Chatbot einsetzt?",
+   "o": [
+    "Anbieter",
+    "Betreiber (Deployer)",
+    "Zertifizierungsstelle",
+    "Keine"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Seit wann gelten Art. 4 (KI-Kompetenz) und Art. 50 (Transparenz)?",
+   "o": [
+    "Beides erst ab 2028",
+    "Art. 4 seit 2.2.2025, Art. 50 seit 2.8.2026",
+    "Art. 50 seit 2024, Art. 4 erst ab 2027",
+    "Beides seit 2020"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Emotionserkennung zur Stimmungsüberwachung von Mitarbeitenden ist…",
+   "o": [
+    "minimales Risiko",
+    "mit Kennzeichnung erlaubt",
+    "hochriskant, aber machbar",
+    "verboten"
+   ],
+   "a": 3
+  },
+  {
+   "q": "Was ist KEIN Pflichtfeld eines sinnvollen KI-Inventars?",
+   "o": [
+    "Zweck des Tools",
+    "Verantwortliche Person",
+    "Lieblingsfarbe der Nutzer",
+    "Risikoklasse"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Die fünf Fragen der Risikobewertung prüfen unter anderem…",
+   "o": [
+    "Preis, Design, App-Store-Bewertung",
+    "Personendaten, Entscheidungen über Menschen, Gästekontakt, Veröffentlichung, Anbieter/Datenstandort",
+    "Nur die Farbe des Logos",
+    "Ob das Tool aus den USA kommt"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Ein fotorealistisches KI-Bild eures Hauses geht auf Social Media. Richtig ist…",
+   "o": [
+    "nichts zu tun",
+    "es sichtbar als KI-generiert zu kennzeichnen",
+    "es nur nachts zu posten",
+    "KI-Bilder sind immer verboten"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Eine von der KI entworfene, menschlich geprüfte und verantwortete Gästemail…",
+   "o": [
+    "muss als KI-Text gekennzeichnet werden",
+    "braucht keine Kennzeichnung",
+    "ist verboten",
+    "muss der Behörde gemeldet werden"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Erster Schritt bei einem KI-Vorfall mit Aussenwirkung:",
+   "o": [
+    "Abwarten",
+    "Stoppen/sichern und am selben Tag melden",
+    "Social-Media-Post",
+    "Tool wechseln und schweigen"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Meldepflichtige Personendaten-Verletzungen müssen nach DSGVO in der Regel…",
+   "o": [
+    "binnen 72 Stunden an die Aufsichtsbehörde gemeldet werden",
+    "nach einem Monat gemeldet werden",
+    "nie gemeldet werden",
+    "nur intern notiert werden"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Private KI-Accounts dürfen…",
+   "o": [
+    "für alles genutzt werden",
+    "für Gästedaten genutzt werden, wenn es schnell gehen muss",
+    "für allgemeine Recherche ohne Betriebs- und Personenbezug genutzt werden – nicht für Gäste-, Mitarbeiter- oder Geschäftsdaten",
+    "nur von der Geschäftsleitung genutzt werden"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Ein belastbarer Schulungsnachweis dokumentiert…",
+   "o": [
+    "wer, wann/Umfang, welche Inhalte, mit welchem Ergebnis",
+    "nur die Anwesenheit",
+    "nur das Datum",
+    "die Meinung der Teilnehmenden"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Das Grundmuster für gute Prompts lautet…",
+   "o": [
+    "Kurz – Kürzer – Am kürzesten",
+    "Rolle – Kontext – Aufgabe – Format",
+    "Copy – Paste – Send",
+    "Frage – Emoji – Deadline"
+   ],
+   "a": 1
+  }
+ ]
+}
